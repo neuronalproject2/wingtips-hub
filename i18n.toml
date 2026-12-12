@@ -1,0 +1,103 @@
+# Textes de l'interface, par langue. Le contenu des articles reste dans sa langue d'origine.
+# La première langue listée dans "languages" est celle par défaut.
+languages = ["fr", "en", "de", "nl"]
+
+[fr]
+name = "Français"
+all = "Tout"
+all_title = "Toute l'actualité aéronautique"
+sources = "Sources"
+shortcuts = "Liens utiles"
+filter = "Filtrer (ex. Rafale, EASA, paramoteur)…"
+article_lang = "Langue des articles"
+any_lang = "Toutes"
+rss = "Flux RSS de cette page"
+empty = "Aucun article pour le moment."
+new = "nouveau"
+footer = "Mis à jour le {date} · Site statique généré automatiquement à partir de flux RSS publics. Les articles appartiennent à leurs éditeurs."
+sources_intro = "{ok} flux sur {n} ont répondu lors de la dernière mise à jour. Pour ajouter ou retirer une source, modifiez sources.json."
+col_source = "Source"
+col_category = "Rubrique"
+col_items = "Articles"
+feed = "flux"
+months = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+
+donate_title = "Soutenir Wingtips Hub"
+donate_text = "Ce site est gratuit et sans publicité. Si vous l'appréciez, un petit don aide à le faire vivre."
+donate_button = "Faire un don"
+donate_qr = "Scannez pour donner depuis votre téléphone"
+
+[en]
+name = "English"
+all = "All"
+all_title = "All aviation news"
+sources = "Sources"
+shortcuts = "Useful links"
+filter = "Filter (e.g. Rafale, EASA, paramotor)…"
+article_lang = "Article language"
+any_lang = "All"
+rss = "RSS feed for this page"
+empty = "No articles yet."
+new = "new"
+footer = "Updated {date} · Static site built automatically from public RSS feeds. Articles belong to their publishers."
+sources_intro = "{ok} of {n} feeds responded at the last update. To add or remove a source, edit sources.json."
+col_source = "Source"
+col_category = "Section"
+col_items = "Articles"
+feed = "feed"
+months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+donate_title = "Support Wingtips Hub"
+donate_text = "This site is free and ad-free. If you enjoy it, a small donation helps keep it going."
+donate_button = "Donate"
+donate_qr = "Scan to donate from your phone"
+
+[de]
+name = "Deutsch"
+all = "Alle"
+all_title = "Alle Luftfahrtnachrichten"
+sources = "Quellen"
+shortcuts = "Nützliche Links"
+filter = "Filtern (z. B. Rafale, EASA, Gleitschirm)…"
+article_lang = "Sprache der Artikel"
+any_lang = "Alle"
+rss = "RSS-Feed dieser Seite"
+empty = "Noch keine Artikel."
+new = "neu"
+footer = "Aktualisiert am {date} · Statische Website, automatisch aus öffentlichen RSS-Feeds erstellt. Die Artikel gehören ihren Verlagen."
+sources_intro = "{ok} von {n} Feeds haben bei der letzten Aktualisierung geantwortet. Quellen werden in sources.json hinzugefügt oder entfernt."
+col_source = "Quelle"
+col_category = "Rubrik"
+col_items = "Artikel"
+feed = "Feed"
+months = ["Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sep.", "Okt.", "Nov.", "Dez."]
+
+donate_title = "Wingtips Hub unterstützen"
+donate_text = "Diese Website ist kostenlos und werbefrei. Wenn sie Ihnen gefällt, hilft eine kleine Spende beim Weiterbetrieb."
+donate_button = "Spenden"
+donate_qr = "Scannen, um mit dem Handy zu spenden"
+
+[nl]
+name = "Nederlands"
+all = "Alles"
+all_title = "Al het luchtvaartnieuws"
+sources = "Bronnen"
+shortcuts = "Nuttige links"
+filter = "Filteren (bv. Rafale, EASA, paramotor)…"
+article_lang = "Taal van de artikels"
+any_lang = "Alle"
+rss = "RSS-feed van deze pagina"
+empty = "Nog geen artikels."
+new = "nieuw"
+footer = "Bijgewerkt op {date} · Statische site, automatisch opgebouwd uit openbare RSS-feeds. De artikels zijn eigendom van hun uitgevers."
+sources_intro = "{ok} van de {n} feeds antwoordden bij de laatste update. Bronnen toevoegen of verwijderen doe je in sources.json."
+col_source = "Bron"
+col_category = "Rubriek"
+col_items = "Artikels"
+feed = "feed"
+months = ["jan.", "feb.", "mrt.", "apr.", "mei", "jun.", "jul.", "aug.", "sep.", "okt.", "nov.", "dec."]
+
+donate_title = "Steun Wingtips Hub"
+donate_text = "Deze site is gratis en zonder reclame. Vind je hem nuttig? Een kleine gift helpt hem in de lucht te houden."
+donate_button = "Doneren"
+donate_qr = "Scan om te doneren met je telefoon"

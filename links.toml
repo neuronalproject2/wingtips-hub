@@ -1,0 +1,99 @@
+# ============================================================================
+#  LIENS UTILES : colonne de gauche du site
+# ============================================================================
+#  Chaque bloc [[section]] est une rubrique repliable.
+#  Chaque bloc [[section.link]] placé dessous est un lien de cette rubrique.
+#
+#  AJOUTER UN LIEN : copier ces 3 lignes sous la bonne rubrique.
+#
+#     [[section.link]]
+#     label = "Nom affiché"
+#     url   = "https://..."
+#     note  = "petit texte gris (facultatif)"
+#
+#  AJOUTER UNE RUBRIQUE : copier un bloc [[section]] entier avec ses liens.
+#  "title" peut être un simple texte, ou une traduction par langue :
+#     title = { fr = "Météo", en = "Weather", de = "Wetter", nl = "Weer" }
+#  open = true  -> la rubrique est dépliée à l'ouverture de la page.
+#  L'ordre dans ce fichier est l'ordre d'affichage.
+# ============================================================================
+
+[[section]]
+title = { fr = "Météo", en = "Weather", de = "Wetter", nl = "Weer" }
+open = true
+
+  [[section.link]]
+  label = "Aeroweb Météo-France"
+  url   = "https://aviation.meteo.fr"
+  note  = "TEMSI · WINTEM · TAF"
+
+  [[section.link]]
+  label = "Aviation Weather Center"
+  url   = "https://aviationweather.gov"
+  note  = "METAR · TAF"
+
+  [[section.link]]
+  label = "Windy"
+  url   = "https://www.windy.com"
+
+[[section]]
+title = { fr = "Navigation", en = "Navigation", de = "Navigation", nl = "Navigatie" }
+open = true
+
+  [[section.link]]
+  label = "SOFIA Briefing (France)"
+  url   = "https://sofia-briefing.aviation-civile.gouv.fr"
+  note  = "NOTAM"
+
+  [[section.link]]
+  label = "skeyes briefing (Belgique)"
+  url   = "https://ops.skeyes.be/services-preflight-briefing"
+  note  = "NOTAM · MET"
+
+  [[section.link]]
+  label = "SIA France"
+  url   = "https://www.sia.aviation-civile.gouv.fr"
+  note  = "AIP · VAC"
+
+  [[section.link]]
+  label = "eAIP Belgique (skeyes)"
+  url   = "https://ops.skeyes.be/aim-catalog"
+  note  = "AIP"
+
+  [[section.link]]
+  label = "OpenAIP"
+  url   = "https://www.openaip.net"
+
+[[section]]
+title = { fr = "Réglementation", en = "Regulations", de = "Vorschriften", nl = "Regelgeving" }
+open = false
+
+  [[section.link]]
+  label = "ULM – SPF Mobilité (BE)"
+  url   = "https://mobilit.belgium.be/fr/aviation/voler-en"
+
+  [[section.link]]
+  label = "ULM – DGAC (FR)"
+  url   = "https://www.ecologie.gouv.fr/politiques-publiques/ulm-actualites-generalites"
+
+  [[section.link]]
+  label = "EASA Easy Access Rules"
+  url   = "https://www.easa.europa.eu/en/document-library/easy-access-rules"
+
+[[section]]
+title = { fr = "Sécurité", en = "Safety", de = "Sicherheit", nl = "Veiligheid" }
+open = false
+
+  [[section.link]]
+  label = "Sécurité ULM – DGAC"
+  url   = "https://www.ecologie.gouv.fr/politiques-publiques/ulm-informations-securite"
+
+  [[section.link]]
+  label = "FFPLUM – Reprise des vols 2026"
+  url   = "https://ffplum.fr/images/CAMPAGNE_DE_SENSIBILISATION_REMISE_OU_REPRISE_DES_VOLS_2026.pdf"
+  note  = "PDF"
+
+  [[section.link]]
+  label = "FFPLUM – Voler en hiver"
+  url   = "https://ffplum.fr/images/securite/2024/FFPLUM_Temps_dhiver_Risques_et_consequences_V3.pdf"
+  note  = "PDF"

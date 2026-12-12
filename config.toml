@@ -1,0 +1,12 @@
+# ============================================================================
+#  RÉGLAGES GÉNÉRAUX DE WINGTIPS HUB
+# ============================================================================
+
+[donation]
+# Mettre false pour masquer complètement le bloc « Soutenir ».
+enabled = true
+# Adresse de votre page de dons (Ko-fi, Buy Me a Coffee, PayPal, Stripe…).
+# EXEMPLE À REMPLACER par votre vraie adresse.
+url = "https://ko-fi.com/wingtipshub"
+# Affiche un QR code de cette adresse (pratique depuis un ordinateur : on scanne avec son téléphone).
+qr = true

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} · Wingtips Hub</title>
+<link rel="stylesheet" href="../style.css">
+{{extra_head}}
+</head>
+<body data-new="{{new}}">
+<div class="top">
+  <a class="brand" href="index.html">Wingtips <span>Hub</span></a>
+  <nav>
+{{nav}}
+  </nav>
+  <div class="langs" role="navigation" aria-label="Language">{{langswitch}}</div>
+</div>
+<div class="layout">
+{{sidebar}}
+<main>
+{{content}}
+</main>
+</div>
+<footer>{{footer}}</footer>
+<script src="../app.js" defer></script>
+</body>
+</html>
