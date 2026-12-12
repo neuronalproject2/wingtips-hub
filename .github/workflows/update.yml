@@ -1,0 +1,48 @@
+name: Mise à jour des actus
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # toutes les heures (heure UTC)
+  workflow_dispatch:         # bouton « Run workflow » pour lancer à la main
+  push:
+    branches: [main]
+    paths: ["*.json", "*.toml", "templates/**", "scripts/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Récupérer les flux et générer le site
+        run: python3 scripts/build.py --site-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+      - name: Sauvegarder l'archive (data/) dans le dépôt
+        run: |
+          git config user.name "wingtips-hub-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Mise à jour des articles"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
