@@ -7,6 +7,6 @@
 enabled = true
 # Adresse de votre page de dons (Ko-fi, Buy Me a Coffee, PayPal, Stripe…).
 # EXEMPLE À REMPLACER par votre vraie adresse.
-url = "https://ko-fi.com/wingtipshub"
+url = "https://ko-fi.com/deltagolfonair"
 # Affiche un QR code de cette adresse (pratique depuis un ordinateur : on scanne avec son téléphone).
 qr = true
