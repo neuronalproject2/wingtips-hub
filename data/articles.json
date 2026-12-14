@@ -1,13 +1,156 @@
 [
  {
-  "id": "0505c6aeaece0d49",
+  "id": "d723b020a55dc994",
   "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-14T20:32:08+00:00",
+  "date": "2026-12-14T22:19:11+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "435d6029d4259ed2",
+  "title": "How Much Boeing's 6,300-Airplane Backlog Depends On Wichita, Kansas",
+  "link": "https://simpleflying.com/how-much-boeings-6300-airplane-backlog-depends-on-wichita-kansas/",
+  "summary": "Boeing's ability to clear its backlog depends on a ramp up of high-quality Wichita-built fuselages, with engines a more critical bottleneck.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/wichita-fuselage-for-boeing-737.jpg",
+  "date": "2026-12-14T22:00:19+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "af151b2db9195339",
+  "title": "Lone Star Flight Museum, H-E-B Expand STEM Education",
+  "link": "https://generalaviationnews.com/2026/12/14/lone-star-flight-museum-h-e-b-expand-stem-education/",
+  "summary": "An ongoing partnership between the museum and grocery chain brings thousands of students to Ellington Airport for hands-on aviation experiences and interactive aerospace discovery.",
+  "image": "",
+  "date": "2026-12-14T22:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere",
+   "civil"
+  ]
+ },
+ {
+  "id": "c27145a4705d8cc9",
+  "title": "Joby begins Dubai air taxi route trials as commercial launch planned for 2027",
+  "link": "https://www.aerotime.aero/articles/joby-dubai-air-taxi-test-flights-2027",
+  "summary": "Joby Aviation has begun test flights on its first planned air taxi route in Dubai, nearly a year… ",
+  "image": "",
+  "date": "2026-12-14T21:47:36+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "053d49b2b1eef1a4",
+  "title": "Archer, Korean Air Set Sights on Autonomous Flight",
+  "link": "https://avweb.com/aviation-news/archer-korean-air-autonomous-flight-deal/",
+  "summary": "The agreement follows Archer’s acquisition of three Boeing subsidiaries earlier this month.",
+  "image": "",
+  "date": "2026-12-14T21:25:30+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere",
+   "civil"
+  ]
+ },
+ {
+  "id": "46955c2f5af17f98",
+  "title": "Somali Airlines flies again after 35 years",
+  "link": "https://www.aerotime.aero/articles/somali-airlines-first-flight-35-years-nairobi",
+  "summary": "Somali Airlines flew 164 passengers from Mogadishu to Nairobi in an Airbus A320 on December 13, 2026, its… ",
+  "image": "",
+  "date": "2026-12-14T21:14:35+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "c130dd8f97a2d29c",
+  "title": "Delta Air Lines Expands Its Rare 44-Seat First Class Airbus A321neo To Detroit",
+  "link": "https://simpleflying.com/delta-air-lines-expands-rare-44-seat-first-class-airbus-a321neo-detroit/",
+  "summary": "Delta is expanding its unusual premium-heavy Airbus A321neo network following the commercial success of its enlarged first class cabin.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta_a321neo_1920x1080.jpg",
+  "date": "2026-12-14T21:04:23+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "fe204a559d325ef4",
+  "title": "Delta Air Lines Launches 11-Hour Nonstop Route In 5 Days: See Map Now",
+  "link": "https://simpleflying.com/delta-air-lines-launches-11-hour-nonstop-route-in-5-days/",
+  "summary": "When flights return on Saturday, it'll become the US's longest domestic route.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/aircraft-delta-air-lines.png",
+  "date": "2026-12-14T21:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "e49b841195e29614",
+  "title": "Epic Flight Academy Opens Wiley Post Airport Campus",
+  "link": "https://generalaviationnews.com/2026/12/14/epic-flight-academy-opens-wiley-post-airport-campus/",
+  "summary": "Aspiring aviators in the region gain new access to full- and part-time pilot certification courses through commercial and flight instructor ratings.",
+  "image": "",
+  "date": "2026-12-14T21:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere",
+   "civil"
+  ]
+ },
+ {
+  "id": "45c8cf9d9ec412f2",
+  "title": "Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice",
+  "link": "https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack-helicopters-last-roll-of-the-dice",
+  "summary": "The upgraded helicopter’s future may rest less on killing tanks than on intercepting one-way attack drones. ",
+  "image": "https://www.twz.com/wp-content/uploads/2026/12/Tiger-III-first-flight.jpg?quality=85",
+  "date": "2026-12-14T20:59:58+00:00",
+  "source": "twz",
+  "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "131b21d63abcf424",
+  "title": "Canadian pilot who reportedly dropped leaflets over Havana arrested in Florida on unrelated charge - CBC",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQlh5b1FZOUlhOVQyRHdCUS00bS1tV2J5b0U0X0FCR3NnekU3SjU4Ti1TR1JaSkczMHJYX3dvQTFIbnVjMmY5THhyZjdSR0YyQ1VMRE1UdERBZXpKU2tQTHpPb2Z0c0EySzlYMTROS3NMMEZDZDBlNFBYVTVfb0NkSWZ1dTVBUUNmbGduOHVn?oc=5",
+  "summary": "Canadian pilot who reportedly dropped leaflets over Havana arrested in Florida on unrelated charge CBC",
+  "image": "",
+  "date": "2026-12-14T20:46:48+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
   "lang": "en",
   "categories": [
    "legere"
@@ -36,6 +179,20 @@
   "date": "2026-12-14T20:22:51+00:00",
   "source": "avweb",
   "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "1fdc986165df429c",
+  "title": "3 key ingredients that can cure dry, cracked heels - The Washington Post",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFlJdk9jdUxsb05GT0tqT0VWem5xel9tMUlEd0pXMjZyM1AydFphZ3hpa2VQUGNvSzJyS2lKWUpWU1cyN3JtN2Y0M3NJNl85c0RuZUpzMVVpb2x0S1FFbUt3cDN2bkFTVmlOMUJ1bTdGY1VkMDc1MHZ0cnVFMGo0X1BZWEYyS1RnOUNySW9IR0xmdkY0QkRVclk5bHNtdUZKZlVBSXZmNjhSVHNpWkE?oc=5",
+  "summary": "3 key ingredients that can cure dry, cracked heels The Washington Post",
+  "image": "",
+  "date": "2026-12-14T20:07:48+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
   "lang": "en",
   "categories": [
    "legere"
@@ -352,6 +509,20 @@
   ]
  },
  {
+  "id": "09fbd6f90f40a855",
+  "title": "Ultra-léger et élégant, ce PC portable MSI Modern 14S sous Intel Core 7 perd 17 % avant Noël - Frandroid",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUklGS09CLS1tTTh0VkFJREF4cDhJaUlYZWE2aGRrMW1nOWRrbXBNdWhhVHJFS19zTW9NTTRoTVhHREJBb3VpWG1yM2tuM2VqcUJ4SGhLbTRFdEFYUlA4UHdiYllNMC1OWEJtZDcwcnp1cEVwSWNPc3I3SV9mVWlMSjlqckJ6NmY1MzNhcHBTdzFGVDZuZ2tkcWpVUEJEeUcxUlpnOWlhWThRSW5HcGdPb0JQUUw4VVNLcWJCcnl2cDZLdHJnWU11Vm1TV1VxSW8?oc=5",
+  "summary": "Ultra-léger et élégant, ce PC portable MSI Modern 14S sous Intel Core 7 perd 17 % avant Noël Frandroid",
+  "image": "",
+  "date": "2026-12-14T16:27:44+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "2a1966a6acd04a8c",
   "title": "Boeing révèle une commande de Sun PhuQuoc Airways pour des 777-9",
   "link": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/boeing-revele-une-commande-de-sun-phuquoc-airways-pour-des-777-9-20261214.html",
@@ -494,12 +665,26 @@
   ]
  },
  {
+  "id": "fc833429861586d5",
+  "title": "Comité de recherche du futur directeur ou directrice de l'ENS-PSL - PSL | ENS",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWltZlFKUzlzOUMwSEg0Z25URUU1M2h1bDFwT25RZzV6WmRMRkswQXJMVzBYT0VXQktZNHAtNUtCTDBoZVhGTVpITFRUUi1yUzQ3WlVkUVF1MWN5NmRPWnVkbThrczRFOFR4a1NaaS1nSkpsZFcyQ2Y1MVhGSzY4cFNkTXVoc0hTWHFiOUtBNkdRSVJXNkRVWlhpcGxOc2lU?oc=5",
+  "summary": "Comité de recherche du futur directeur ou directrice de l'ENS-PSL PSL | ENS",
+  "image": "",
+  "date": "2026-12-14T15:15:48+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "5b4dde21cf58dce0",
   "title": "San Bernardino County Fire acquires Pivotal Helix for emergency response - AirMed&Rescue",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdFl6dGdxams0dEx2ajRheVYyRVF4dmp1d3YzOEdrUmFrZElnb2M3X0FEUFhGRFQ1dl9pWGpyellQVGxNMlJWc01xNlEzRmVXMlJDN0FVaUx0LVh3Wng3NDU3Vk8xbFBMSHcwQmszTExzbnNROHkwamRvMzJvWk9KU01Yd3hzeUo4TXl0RnI5aUdQb3hrXzBWcXF2ZGlKOEg0cHdaNXZfS095QmVKcFJ1NWd3?oc=5",
   "summary": "San Bernardino County Fire acquires Pivotal Helix for emergency response AirMed&Rescue",
   "image": "",
-  "date": "2026-12-14T15:08:33+00:00",
+  "date": "2026-12-14T15:08:18+00:00",
   "source": "gnews-microlight",
   "source_name": "Google News – Microlight / ultralight",
   "lang": "en",
@@ -519,20 +704,6 @@
   "lang": "en",
   "categories": [
    "civil"
-  ]
- },
- {
-  "id": "fc833429861586d5",
-  "title": "Comité de recherche du futur directeur ou directrice de l'ENS-PSL - PSL | ENS",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWltZlFKUzlzOUMwSEg0Z25URUU1M2h1bDFwT25RZzV6WmRMRkswQXJMVzBYT0VXQktZNHAtNUtCTDBoZVhGTVpITFRUUi1yUzQ3WlVkUVF1MWN5NmRPWnVkbThrczRFOFR4a1NaaS1nSkpsZFcyQ2Y1MVhGSzY4cFNkTXVoc0hTWHFiOUtBNkdRSVJXNkRVWlhpcGxOc2lU?oc=5",
-  "summary": "Comité de recherche du futur directeur ou directrice de l'ENS-PSL PSL | ENS",
-  "image": "",
-  "date": "2026-12-14T14:56:10+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
   ]
  },
  {
@@ -3690,7 +3861,7 @@
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVTBKZlhyZHppblhOaHJBRjlfYzYwQTRQRFh6WVRDRkZKZ0l0Y2FuMGR5cmRURlF6UGRFNzNWZG00em1KSzVlV2tFSjRHblphbWZjNHpyS2RvZ0VFemZrVzNIR1V2ZXgyNFNEbndhek91RlNHSW1JeWVrZm5WVkFSZ285VQ?oc=5",
   "summary": "La Clayette. Deux membres du club d’ULM médaillés Le JSL",
   "image": "",
-  "date": "2026-12-10T13:23:42+00:00",
+  "date": "2026-12-10T13:17:00+00:00",
   "source": "gnews-ulm-fr",
   "source_name": "Google Actualités – ULM",
   "lang": "fr",
