@@ -1,16 +1,184 @@
 [
  {
-  "id": "d723b020a55dc994",
+  "id": "0505c6aeaece0d49",
   "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-14T18:30:56+00:00",
+  "date": "2026-12-14T20:32:08+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "cd282df3c1055b2e",
+  "title": "Carrier Tracker December 14, 2026: USS George Washington Returns Home To Japan",
+  "link": "https://www.twz.com/sea/navys-only-forward-deployed-carrier-uss-george-washington-returns-to-japan-after-combat-ops-against-iran",
+  "summary": "Washington's homecoming leaves two carrier strike groups and a fresh amphibious group in the Middle East. ",
+  "image": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-14-2026.png?quality=85",
+  "date": "2026-12-14T20:24:49+00:00",
+  "source": "twz",
+  "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "db9a494b73fb81ed",
+  "title": "UK Regulator Flags Unleaded Avgas Contamination Concerns",
+  "link": "https://avweb.com/aviation-news/uk-unleaded-avgas-contamination-concerns/",
+  "summary": "British aviation officials are seeking information from aircraft operators following reports of fuel system and engine contamination.",
+  "image": "",
+  "date": "2026-12-14T20:22:51+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "bb4780225fcede89",
+  "title": "Breeze Airways Launches 6 New Routes This Week: See Full List Now",
+  "link": "https://simpleflying.com/breeze-airways-launches-6-new-routes-this-week/",
+  "summary": "Palm Beach now has year-round Atlantic City flights alongside seasonal links to Columbus and Greenville-Spartanburg.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2549592055-golden_cropped-1.jpg",
+  "date": "2026-12-14T20:01:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "6754f07c7632433a",
+  "title": "How Long United Airlines' Island Hopper Flights Take Between Guam & Honolulu",
+  "link": "https://simpleflying.com/how-long-united-airlines-island-hopper-flights-take-guam-honolulu/",
+  "summary": "United Airlines' Island Hopper connects remote Pacific islands: discover how long a Boeing 737 journey between Guam and Honolulu really takes.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796995802938.jpg",
+  "date": "2026-12-14T20:01:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "8568893ae29c7b25",
+  "title": "Pilot who dropped pro-democracy leaflets over Cuba arrested while walking dog - The Washington Post",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLXAwSlZ4ZjdhNGRRbmpZWGNDeWFrRy1UVk9mNGFsUkllMTBNM19EanRaZm9na1NzUjdOcTd1YzgtVFh0WllzSGs3VGNheDh4WnZpbUpKRVZUWXFTOGxpcWo3VFYxWFdoWWVVTjk1UEljVy0zeHR1d1JqMXRZVnA1MklwS0QxVHEyLVQ3Rl9tRnFQR0w5VXk3dmhKRi14X2FpWThCVm9xMFhtRGNueTF5NlhfTjNBOFhLcWt4Z0h1YmRzUTBZanc?oc=5",
+  "summary": "Pilot who dropped pro-democracy leaflets over Cuba arrested while walking dog The Washington Post",
+  "image": "",
+  "date": "2026-12-14T20:01:01+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "a7af0250425b4c46",
+  "title": "FAA Approves MT-Propeller Four-Blade Upgrade for Piper PA-42",
+  "link": "https://generalaviationnews.com/2026/12/14/faa-approves-mt-propeller-four-blade-upgrade-for-piper-pa-42/",
+  "summary": "Turboprop operators gain increased cruise speed, lighter airframe weight, and improved ground clearance under newly granted supplemental type certification.",
+  "image": "",
+  "date": "2026-12-14T20:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "286f83970d31906b",
+  "title": "Cirrus Opens New Manufacturing Facility in Duluth",
+  "link": "https://avweb.com/aviation-news/cirrus-opens-new-manufacturing-facility/",
+  "summary": "The $3 million-plus investment adds manufacturing space ahead of the company's planned TRAC10 deliveries in 2027.",
+  "image": "",
+  "date": "2026-12-14T19:47:23+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "938c63db8773d1cf",
+  "title": "Indonesian Army helicopter crash kills six soldiers in West Java",
+  "link": "https://www.aerotime.aero/articles/indonesian-army-bell-412-helicopter-crash-west-java",
+  "summary": "An Indonesian Army Bell 412EP crashed in a tea plantation in West Java on December 13, 2026, killing… ",
+  "image": "",
+  "date": "2026-12-14T19:17:45+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "2ae7a8d09e41bef9",
+  "title": "Delta Air Lines Dropped The Boeing 717 In Minneapolis & Now Schedules It To Toronto For 16 Days",
+  "link": "https://simpleflying.com/delta-air-lines-dropped-boeing-717-minneapolis-schedules-toronto-16-days/",
+  "summary": "Delta's 717 now flies only from Atlanta and Detroit after leaving Minneapolis, but holiday flights to Toronto offer a rare 16-day window to catch it.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796899875680.jpg",
+  "date": "2026-12-14T19:02:32+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "26266e5149210267",
+  "title": "Delta Air Lines Launches 2 New Routes From Busiest Hub: See Map Now",
+  "link": "https://simpleflying.com/delta-air-lines-launches-2-new-routes-from-busiest-hub/",
+  "summary": "The seasonal Atlanta–Nantucket service runs on Saturdays on an E175, joining Delta's links from New York.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-skywest-e175-golden-hour.jpg",
+  "date": "2026-12-14T19:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "ecc945a4c97eaa7e",
+  "title": "Picture of the Day: Wind Turbines Above The Clouds",
+  "link": "https://generalaviationnews.com/2026/12/14/picture-of-the-day-wind-turbines-above-the-clouds/",
+  "summary": "Merry Beth Freienmuth submitted this photo and note: \"Can’t beat the views from little airplanes. Heading east over North Dakota in our Skywagon.\"",
+  "image": "",
+  "date": "2026-12-14T18:55:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "4e6eacf738e517dd",
+  "title": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
+  "link": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
+  "summary": "The F-15EX's role in the test is telling, as the jet is not even slated to control CCAs operationally, but it is clearly very well suited for the mission. ",
+  "image": "https://www.twz.com/wp-content/uploads/2026/12/f-15ex-yfq-44-emerald-flag-aim-120-fired-live-target.jpg?quality=85",
+  "date": "2026-12-14T18:42:13+00:00",
+  "source": "twz",
+  "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
   ]
  },
  {
@@ -3063,6 +3231,20 @@
   ]
  },
  {
+  "id": "366642a7c87efbd3",
+  "title": "AOPA Applauds House Passage of Aviation Mental Health, Medication Bills",
+  "link": "https://aopa.org/news-and-media/all-news/2026/december/10/pr-aopa-applauds-house-passage-of-aviation-mental-health-medication-bills?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "summary": "WASHINGTON—The Aircraft Owners and Pilots Association (AOPA) applauds the House of Representatives' passage of the John A. Hauser Mental Health in Aviation Act and the Aviation Medication Transparency Act. Both bills passed the Senate unanimously in September and now head to the…",
+  "image": "",
+  "date": "2026-12-10T23:29:00+00:00",
+  "source": "aopa",
+  "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "e844b0d32c612d73",
   "title": "Frantic Chase For Source Of Drones Over Langley AFB Detailed In New Documents",
   "link": "https://www.twz.com/air/police-logs-detail-frantic-hunt-for-drone-intruders-over-langley-afb",
@@ -5698,20 +5880,6 @@
   ]
  },
  {
-  "id": "992e882b0771a2b1",
-  "title": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys - Miami Herald",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcE95dFdwTG43ZDdEYUdiRHhPWE5nNlR6d2wzV1dPQzJ0cXZDU21TcTc0OGtqTEJwQ0hOSkhRd2hDM2RFZHJZVDEwZHNWem1keVZiVVd6RHRLQlphQ1ZxbHBHaVJvdHZTVjhLMll1Um9HSkZMVUVmMHVGSVVQNzFqOUIwNkZJamw2WjJvdl9EM03SAZABQVVfeXFMTjFhSFBZMTB1c3ZuR2lQTnNfcWJQb093T2lNcTN2ZHlsMVI0cHVPRFp1XzZwMEhTRVhuWUhFcWYxTkI1ZWFzNU5qOVlGYWt1SkM1cHYwNmxXc1hXZUlrdkxYQVFuVDBGV3RyS2NUX3Y0MzRVU1F2M2tBaWN2QW02UFNQVHVqTV9YTTQtX3dmd2pq?oc=5",
-  "summary": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys Miami Herald",
-  "image": "",
-  "date": "2026-12-04T20:56:42+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "abf1c46473e7a38c",
   "title": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
   "link": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
@@ -5807,6 +5975,20 @@
   "lang": "en",
   "categories": [
    "militaire"
+  ]
+ },
+ {
+  "id": "992e882b0771a2b1",
+  "title": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys - Miami Herald",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcE95dFdwTG43ZDdEYUdiRHhPWE5nNlR6d2wzV1dPQzJ0cXZDU21TcTc0OGtqTEJwQ0hOSkhRd2hDM2RFZHJZVDEwZHNWem1keVZiVVd6RHRLQlphQ1ZxbHBHaVJvdHZTVjhLMll1Um9HSkZMVUVmMHVGSVVQNzFqOUIwNkZJamw2WjJvdl9EM03SAZABQVVfeXFMTjFhSFBZMTB1c3ZuR2lQTnNfcWJQb093T2lNcTN2ZHlsMVI0cHVPRFp1XzZwMEhTRVhuWUhFcWYxTkI1ZWFzNU5qOVlGYWt1SkM1cHYwNmxXc1hXZUlrdkxYQVFuVDBGV3RyS2NUX3Y0MzRVU1F2M2tBaWN2QW02UFNQVHVqTV9YTTQtX3dmd2pq?oc=5",
+  "summary": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys Miami Herald",
+  "image": "",
+  "date": "2026-12-04T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
   ]
  },
  {
