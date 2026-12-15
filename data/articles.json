@@ -1,16 +1,58 @@
 [
  {
-  "id": "d723b020a55dc994",
+  "id": "0505c6aeaece0d49",
   "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-15T10:53:58+00:00",
+  "date": "2026-12-15T12:40:51+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "28159e80057f0186",
+  "title": "L’Arabie saoudite va entamer des négociations avec Lockheed Martin pour acquérir 48 chasseurs-bombardiers F-35A",
+  "link": "https://www.opex360.com/2026/12/15/larabie-saoudite-va-entamer-des-negociations-avec-lockheed-martin-pour-acquerir-48-chasseurs-bombardiers-f-35a/",
+  "summary": "Le 14 décembre, le président américain, Donald Trump, a confirmé que la Turquie était en bonne voie pour réintégrer le programme F-35, dont elle avait été exclue en 2019 pour avoir acquis, malgré son appartenance à l’Otan, quatre systèmes de défense aérienne S400 auprès de la…",
+  "image": "",
+  "date": "2026-12-15T11:47:36+00:00",
+  "source": "opex360",
+  "source_name": "Zone Militaire (opex360)",
+  "lang": "fr",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "099edfb4dd90e9e5",
+  "title": "Riyadh Air réceptionne son premier Airbus A321neo auprès d’AviLease",
+  "link": "https://www.journal-aviation.com/leasing-et-financement/riyadh-air-receptionne-son-premier-airbus-a321neo-aupres-davilease-20261215.html",
+  "summary": "La compagnie aérienne saoudienne Riyadh Air a réceptionné à Finkenwerder (Hambourg) son premier Airbus A321neo le 11 décembre, dans le cadre d’un contrat de location à long terme conclu avec […] L’article Riyadh Air réceptionne son premier Airbus A321neo auprès d’AviLease a été…",
+  "image": "",
+  "date": "2026-12-15T11:36:26+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "1f5c00cb60e9f02a",
+  "title": "Finistair relance ses vols vers Jersey et Aurigny cet hiver",
+  "link": "https://www.aerobuzz.fr/breves-transport-aerien/finistair-relance-ses-vols-vers-jersey-et-aurigny-cet-hiver/",
+  "summary": "À partir du 15 décembre, Finistair reprend sa liaison Brest-Jersey deux fois par semaine. Le Cessna Grand Caravan dessert aussi Aurigny, privée de traversées maritimes en hiver. Après une saison estivale assurée du 5 juin au 27 septembre, la compagnie bretonne rétablit sa…",
+  "image": "",
+  "date": "2026-12-15T11:30:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
   ]
  },
  {
@@ -187,7 +229,7 @@
   "id": "4d186a12973205a8",
   "title": "Supply-chain aéronautique : Comment une filière qui enchaîne les chocs se prépare au prochain",
   "link": "https://www.journal-aviation.com/actualites-industrie-aeronautique/supply-chain-aeronautique-nous-sommes-quasiment-en-gestion-de-crise-permanente-pierre-emmanuel-raux-thales-pour-le-podcast-de-laviation-20261215.html",
-  "summary": "La résilience est au cœur de ce troisième épisode du Podcast de l’Aviation. Depuis la crise sanitaire de 2020, la chaîne d’approvisionnement évolue dans une situation de crise permanente, avec […] L’article Supply-chain aéronautique : Comment une filière qui enchaîne les chocs…",
+  "summary": "Le Podcast de l’Aviation est de retour avec une série consacrée à la chaîne d’approvisionnement aéronautique. Durant cinq épisodes, il donne la parole à plusieurs acteurs majeurs de la filière, de toute taille, qui explorent les grands défis auxquels la filière française doit…",
   "image": "",
   "date": "2026-12-15T06:15:42+00:00",
   "source": "journal-aviation",
@@ -1361,7 +1403,7 @@
   "title": "Microsoft Azure outage forces IndiGo to cancel 287 flights",
   "link": "https://www.aerotime.aero/articles/indigo-flight-cancellations-microsoft-azure-outage",
   "summary": "IndiGo canceled 287 flights on December 14, 2026, after a global Microsoft Azure outage disrupted the airline’s reservation… ",
-  "image": "https://www.aerotime.aero/images/2026/03/G-JVOSrbYAAGGy0-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/03/G-JVOSrbYAAGGy0-80x80.jpg.webp",
   "date": "2026-12-14T11:40:00+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -2409,6 +2451,20 @@
   "lang": "fr",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "6c77e1355eafe093",
+  "title": "Avion, hélicoptère ou ULM acheté à un vendeur étranger : pouvez-vous l’assigner devant un tribunal français - Hassan KOHEN",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYnhCZTJOV25GNTJaczJhaUlJX1BrdHFEajVWOGZEQndrWmliUnU4Qnd0NG9rWHRuc3RsVmlrSEd0d3R3YTM4eEVXdFU4SlJMN0hCSlRSb0ZiekxzWHY0eEtQZlk2TGdKQ1h1NXlnVEpMYWpja2NYbncweGFyV3FMcUVPQW8xRFNaaEEzR3F2Zmtvc0pGZWc?oc=5",
+  "summary": "Avion, hélicoptère ou ULM acheté à un vendeur étranger : pouvez-vous l’assigner devant un tribunal français Hassan KOHEN",
+  "image": "",
+  "date": "2026-12-13T05:29:00+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
@@ -4172,7 +4228,7 @@
   "title": "France delivers more Mirage 2000 fighters to Ukraine to counter Russian drones",
   "link": "https://www.aerotime.aero/articles/france-ukraine-additional-mirage-2000-fighter-jets",
   "summary": "Ukraine has received additional Mirage 2000 fighter jets from France, the Ukrainian Ministry of Defense announced on December… ",
-  "image": "https://www.aerotime.aero/images/2024/10/Two-French-Dassault-Mirage-2000-5F-taxiing-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2024/10/Two-French-Dassault-Mirage-2000-5F-taxiing-80x80.jpg.webp",
   "date": "2026-12-10T14:51:50+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
