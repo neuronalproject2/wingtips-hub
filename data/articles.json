@@ -1,25 +1,11 @@
 [
  {
-  "id": "d723b020a55dc994",
-  "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
-  "image": "",
-  "date": "2026-12-15T20:29:27+00:00",
-  "source": "aopa",
-  "source_name": "AOPA (US)",
-  "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "d182d2444567992c",
   "title": "Training and Safety Tip: The perfect landing",
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/15/training-and-safety-tip-the-perfect-landing?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "My plan was to spend an hour in the pattern, focusing on landings. This might sound like something a student pilot would do, rather than a relaxing weekend activity for a 45-year veteran of flight who—literally—can't count how many times he's landed an airplane.",
   "image": "",
-  "date": "2026-12-15T20:29:27+00:00",
+  "date": "2026-12-15T23:59:00+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
@@ -33,12 +19,152 @@
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/15/airplane-aerial-photographers-needed?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "By Julie Belanger \"If it were easy, everyone would be doing it.\" Since we started our aerial photography business in 1994, that mantra has been our guiding principle. Aerial photography isn't easy. It demands flying precision, photographic skill, and the ability to safely…",
   "image": "",
-  "date": "2026-12-15T20:29:27+00:00",
+  "date": "2026-12-15T23:51:00+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "d723b020a55dc994",
+  "title": "The difference between 'named' and 'additional' insured",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
+  "image": "",
+  "date": "2026-12-15T22:25:35+00:00",
+  "source": "aopa",
+  "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "9d7d3793e1e16c83",
+  "title": "Concorde Battery Hosts Free Virtual Maintenance Training Series",
+  "link": "https://generalaviationnews.com/2026/12/15/concorde-battery-hosts-free-virtual-maintenance-training-series/",
+  "summary": "Aviation technicians can earn IA refresher or AMT credits through free online sessions covering rotorcraft, piston, and turbine aircraft maintenance.",
+  "image": "",
+  "date": "2026-12-15T22:08:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "ec13eebf337f3e20",
+  "title": "United Airlines Opens Massive 25,000-Square-Foot Lounge With Its Largest-Ever Outdoor Terrace",
+  "link": "https://simpleflying.com/united-airlines-opens-25000-foot-lounge-largest-outdoor-terrace/",
+  "summary": "United's largest San Francisco United Club features 500 seats and a sprawling outdoor terrace with panoramic airfield views.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/outdoor_airport_terrace_1920x1080.jpg",
+  "date": "2026-12-15T22:07:43+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "a21c57e1c5575bc5",
+  "title": "Nearly Half? The Percentage Regional Jets Fly Of All US Domestic Departures",
+  "link": "https://simpleflying.com/percentage-regional-jets-fly-all-us-domestic-departures/",
+  "summary": "Regional jets are vital for US aviation and connectivity across all states.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796995911563.jpg",
+  "date": "2026-12-15T22:00:19+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "a446c7e437ea969d",
+  "title": "El Al Boeing 787 strikes Delta Connection jet at JFK, injuring three",
+  "link": "https://www.aerotime.aero/articles/el-al-boeing-787-delta-connection-crj900-jfk-collision",
+  "summary": "Three people suffered minor injuries when an El Al Boeing 787-9 struck a Delta Connection regional jet during… ",
+  "image": "",
+  "date": "2026-12-15T21:52:34+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "6b370081471471d3",
+  "title": "We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch",
+  "link": "https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight",
+  "summary": "The missile is designed to double the range of the existing PrSM and give ground forces a greater ability to threaten ships across vast maritime theaters. ",
+  "image": "https://www.twz.com/wp-content/uploads/2026/12/PRSM-INCREMENT-4.jpg?quality=85",
+  "date": "2026-12-15T21:34:42+00:00",
+  "source": "twz",
+  "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "e0019f6ebc511408",
+  "title": "Search Continues for Missing Piper in New Hampshire",
+  "link": "https://avweb.com/aviation-news/missing-piper-new-hampshire/",
+  "summary": "National Guard joins search for aircraft that disappeared during a Sunday morning flight through the White Mountains.",
+  "image": "",
+  "date": "2026-12-15T21:17:51+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "c6a95c57c41435a3",
+  "title": "SkyWire Studio Launches Desktop Avionics Wiring CAD Software",
+  "link": "https://generalaviationnews.com/2026/12/15/skywire-studio-launches-desktop-avionics-wiring-cad-software/",
+  "summary": "Aircraft builders and maintenance shops gain offline drafting tools, DXF import, and automated parts lists for complex electrical panel designs.",
+  "image": "",
+  "date": "2026-12-15T21:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "5f28a0716365c690",
+  "title": "London-Bound Boeing 787 Crash Report May Never Be Made Public, India's Supreme Court Signals",
+  "link": "https://simpleflying.com/air-india-171-crash-report-may-never-be-made-public-supreme-court/",
+  "summary": "After missed deadlines, the AI171 crash report is due in January, but India's Supreme Court will decide if it's ever made public.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_1970460866_cropped.jpg",
+  "date": "2026-12-15T20:46:10+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "6f0bd0e9370b039d",
+  "title": "Southwest Airlines Confirms World's 1st Boeing 737 MAX 7 Flights: Launch Date & Map",
+  "link": "https://simpleflying.com/southwest-launches-worlds-1st-boeing-737-max-7-flights/",
+  "summary": "Southwest Airlines' long-awaited Boeing 737 MAX 7 will debut in March, with nearly 24,000 flights already scheduled.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/southwest_boeing_737_max_7_1920x1080.jpg",
+  "date": "2026-12-15T20:35:27+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
   ]
  },
  {
@@ -829,6 +955,20 @@
   ]
  },
  {
+  "id": "cdd522ce62c72495",
+  "title": "William BAKER Obituary - The Press Democrat",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LS0Zvb2t0dFBreXRMRGNYWURIek5fMHNoLVVDQnJpMXFCYnJFcVV1M1lvaGEzb1ZuS1Z2OFpKci1vMExTXzJKUkllVHVlWHhodEtRZDFQMVp3ekJkWGE5d0x0clhob0FhV0tpUUIzLU84VDZNMXNnT1Vn?oc=5",
+  "summary": "William BAKER Obituary The Press Democrat",
+  "image": "",
+  "date": "2026-12-15T10:33:07+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "1406234fb2a1dc47",
   "title": "UK to supply Ukraine with Storm Shadow missiles from RAF stockpile",
   "link": "https://www.aerotime.aero/articles/uk-ukraine-storm-shadow-missiles-raf-stockpile",
@@ -1329,7 +1469,7 @@
   "id": "46955c2f5af17f98",
   "title": "Somali Airlines flies again after 35 years",
   "link": "https://www.aerotime.aero/articles/somali-airlines-first-flight-35-years-nairobi",
-  "summary": "Somali Airlines flew 164 passengers from Mogadishu to Nairobi in an Airbus A320 on December 13, 2026, its… ",
+  "summary": "Somali Airlines flew 164 passengers from Mogadishu to Nairobi in a De Havilland Canada Dash 8-400 on December… ",
   "image": "",
   "date": "2026-12-14T21:14:35+00:00",
   "source": "aerotime",
@@ -2845,20 +2985,6 @@
   "lang": "fr",
   "categories": [
    "civil"
-  ]
- },
- {
-  "id": "cdd522ce62c72495",
-  "title": "William BAKER Obituary - The Press Democrat",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LS0Zvb2t0dFBreXRMRGNYWURIek5fMHNoLVVDQnJpMXFCYnJFcVV1M1lvaGEzb1ZuS1Z2OFpKci1vMExTXzJKUkllVHVlWHhodEtRZDFQMVp3ekJkWGE5d0x0clhob0FhV0tpUUIzLU84VDZNMXNnT1Vn?oc=5",
-  "summary": "William BAKER Obituary The Press Democrat",
-  "image": "",
-  "date": "2026-12-13T16:32:56+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
   ]
  },
  {
