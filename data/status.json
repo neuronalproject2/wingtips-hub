@@ -8,8 +8,8 @@
   "ok": true,
   "error": null,
   "items": 30,
-  "new": 2,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "new": 0,
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "journal-aviation",
@@ -20,8 +20,8 @@
   "ok": true,
   "error": null,
   "items": 20,
-  "new": 1,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "new": 0,
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "aeroweb",
@@ -33,7 +33,7 @@
   "error": null,
   "items": 30,
   "new": 0,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "aerovfr",
@@ -44,8 +44,8 @@
   "ok": true,
   "error": null,
   "items": 20,
-  "new": 1,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "new": 0,
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "lf5422",
@@ -57,7 +57,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "opex360",
@@ -69,7 +69,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "aviationist",
@@ -80,8 +80,8 @@
   "ok": true,
   "error": null,
   "items": 15,
-  "new": 1,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "new": 0,
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "twz",
@@ -93,7 +93,7 @@
   "error": null,
   "items": 33,
   "new": 0,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "breakingdefense-air",
@@ -105,7 +105,7 @@
   "error": null,
   "items": 15,
   "new": 0,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "aerotime",
@@ -116,8 +116,8 @@
   "ok": true,
   "error": null,
   "items": 100,
-  "new": 0,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "new": 3,
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "simpleflying",
@@ -128,8 +128,8 @@
   "ok": true,
   "error": null,
   "items": 10,
-  "new": 1,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "new": 3,
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "leeham",
@@ -141,7 +141,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "avweb",
@@ -153,7 +153,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "aopa",
@@ -165,7 +165,7 @@
   "error": null,
   "items": 97,
   "new": 1,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "ganews",
@@ -177,7 +177,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "easa-news",
@@ -189,7 +189,7 @@
   "error": null,
   "items": 50,
   "new": 31,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "easa-press",
@@ -201,7 +201,7 @@
   "error": null,
   "items": 50,
   "new": 36,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "easa-npa",
@@ -213,7 +213,7 @@
   "error": null,
   "items": 50,
   "new": 40,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "easa-opinions",
@@ -225,7 +225,7 @@
   "error": null,
   "items": 50,
   "new": 38,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "easa-regulations",
@@ -237,7 +237,7 @@
   "error": null,
   "items": 50,
   "new": 39,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "gnews-ulm-fr",
@@ -248,8 +248,8 @@
   "ok": true,
   "error": null,
   "items": 55,
-  "new": 3,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "new": 2,
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "gnews-ulm-be",
@@ -261,7 +261,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "gnews-regl-fr",
@@ -271,9 +271,9 @@
   "category": "reglementation",
   "ok": true,
   "error": null,
-  "items": 12,
-  "new": 0,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "items": 13,
+  "new": 1,
+  "checked": "2026-12-15T10:53:58+00:00"
  },
  {
   "id": "gnews-microlight",
@@ -285,6 +285,6 @@
   "error": null,
   "items": 34,
   "new": 1,
-  "checked": "2026-12-15T09:11:00+00:00"
+  "checked": "2026-12-15T10:53:58+00:00"
  }
 ]
