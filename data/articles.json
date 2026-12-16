@@ -1,5 +1,62 @@
 [
  {
+  "id": "d723b020a55dc994",
+  "title": "The difference between 'named' and 'additional' insured",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
+  "image": "",
+  "date": "2026-12-16T00:21:28+00:00",
+  "source": "aopa",
+  "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "59b2ce936f15b715",
+  "title": "Southwest Takes Delivery Of First Boeing 737 MAX 7 After 7-Year Wait",
+  "link": "https://simpleflying.com/southwest-delivery-1st-boeing-737-max-7-7-year-wait/",
+  "summary": "The MAX 7 is ready for its March 11 debut at Southwest.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/simpleflying-boeing-737-max-7-southwest-airlines-1793554794964.jpg",
+  "date": "2026-12-16T00:16:14+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "dc3805726502b6cc",
+  "title": "Why Late Generation Embraer E175 Winglets Are Completely Different Compared To Early Models & The E170",
+  "link": "https://simpleflying.com/why-late-generation-emberaer-e175-winglets-completely-different-early-models-e170/",
+  "summary": "Heavy US demand and strict regional fleet limits helped shape an upgrade whose most visible clue sits at each wingtip.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797096410611.png",
+  "date": "2026-12-16T00:00:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "0b8a14a0fb7966b5",
+  "title": "Unmanned R44 AIRTRUCK Completes 100-Mile Offshore Cargo Flight",
+  "link": "https://generalaviationnews.com/2026/12/15/unmanned-r44-airtruck-completes-100-mile-offshore-cargo-flight/",
+  "summary": "Aviation Academy of Louisiana and Rotor Technologies recently completed a 100-nautical-mile offshore cargo mission using a Robinson Unmanned R44 AIRTRUCK. Operating without a pilot aboard across coastal waters and a remote airport cargo exchange, the flight highlights new…",
+  "image": "",
+  "date": "2026-12-16T00:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere",
+   "civil"
+  ]
+ },
+ {
   "id": "d182d2444567992c",
   "title": "Training and Safety Tip: The perfect landing",
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/15/training-and-safety-tip-the-perfect-landing?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
@@ -28,17 +85,88 @@
   ]
  },
  {
-  "id": "d723b020a55dc994",
-  "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
+  "id": "f0b6babe2698755c",
+  "title": "Balancing Backlogs and Launching Next-Generation Aircraft",
+  "link": "https://leehamnews.com/2026/12/15/balancing-backlogs-and-launching-next-generation-aircraft/",
+  "summary": "By Andreas Spaeth • Contributing Writer December 15, 2026 Commercial aerospace has two big-picture challenges that must be balanced in the next decade-plus: Setting up new industrial systems to build long-awaited Next Generation Single Aisle (NGSA) airliners, possibly... Read…",
   "image": "",
-  "date": "2026-12-15T22:25:35+00:00",
-  "source": "aopa",
-  "source_name": "AOPA (US)",
+  "date": "2026-12-15T23:11:52+00:00",
+  "source": "leeham",
+  "source_name": "Leeham News",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "6b5449a2bb275b2a",
+  "title": "Aviation Museum Opens Holiday Gingerbread Airplane Exhibit",
+  "link": "https://generalaviationnews.com/2026/12/15/aviation-museum-opens-holiday-gingerbread-airplane-exhibit/",
+  "summary": "Visitors can cast ballots for their favorite candy-decorated edible aircraft designs crafted by families in Londonderry, New Hampshire.",
+  "image": "",
+  "date": "2026-12-15T23:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "be23f229908fbe02",
+  "title": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
+  "link": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
+  "summary": "Fielding significant numbers of fully operational MUSVs in the near-term seems unrealistic, pointing to a blockade that could last many more months, if not years. ",
+  "image": "https://www.twz.com/wp-content/uploads/2026/12/MUSV-Middle-East-Blockade-Saronic-Marauder-1.jpg?quality=85",
+  "date": "2026-12-15T22:53:16+00:00",
+  "source": "twz",
+  "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "a37534b65fc1f636",
+  "title": "Airbus To Grow US A350 Plant 50% To 12 Aircraft Monthly With $200M+ Investment",
+  "link": "https://simpleflying.com/airbus-growus-a350-plant-50pc-12-aircraft-monthly-200m-investment/",
+  "summary": "Airbus's Kinston, North Carolina site will add over 300,000 square feet and 300 jobs to feed its A350 ramp-up toward rate 12 by 2028.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus-a350-900.jpg",
+  "date": "2026-12-15T22:41:33+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "5f53ff7cd57ad88c",
+  "title": "Here's What Cabin Crew Notice About Passengers Flying Business Class For The 1st Time",
+  "link": "https://simpleflying.com/what-cabin-crew-notice-about-passengers-flying-business-class-for-1st-time/",
+  "summary": "Premium cabin demand has only continued to grow.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/1st-time.jpg",
+  "date": "2026-12-15T22:30:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "ff5965b45757938a",
+  "title": "Trump backs F-35 sale to Turkey after S-400 pledge",
+  "link": "https://www.aerotime.aero/articles/trump-turkey-f-35-sale-s-400-pledge",
+  "summary": "US President Donald Trump promised Turkey quick delivery of Lockheed Martin F-35 fighter jets, a day after saying… ",
+  "image": "",
+  "date": "2026-12-15T22:26:34+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
   ]
  },
  {
