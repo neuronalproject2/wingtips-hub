@@ -1,5 +1,76 @@
 [
  {
+  "id": "d723b020a55dc994",
+  "title": "The difference between 'named' and 'additional' insured",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
+  "image": "",
+  "date": "2026-12-16T22:42:54+00:00",
+  "source": "aopa",
+  "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "ef5f1f3b1762521e",
+  "title": "8 Long-Haul Business Class Products That Just Got A Major Upgrade & Are Worth Booking Right Now",
+  "link": "https://simpleflying.com/long-haul-business-class-major-upgrades-worth-booking/",
+  "summary": "Some business class products get the job done, but others punch well above their weight.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/05/untitled-design-1-1.png",
+  "date": "2026-12-16T22:30:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "fc4ce21a4a42c235",
+  "title": "United Express Bombardier CRJ550 Emergency Lands In Newark Due To Ice Build-Up At 16,000 Feet",
+  "link": "https://simpleflying.com/united-bombardier-crj550-emergency-lands-newark-ice-build-up-16000-feet/",
+  "summary": "The Washington-bound regional jet returned to Newark after its pilots reported heavy icing and a wing anti-icing system malfunction.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/123119_planes-193-1.jpg",
+  "date": "2026-12-16T22:04:51+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "d4ccf942c3c59f73",
+  "title": "Why Qatar's Gifted Boeing 747-8 Had Serious Security Gaps When It Entered Service As Interim Air Force One",
+  "link": "https://simpleflying.com/why-qatar-gifted-boeing-747-8-serious-security-gaps-entered-service-interim-air-force-one/",
+  "summary": "Trump has continued to use his new 747-8 despite it not meeting Air Force One's strict security standards.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796879808146.jpg",
+  "date": "2026-12-16T22:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "27ac9fca8f3b0435",
+  "title": "Freeman Holdings Group Merges Two FBOs at KBFL",
+  "link": "https://generalaviationnews.com/2026/12/16/freeman-holdings-group-merges-two-fbos-at-kbfl/",
+  "summary": "The consolidation merges existing operations in California's Central Valley into a unified general aviation hub with future expansion planned.",
+  "image": "",
+  "date": "2026-12-16T22:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "abd6116793f519d9",
   "title": "Cyber concern arrives at the GA panel",
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/16/cyber-concern-arrives-at-the-ga-panel?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
@@ -14,17 +85,17 @@
   ]
  },
  {
-  "id": "d723b020a55dc994",
-  "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
+  "id": "43a3e537c25d06d0",
+  "title": "United Express jet declares two emergencies in a day over anti-icing malfunction",
+  "link": "https://www.aerotime.aero/articles/united-express-jet-two-emergencies-anti-icing-malfunction",
+  "summary": "A United Express regional jet made two emergency landings on December 15, 2026, after experiencing repeated problems with… ",
   "image": "",
-  "date": "2026-12-16T21:47:06+00:00",
-  "source": "aopa",
-  "source_name": "AOPA (US)",
+  "date": "2026-12-16T21:39:56+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
   "lang": "en",
   "categories": [
-   "legere"
+   "civil"
   ]
  },
  {
@@ -975,7 +1046,7 @@
   "title": "Air Tahiti Nui returns to Sydney after 17 years with nonstop flight from Papeete",
   "link": "https://www.aerotime.aero/articles/air-tahiti-nui-returns-to-sydney-after-17-years-with-nonstop-flight-from-papeete",
   "summary": "Air Tahiti Nui has launched nonstop flights between Papeete and Sydney, giving Australian travelers a direct link to… ",
-  "image": "https://www.aerotime.aero/images/2026/03/Untitled-design-15-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/03/Untitled-design-15-80x80.jpg.webp",
   "date": "2026-12-16T10:29:17+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -1207,20 +1278,6 @@
   "categories": [
    "legere",
    "militaire"
-  ]
- },
- {
-  "id": "b4e6991d5aba9df1",
-  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
-  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
-  "image": "",
-  "date": "2026-12-16T04:10:05+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
   ]
  },
  {
@@ -2299,7 +2356,7 @@
   "title": "TAT Technologies to acquire TurbineAero’s APU MRO business",
   "link": "https://www.aerotime.aero/articles/tat-technologies-turbineaero-apu-mro-acquisition",
   "summary": "Israel’s TAT Technologies has agreed to acquire the auxiliary power unit (APU) maintenance, repair and overhaul (MRO) business… ",
-  "image": "https://www.aerotime.aero/images/2026/11/Untitled-Design-2026-11-11T175511.363-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/11/Untitled-Design-2026-11-11T175511.363-80x80.jpg.webp",
   "date": "2026-12-15T13:23:35+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -3782,7 +3839,7 @@
   "title": "Microsoft Azure outage forces IndiGo to cancel 287 flights",
   "link": "https://www.aerotime.aero/articles/indigo-flight-cancellations-microsoft-azure-outage",
   "summary": "IndiGo canceled 287 flights on December 14, 2026, after a global Microsoft Azure outage disrupted the airline’s reservation… ",
-  "image": "https://www.aerotime.aero/images/2026/03/G-JVOSrbYAAGGy0-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/03/G-JVOSrbYAAGGy0-80x80.jpg.webp",
   "date": "2026-12-14T11:40:00+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -5733,6 +5790,20 @@
   "lang": "fr",
   "categories": [
    "militaire"
+  ]
+ },
+ {
+  "id": "b4e6991d5aba9df1",
+  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
+  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
+  "image": "",
+  "date": "2026-12-11T17:57:05+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
