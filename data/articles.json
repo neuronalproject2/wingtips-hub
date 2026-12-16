@@ -1,16 +1,72 @@
 [
  {
-  "id": "d723b020a55dc994",
+  "id": "0505c6aeaece0d49",
   "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-16T16:50:12+00:00",
+  "date": "2026-12-16T17:43:55+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "3739d7841d856979",
+  "title": "General Atomics a relancé la production de drones MQ-9A Reaper Block 5",
+  "link": "https://www.opex360.com/2026/12/16/general-atomics-a-relance-la-production-de-drones-mq-9a-reaper-block-5/",
+  "summary": "Pour tenir ses contrats opérationnels, l’US Air Force doit disposer d’au moins 189 drones MALE [Moyenne Altitude Longue Endurance], comme le MQ-9A Reaper de General Atomics. Seulement, à cause notamment des pertes subies lors de l’opération Rough Rider, menée au Yémen contre les…",
+  "image": "",
+  "date": "2026-12-16T17:28:31+00:00",
+  "source": "opex360",
+  "source_name": "Zone Militaire (opex360)",
+  "lang": "fr",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "eb49a6efdd88c615",
+  "title": "Osage Nation Breaks Ground on new Drone Facility",
+  "link": "https://generalaviationnews.com/2026/12/16/osage-nation-breaks-ground-on-new-drone-facility/",
+  "summary": "Construction has begun on the new 44,000-square-foot Skyway Range Command Center and Manufacturing Facility in Tulsa, Oklahoma. Backed by more than $7 million in initial investment, the project aims to support unmanned aerial systems companies and create over 100 jobs across…",
+  "image": "",
+  "date": "2026-12-16T17:08:22+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "76f8bccc29e12e22",
+  "title": "American Airlines Restarts 9-Hour Route After 19 Years: See Map Now",
+  "link": "https://simpleflying.com/american-airlines-restarts-9-hour-route-after-19-years/",
+  "summary": "This will be its second nonstop route to Hawaii from its third busiest hub.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/821-american-airlines-boeing-787-8-robin-guess-_-shutterstock.jpg",
+  "date": "2026-12-16T17:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "be8e1b4e4326fe0d",
+  "title": "How Many Hours Airline Pilots Need Before Flying A Boeing 787 Dreamliner",
+  "link": "https://simpleflying.com/how-many-hours-airline-pilots-need-flying-boeing-787-dreamliner/",
+  "summary": "Flying the Boeing 787 takes far more than 1,500 hours. FAA rules, type ratings, line training and seniority determine who gets the Dreamliner cockpit.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796218606126.jpg",
+  "date": "2026-12-16T17:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
   ]
  },
  {
@@ -3174,7 +3230,7 @@
  },
  {
   "id": "83afda8985c67d61",
-  "title": "The Wing That Fails Differently: Analyzing Comac’s Blown-Lift Commuter",
+  "title": "The Wing That Fails Differently: Analyzing Comac’s Blown-Lift Airliner",
   "link": "https://leehamnews.com/2026/12/14/the-wing-that-fails-differently-analyzing-comacs-blown-lift-commuter/",
   "summary": "By Gustavo Collantes • Contributing Writer December 14, 2026 The first footage I saw of Comac's CE-25A looked so odd that I wondered whether it was AI-generated-. What held my attention was the propulsion: five ducted fans per... Read More ",
   "image": "",
@@ -9671,6 +9727,20 @@
   "title": "Collision à l'atterrissage entre deux ULM à Baisy-Thy: plusieurs personnes blessées - L'Avenir",
   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVmlScmdVVVFZb291TmhjM085V2U1QWV4WjV1YkR1SGhqaW10THU3ZElSSUlEVTd6SEZaNi0wcVZIWFFpUlh5NFBFNU9oX04ybHdRenhiWllnbXRqbXU1SGtaU25ZZTRXM2taRnRuc2VCazlweGIySzRnWjJFZTFNNVoxakVNTDVaUjRwLXAzeWJ2ZTRSc2R5UFBMQ1U0TVpkNkpDWjBEclN6WUQwZDg0b2ZQZ2NkMF9rN21hSnY5RE5jSTZTeUwwZ2xmVFlvQk9hY2tXUWJhXzRQLXlqNUpCdS1Ia1d6eGstRHpoX2p4WThHZlV0bmV3Q2pn?oc=5",
   "summary": "Collision à l'atterrissage entre deux ULM à Baisy-Thy: plusieurs personnes blessées L'Avenir",
+  "image": "",
+  "date": "2026-11-22T08:00:00+00:00",
+  "source": "gnews-ulm-be",
+  "source_name": "Google Actualités – ULM Belgique",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "0530478fae41501a",
+  "title": "Collision à l'atterrissage entre deux ULM dans un club de Genappe (PHOTOS) - DHnet",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkZta2FJN2Nwc3MweXZHaS00T1dpSndXMXVQdmRxVVB5ZGhpRndlVnBkcExIT0VWWkItLXZ6Yzh6OFN0N3dGRGIwNEZLQjhRaHNfZHhueE1IZWJrSlowSEFWa25KRlNUeHhPOWhzN01lR3hSVnhfaVIyRk9UWDdtb2tKUm9KbFVEbFVtZWpmT2dnN3JvZWNCc1RqZkpYbHJZSWk4dzhENXBDVHBjbWNTalQzcktZZ1JtMGRzQ0hVLU92VWFaWVRv?oc=5",
+  "summary": "Collision à l'atterrissage entre deux ULM dans un club de Genappe (PHOTOS) DHnet",
   "image": "",
   "date": "2026-11-22T08:00:00+00:00",
   "source": "gnews-ulm-be",
