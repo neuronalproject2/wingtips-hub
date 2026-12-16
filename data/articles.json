@@ -1,16 +1,226 @@
 [
  {
-  "id": "d723b020a55dc994",
-  "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
+  "id": "abd6116793f519d9",
+  "title": "Cyber concern arrives at the GA panel",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/16/cyber-concern-arrives-at-the-ga-panel?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "summary": "Dynon Avionics may be the first general aviation company to be publicly flagged for a potential cybersecurity vulnerability, though the company that raised that flag said more will follow. The risk of any aircraft instruments or onboard systems being hacked remains largely…",
   "image": "",
-  "date": "2026-12-16T19:46:30+00:00",
+  "date": "2026-12-16T21:47:24+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "d723b020a55dc994",
+  "title": "The difference between 'named' and 'additional' insured",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
+  "image": "",
+  "date": "2026-12-16T20:50:24+00:00",
+  "source": "aopa",
+  "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "3891c2bd8060248e",
+  "title": "Industry Holds Breath on Boeing’s 777X Certification Timeline",
+  "link": "https://leehamnews.com/2026/12/16/industry-holds-breath-on-boeings-777x-certification-timeline/",
+  "summary": "By Howard Hardee • Editor December 16, 2026 When Kelly Orberg took over as Boeing's chief executive in August 2024, he emphasized that the company's operational and financial recovery would not be linear. Setbacks were a near-certainty. Well,... Read More ",
+  "image": "",
+  "date": "2026-12-16T20:44:24+00:00",
+  "source": "leeham",
+  "source_name": "Leeham News",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "0e6dd804e8bfe9e2",
+  "title": "Grève de Noël : les pilotes d'Air France lèvent leur préavis, la CGT et FO maintiennent celui d'ADP",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/greve-de-noel-les-pilotes-dair-france-levent-leur-preavis-la-cgt-et-fo-maintiennent-celui-dadp",
+  "summary": "Les syndicats d'Air France ont levé le 12 décembre leur préavis de grève chez Air France (17–26 décembre 2026) après un amendement budgétaire à l'Assemblée nationale, mais la CGT et FO maintiennent celui chez ADP du 17 au 20 décembre à CDG et Orly.",
+  "image": "",
+  "date": "2026-12-16T20:43:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "e7fa4d067d7d9f0c",
+  "title": "Qatar Airways Finally Receives Its First Airbus A321neo With Lie-Flat Business Class, 6 Years Late",
+  "link": "https://simpleflying.com/qatar-airways-first-airbus-a321neo-business-class/",
+  "summary": "Unlike its 236-seat regional counterparts, the new aircraft pairs 16 lie-flat seats with a 4,000-nautical-mile range.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a321neo-qatar-airways_cropped.jpg",
+  "date": "2026-12-16T20:25:45+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "53c5b41ebee4043c",
+  "title": "New Sentinel ICBM costs rise again in newest estimate, up to $185 billion",
+  "link": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/",
+  "summary": "Officials are aiming for a lower bound cost of $155 billion, reasoning that the multi-decade effort could present some opportunities for cost savings.",
+  "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/04/220405_USAF_sentinel_gfx-1024x576.png",
+  "date": "2026-12-16T20:19:29+00:00",
+  "source": "breakingdefense-air",
+  "source_name": "Breaking Defense – Air",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "a2612a1c1ea1be79",
+  "title": "Premier vol d’expérimentation avec IA embarquée sur Mirage 2000D",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/premier-vol-dexperimentation-avec-ia-embarquee-sur-mirage-2000d",
+  "summary": "Transformé en banc d’expérimentation dédié au combat aérien collaboratif dans le cadre du projet HypAIRion, le Mirage 2000D a effectué le premier test en vol d’un logiciel IA, spécialisé dans la construction de trajectoires optimisées dans des espaces aériens défendus.",
+  "image": "",
+  "date": "2026-12-16T20:18:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "cf48ae930fcc0f09",
+  "title": "French bee présente ses perspectives pour 2027",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/french-bee-presente-ses-perspectives-pour-2027",
+  "summary": "Lors de sa conférence de presse du 8 décembre 2026, French bee a présenté son programme 2027 depuis Paris-Orly 4, marqué par l'ouverture de Malé et Colombo dès le 19 décembre 2026, le lancement d'une application mobile au T1 2027 et cinq priorités stratégiques.",
+  "image": "",
+  "date": "2026-12-16T20:14:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "bf5aa706f6589a19",
+  "title": "Oil Tankers Face New Threat In Northern Persian Gulf",
+  "link": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
+  "summary": "The strikes, far from the Strait of Hormuz, mark a new turn in the simmering Middle East conflict. ",
+  "image": "https://www.twz.com/wp-content/uploads/2026/12/AttackedIraqTankerSumer.jpg?quality=85",
+  "date": "2026-12-16T20:11:44+00:00",
+  "source": "twz",
+  "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "918efee2a3b3ab3b",
+  "title": "Trafic Icelandair novembre 2026 : 333 000 passagers, rendement en hausse de 10 % et fret à +7 %",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/trafic-icelandair-novembre-2026-333-000-passagers-rendement-en-hausse-de-10-et-fret-a-7",
+  "summary": "Icelandair a transporté 333 000 passagers en novembre 2026 (-4 % sur un an) pour 4,76 millions depuis janvier (+1 %). Le rendement progresse de 10 %, le fret de 7 % et le leasing de 6 %, malgré une ponctualité affectée par la météo aux États-Unis.",
+  "image": "",
+  "date": "2026-12-16T20:06:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "e6578438524c6027",
+  "title": "American, Delta & 11 Others Ditch 23 US-Europe Routes For Summer 2027 [Full List]",
+  "link": "https://simpleflying.com/american-delta-11-others-ditch-23-us-europe-routes-for-summer-2027/",
+  "summary": "Despite the cuts, record flights from the US to Europe will be available next summer...",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/delta-air-lines-boeing-757-1.png",
+  "date": "2026-12-16T20:01:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "3f345536effa75b9",
+  "title": "5 Reasons Why Budget Airlines Struggle To Fly Across The Atlantic",
+  "link": "https://simpleflying.com/5-reasons-budget-airlines-struggle-fly-across-atlantic/",
+  "summary": "From Norwegian to Norse Atlantic, five fundamental challenges explain why budget airlines struggle to make low-cost transatlantic flying profitable.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/transatlantic.png",
+  "date": "2026-12-16T20:01:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "030169f6e4fbc257",
+  "title": "Cathay Pacific ouvre un nouveau salon au Terminal 6 de l’aéroport JFK de New York",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/cathay-pacific-ouvre-un-nouveau-salon-au-terminal-6-de-laeroport-jfk-de-new-york",
+  "summary": "Cathay Pacific proposera aux passagers son expérience de salon primée à New York dès le 15 décembre 2026.",
+  "image": "",
+  "date": "2026-12-16T20:00:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "cb5ac47d62681866",
+  "title": "Sheltair, Avfuel Award $30,000 in Aviation Scholarships",
+  "link": "https://generalaviationnews.com/2026/12/16/sheltair-avfuel-award-30000-in-aviation-scholarships/",
+  "summary": "Six aspiring pilots, technicians, and industry leaders will advance their careers through educational grants targeting hands-on training and certification.",
+  "image": "",
+  "date": "2026-12-16T20:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "b208a014ef016cf3",
+  "title": "easyJet lance un nouveau vol direct entre Lyon et Londres-Southend jusqu'au 21 février 2027",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/easyjet-lance-un-nouveau-vol-direct-entre-lyon-et-londres-southend-jusquau-21-fevrier-2027",
+  "summary": "Depuis le 3 décembre 2026 et jusqu'au 21 février 2027, easyJet relie Lyon à Londres-Southend en 1h35 à raison de deux vols par semaine les jeudis et dimanches pour les fêtes de fin d'année et l'hiver.",
+  "image": "",
+  "date": "2026-12-16T19:55:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "ab894c932856f63e",
+  "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
+  "link": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
+  "summary": "The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and supply issues persisted.",
+  "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/07/kadena-scaled-e1720024672342-1024x577.jpg",
+  "date": "2026-12-16T19:50:00+00:00",
+  "source": "breakingdefense-air",
+  "source_name": "Breaking Defense – Air",
+  "lang": "en",
+  "categories": [
+   "militaire"
   ]
  },
  {
@@ -29,7 +239,7 @@
  },
  {
   "id": "b9411c24f64a983c",
-  "title": "Researchers: Hacker Expose 742,000 Frontier Airlines Booking Records Dating Back To 2018",
+  "title": "Researchers: Hacker Exposes 742,000 Frontier Airlines Booking Records Dating Back To 2018",
   "link": "https://simpleflying.com/hacker-exposes-742000-frontier-airlines-booking-records-2018-researchers/",
   "summary": "Cybersecurity researchers have uncovered hundreds of thousands of Frontier Airlines booking records, including passengers' sensitive payment card info",
   "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/061124_airfield_frontier_faa_tow.jpg",
@@ -912,6 +1122,20 @@
   "categories": [
    "legere",
    "militaire"
+  ]
+ },
+ {
+  "id": "b4e6991d5aba9df1",
+  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
+  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
+  "image": "",
+  "date": "2026-12-16T04:10:05+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
@@ -5410,20 +5634,6 @@
   "lang": "fr",
   "categories": [
    "militaire"
-  ]
- },
- {
-  "id": "b4e6991d5aba9df1",
-  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
-  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
-  "image": "",
-  "date": "2026-12-11T17:57:05+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
   ]
  },
  {
