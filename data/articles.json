@@ -1,16 +1,128 @@
 [
  {
-  "id": "d723b020a55dc994",
+  "id": "0505c6aeaece0d49",
   "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-16T14:02:26+00:00",
+  "date": "2026-12-16T14:57:00+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "3fc444093ab994e0",
+  "title": "Le drame du DC-10 du mont Erebus a (enfin) son mémorial national",
+  "link": "https://www.aerobuzz.fr/transport-aerien/le-drame-du-dc-10-du-mont-erebus-a-enfin-son-memorial-national/",
+  "summary": "A Christchurch, en Nouvelle-Zélande, ce dimanche 13 décembre, le mémorial du drame du vol Air New Zealand 901 a été inauguré. Le 28 novembre 1979, lors d’un survol de l’Antarctique, le DC-10-30 ZK-NZP s’était écrasé contre cet ancien volcan de l’ïle de Ross. Il n’y avait eu…",
+  "image": "",
+  "date": "2026-12-16T14:55:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "69d8177b874bcb08",
+  "title": "Nuclear threats justify further investment in the Sentinel ICBM",
+  "link": "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm/",
+  "summary": "It is vital the Air Force keep Sentinel on track, argue two scholars from the Mitchell Institute.",
+  "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/07/SentinelMissile_Twilight_Angle-0030-1024x576.jpg",
+  "date": "2026-12-16T14:48:25+00:00",
+  "source": "breakingdefense-air",
+  "source_name": "Breaking Defense – Air",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "883111e2fd298f11",
+  "title": "Germany gets first look at how France rehearses a nuclear strike",
+  "link": "https://www.aerotime.aero/articles/germany-observes-french-nuclear-strike-exercise-poker",
+  "summary": "German government officials and military experts observed a simulated French nuclear strike for the first time on December… ",
+  "image": "https://www.aerotime.aero/images/operation_poker_french_nuclear_air_forces_exercise-1024x683.png",
+  "date": "2026-12-16T14:37:14+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "510bcc3c0f44ffc5",
+  "title": "How a new generation of clients is reshaping private aviation",
+  "link": "https://www.aerotime.aero/articles/new-generation-clients-reshaping-private-aviation",
+  "summary": "The private aviation industry is facing a shift in both who its customers are and what they expect… ",
+  "image": "",
+  "date": "2026-12-16T14:28:46+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "d2c540913eb06071",
+  "title": "Six Fired For Timecard Fraud After LaGuardia Accident",
+  "link": "https://avweb.com/aviation-news/dot-fires-six-controllers-timecard-fraud/",
+  "summary": "Six controllers have been dismissed for timecard fraud. A new DOT OIG audit will examine FAA attendance controls following the fatal LaGuardia collision.",
+  "image": "",
+  "date": "2026-12-16T14:28:46+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "a3e82851398c4cc5",
+  "title": "Ryanair quitte Airlines for Europe",
+  "link": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/ryanair-quitte-airlines-for-europe-20261216.html",
+  "summary": "Ryanair claque la porte d’Airlines for Europe. La low-cost irlandaise a confirmé le 15 décembre qu’elle quittait l’alliance, qu’elle a co-fondée. Elle accuse Air France-KLM et Lufthansa d’avoir décrédibilisé l’alliance […] L’article Ryanair quitte Airlines for Europe a été…",
+  "image": "",
+  "date": "2026-12-16T14:20:52+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "7c68672c345bb10a",
+  "title": "Flat Left Tire Leads to Loss of Control",
+  "link": "https://generalaviationnews.com/2026/12/16/flat-left-tire-leads-to-loss-of-control/",
+  "summary": "Probable Cause: The pilot’s inability to maintain directional control during landing with a flat tire.",
+  "image": "",
+  "date": "2026-12-16T14:09:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "5c93a68e50b59e95",
+  "title": "Austrian Airlines to launch Seoul and Perth, first European nonstop to Australia",
+  "link": "https://www.aerotime.aero/articles/austrian-airlines-to-launch-seoul-and-perth-first-european-nonstop-to-australia",
+  "summary": "Austrian Airlines will add two new long-haul destinations from Vienna in 2027: Seoul, starting May 3, 2027, and… ",
+  "image": "https://www.aerotime.aero/images/2026/12/bussy-baba-767-80x80.jpeg",
+  "date": "2026-12-16T13:58:38+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
   ]
  },
  {
@@ -310,6 +422,20 @@
   ]
  },
  {
+  "id": "faba2d133ea53c36",
+  "title": "Vers un changement de régime en France ? - Le Grand Continent",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbW1zcVB4ODM5bEtST0dwRTlVSkdRUHRCVlo0dzJaVkQwa1Jtd1Y3NmxHUDhqUW5xMks2ZjVlaWJFc0tEMlItakN4U1pYZEJqNDJvUmptQnZoSnN6bE5tbnlVbFNmYkhWWmdOaGM1dEh1R1Z5bnVWTUdmcWpSb1Y3NUN2dw?oc=5",
+  "summary": "Vers un changement de régime en France ? Le Grand Continent",
+  "image": "",
+  "date": "2026-12-16T08:50:20+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "0e645afb5ec85054",
   "title": "NOËL 26 / « La guerre aérienne », une mise en perspective bienvenue",
   "link": "https://www.aerobuzz.fr/culture-aero/noel-26-la-guerre-aerienne-une-mise-en-perspective-bienvenue/",
@@ -434,6 +560,20 @@
   "categories": [
    "legere",
    "militaire"
+  ]
+ },
+ {
+  "id": "b4e6991d5aba9df1",
+  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
+  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
+  "image": "",
+  "date": "2026-12-16T04:10:05+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
@@ -4903,20 +5043,6 @@
   "lang": "fr",
   "categories": [
    "militaire"
-  ]
- },
- {
-  "id": "b4e6991d5aba9df1",
-  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
-  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
-  "image": "",
-  "date": "2026-12-11T17:57:05+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
   ]
  },
  {
