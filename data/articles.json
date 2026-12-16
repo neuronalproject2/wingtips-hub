@@ -5,12 +5,83 @@
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-16T18:53:02+00:00",
+  "date": "2026-12-16T19:46:30+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "a9d839e77c5978e8",
+  "title": "FAA Proposes New Guidance For Detecting Water In Aircraft Fuel",
+  "link": "https://avweb.com/aviation-news/faa-proposes-new-guidance-water-in-fuel/",
+  "summary": "The FAA is proposing its first major revision to water-in-fuel guidance since 1985, with updated recommendations for pilots, maintenance personnel and fuel handlers.",
+  "image": "",
+  "date": "2026-12-16T19:45:00+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "b9411c24f64a983c",
+  "title": "Researchers: Hacker Expose 742,000 Frontier Airlines Booking Records Dating Back To 2018",
+  "link": "https://simpleflying.com/hacker-exposes-742000-frontier-airlines-booking-records-2018-researchers/",
+  "summary": "Cybersecurity researchers have uncovered hundreds of thousands of Frontier Airlines booking records, including passengers' sensitive payment card info",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/061124_airfield_frontier_faa_tow.jpg",
+  "date": "2026-12-16T19:32:06+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "31e4844291da1cee",
+  "title": "Utah Airpark Eliminates Landing Fees",
+  "link": "https://avweb.com/aviation-news/utah-airpark-eliminates-landing-fees/",
+  "summary": "West Desert Airpark in Utah is eliminating landing fees for visiting aircraft, reversing a policy introduced in 2025 as the airport refocuses on its general aviation mission.",
+  "image": "",
+  "date": "2026-12-16T19:03:04+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere",
+   "civil"
+  ]
+ },
+ {
+  "id": "cbed311208bc8942",
+  "title": "Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test",
+  "link": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
+  "summary": "Ursa Major is aiming to provide a relatively low-cost missile capable of very high speeds. ",
+  "image": "https://www.twz.com/wp-content/uploads/2026/12/UMHS_MR1.jpg?quality=85",
+  "date": "2026-12-16T19:00:22+00:00",
+  "source": "twz",
+  "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "6133c84c35f63e14",
+  "title": "Where Southwest Airlines Is Flying Next: 10 New International Routes In 2027",
+  "link": "https://simpleflying.com/where-southwest-airlines-is-flying-next-10-new-international-routes-in-2027/",
+  "summary": "They are from four US airports, with most of the launches being from two fast-growing facilities.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/southwest_airlines_1920x1080-1.jpg",
+  "date": "2026-12-16T19:00:19+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
   ]
  },
  {
@@ -841,20 +912,6 @@
   "categories": [
    "legere",
    "militaire"
-  ]
- },
- {
-  "id": "b4e6991d5aba9df1",
-  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
-  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
-  "image": "",
-  "date": "2026-12-16T04:10:05+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
   ]
  },
  {
@@ -3722,6 +3779,20 @@
   ]
  },
  {
+  "id": "5bdccfbfde7c1e07",
+  "title": "Monterblanc. ULM du Golfe prépare la suite - maville.com",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWRNcWlLN1NaSFh1aExKSzRhQXhVcXRMdUREekE4TW9Oak51bHdXWmhSeXBwazZzZWYzWEpnTXg1bFpaXzBtUjNwSlRJUW11dlFSMFFzYXYzTXJ2NkVJNF9ERUtsU0J6UGNEQjRfbDl1MEh2U2dRbXVyZGNpdzVJQlpYVFplYzNNUXROYWFtX0kxaDBwVEI4UHV0QVBuRVZ4TjJhdg?oc=5",
+  "summary": "Monterblanc. ULM du Golfe prépare la suite maville.com",
+  "image": "",
+  "date": "2026-12-14T06:30:00+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "816b780a792a7a6a",
   "title": "Bringing Back SR-71 Tail 844 Means Re-Sourcing JP-7 Fuel & TEB, With No Pilot Pipeline To Fly It",
   "link": "https://simpleflying.com/bringing-back-sr-71-tail-844-re-sourcing-jp-7-fuel-teb-no-pilot-pipeline-fly/",
@@ -5339,6 +5410,20 @@
   "lang": "fr",
   "categories": [
    "militaire"
+  ]
+ },
+ {
+  "id": "b4e6991d5aba9df1",
+  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
+  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
+  "image": "",
+  "date": "2026-12-11T17:57:05+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
