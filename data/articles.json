@@ -1,11 +1,11 @@
 [
  {
-  "id": "d723b020a55dc994",
+  "id": "0505c6aeaece0d49",
   "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-16T04:52:00+00:00",
+  "date": "2026-12-16T05:50:11+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
@@ -437,6 +437,20 @@
   ]
  },
  {
+  "id": "61d884ef7486eb57",
+  "title": "China’s Massive ‘GJ-X’ Flying Wing Drone Emerges in New Images",
+  "link": "https://theaviationist.com/2026/12/15/china-gj-x-flying-wing-drone-new-images/",
+  "summary": "Satellite images from 2025 to 2026, analyzed by the Mitchell Institute for Aerospace Studies, show in clearer detail the ‘GJ-X’ drone at Malan Air Base, alongside other drones and frontline aircraft. The article has been updated to correct the wrong attribution of the original…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/China-GJ-X-Drone-1.jpg",
+  "date": "2026-12-15T19:50:21+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
   "id": "82b83c725c011b30",
   "title": "Seoul-Bound Delta A350 Diverts After Passenger Locks Himself In Lavatory With Wife",
   "link": "https://simpleflying.com/seoul-delta-a350-diverts-passenger-locks-lavatory-wife/",
@@ -447,6 +461,21 @@
   "source_name": "Simple Flying",
   "lang": "en",
   "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "c0cf8ff57a4bdb6d",
+  "title": "South Korea Officially Takes Delivery of First Embraer C-390",
+  "link": "https://theaviationist.com/2026/12/15/south-korea-accepts-first-c390/",
+  "summary": "After arriving at Seoul Air Base on Nov. 23, the first of three C-390 Millennium airlifters ordered by South Korea has now been officially handed over to the Republic of Korea Air Force. Ordered in 2023, winning out over competition in the Large Transport Aircraft (LTA-II)…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/C390ROKAF_1.jpg",
+  "date": "2026-12-15T19:30:09+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire",
    "civil"
   ]
  },
@@ -800,6 +829,20 @@
   "lang": "fr",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "db49213fb9a8cbbb",
+  "title": "GA-ASI Reopens MQ-9A Reaper Production Line",
+  "link": "https://theaviationist.com/2026/12/15/ga-asi-reopens-mq-9a-reaper-production-line/",
+  "summary": "GA-ASI has announced that it is reopening the MQ-9A production line, a year after it was closed for a lack of new orders, to build new Reapers and to rapidly repair and refurbish older ones for return to service. General Atomics Aeronautical Systems has announced on Dec. 15,…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/8008449.jpg",
+  "date": "2026-12-15T15:48:35+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire"
   ]
  },
  {
