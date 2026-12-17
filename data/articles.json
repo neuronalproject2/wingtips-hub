@@ -1,5 +1,76 @@
 [
  {
+  "id": "dc5a7a5810854acf",
+  "title": "MRO : TAT Technologies va acquérir les activités de maintenance d’APU de TurbineAero",
+  "link": "https://www.journal-aviation.com/actualites-mro-support/maintenance-equipements/mro-tat-technologies-va-acquerir-les-activites-de-maintenance-dapu-de-turbineaero-20261217.html",
+  "summary": "Le groupe TAT Technologies a conclu un accord portant sur l’acquisition des activités de maintenance, de réparation et de révision des groupes auxiliaires de puissance (APU) de l’américain TurbineAero pour […] L’article MRO : TAT Technologies va acquérir les activités de…",
+  "image": "",
+  "date": "2026-12-17T09:30:36+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "73d54a4b90004eb5",
+  "title": "Norwegian to launch 11 new routes connecting Nordics and Europe for summer 2027",
+  "link": "https://www.aerotime.aero/articles/norwegian-to-launch-11-new-routes-connecting-nordics-and-europe-for-summer-2027",
+  "summary": "Norwegian Air Shuttle has announced the launch of 11 new routes for the summer season of 2027, with… ",
+  "image": "",
+  "date": "2026-12-17T09:09:53+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "802aa1db4e56f79d",
+  "title": "France explains why US spy plane was turned away from its airspace",
+  "link": "https://www.aerotime.aero/articles/france-us-rc135-spy-plane-overflight-clearance",
+  "summary": "A US Air Force RC-135W Rivet Joint that turned back off the coast of Brittany on December 12,… ",
+  "image": "https://www.aerotime.aero/images/2026/12/Flight-path-of-US-Air-Force-RC-135W-OLIVE25-off-Brittany-on-December-12-2026-1200x579.png",
+  "date": "2026-12-17T09:01:24+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "9228f4d439794265",
+  "title": "AerFin veut renforcer sa présence en Asie-Pacifique",
+  "link": "https://www.journal-aviation.com/actualites-mro-support/aerfin-veut-renforcer-sa-presence-en-asie-pacifique-20261217.html",
+  "summary": "AerFin a annoncé le 11 décembre la nomination de James Bennett au poste de directeur général pour l’Asie-Pacifique. Désormais basé à Singapour, il sera chargé de poursuivre le développement des […] L’article AerFin veut renforcer sa présence en Asie-Pacifique a été publié sur Le…",
+  "image": "",
+  "date": "2026-12-17T09:00:37+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "532cdd516de75c78",
+  "title": "The Big Apple's Largest Airport's Nearly $20 Billion Price Tag To Rebuild Almost Every Terminal",
+  "link": "https://simpleflying.com/big-apple-largest-airport-nearly-20-billion-price-tag-rebuild-almost-every-terminal/",
+  "summary": "A drastic overhaul will ultimately see two new and two refurbished terminals operating at JFK.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/new-york-jfk-redevelopment.png",
+  "date": "2026-12-17T09:00:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "0505c6aeaece0d49",
   "title": "The difference between 'named' and 'additional' insured",
   "link": "https://aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
@@ -1426,7 +1497,7 @@
   "title": "Air Tahiti Nui returns to Sydney after 17 years with nonstop flight from Papeete",
   "link": "https://www.aerotime.aero/articles/air-tahiti-nui-returns-to-sydney-after-17-years-with-nonstop-flight-from-papeete",
   "summary": "Air Tahiti Nui has launched nonstop flights between Papeete and Sydney, giving Australian travelers a direct link to… ",
-  "image": "https://www.aerotime.aero/images/2026/03/Untitled-design-15-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/03/Untitled-design-15-80x80.jpg.webp",
   "date": "2026-12-16T10:29:17+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -2736,7 +2807,7 @@
   "title": "TAT Technologies to acquire TurbineAero’s APU MRO business",
   "link": "https://www.aerotime.aero/articles/tat-technologies-turbineaero-apu-mro-acquisition",
   "summary": "Israel’s TAT Technologies has agreed to acquire the auxiliary power unit (APU) maintenance, repair and overhaul (MRO) business… ",
-  "image": "https://www.aerotime.aero/images/2026/11/Untitled-Design-2026-11-11T175511.363-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/11/Untitled-Design-2026-11-11T175511.363-80x80.jpg.webp",
   "date": "2026-12-15T13:23:35+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -4219,7 +4290,7 @@
   "title": "Microsoft Azure outage forces IndiGo to cancel 287 flights",
   "link": "https://www.aerotime.aero/articles/indigo-flight-cancellations-microsoft-azure-outage",
   "summary": "IndiGo canceled 287 flights on December 14, 2026, after a global Microsoft Azure outage disrupted the airline’s reservation… ",
-  "image": "https://www.aerotime.aero/images/2026/03/G-JVOSrbYAAGGy0-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/03/G-JVOSrbYAAGGy0-80x80.jpg.webp",
   "date": "2026-12-14T11:40:00+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
