@@ -9,7 +9,7 @@
   "error": null,
   "items": 30,
   "new": 0,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "journal-aviation",
@@ -21,7 +21,7 @@
   "error": null,
   "items": 20,
   "new": 0,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "aeroweb",
@@ -33,7 +33,7 @@
   "error": null,
   "items": 30,
   "new": 0,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "aerovfr",
@@ -45,7 +45,7 @@
   "error": null,
   "items": 20,
   "new": 0,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "lf5422",
@@ -57,7 +57,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "opex360",
@@ -69,7 +69,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "aviationist",
@@ -81,7 +81,7 @@
   "error": null,
   "items": 15,
   "new": 0,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "twz",
@@ -91,9 +91,9 @@
   "category": "militaire",
   "ok": true,
   "error": null,
-  "items": 37,
-  "new": 0,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "items": 38,
+  "new": 1,
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "breakingdefense-air",
@@ -104,8 +104,8 @@
   "ok": true,
   "error": null,
   "items": 15,
-  "new": 3,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "new": 0,
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "aerotime",
@@ -116,8 +116,8 @@
   "ok": true,
   "error": null,
   "items": 100,
-  "new": 1,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "new": 2,
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "simpleflying",
@@ -128,8 +128,8 @@
   "ok": true,
   "error": null,
   "items": 10,
-  "new": 3,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "new": 1,
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "leeham",
@@ -141,7 +141,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "avweb",
@@ -152,8 +152,8 @@
   "ok": true,
   "error": null,
   "items": 10,
-  "new": 2,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "new": 0,
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "aopa",
@@ -164,8 +164,8 @@
   "ok": true,
   "error": null,
   "items": 96,
-  "new": 2,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "new": 1,
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "ganews",
@@ -177,7 +177,7 @@
   "error": null,
   "items": 10,
   "new": 1,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "easa-news",
@@ -189,7 +189,7 @@
   "error": null,
   "items": 50,
   "new": 25,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "easa-press",
@@ -201,7 +201,7 @@
   "error": null,
   "items": 50,
   "new": 35,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "easa-npa",
@@ -213,7 +213,7 @@
   "error": null,
   "items": 50,
   "new": 40,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "easa-opinions",
@@ -225,7 +225,7 @@
   "error": null,
   "items": 50,
   "new": 38,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "easa-regulations",
@@ -237,7 +237,7 @@
   "error": null,
   "items": 50,
   "new": 39,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "gnews-ulm-fr",
@@ -249,7 +249,7 @@
   "error": null,
   "items": 60,
   "new": 1,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "gnews-ulm-be",
@@ -259,9 +259,9 @@
   "category": "legere",
   "ok": true,
   "error": null,
-  "items": 9,
+  "items": 10,
   "new": 0,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "gnews-regl-fr",
@@ -271,9 +271,9 @@
   "category": "reglementation",
   "ok": true,
   "error": null,
-  "items": 16,
+  "items": 17,
   "new": 0,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "checked": "2026-12-17T21:47:13+00:00"
  },
  {
   "id": "gnews-microlight",
@@ -283,8 +283,8 @@
   "category": "legere",
   "ok": true,
   "error": null,
-  "items": 37,
-  "new": 1,
-  "checked": "2026-12-17T20:48:22+00:00"
+  "items": 36,
+  "new": 4,
+  "checked": "2026-12-17T21:47:13+00:00"
  }
 ]
