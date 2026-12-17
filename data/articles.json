@@ -1,5 +1,75 @@
 [
  {
+  "id": "d723b020a55dc994",
+  "title": "The difference between 'named' and 'additional' insured",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
+  "image": "",
+  "date": "2026-12-17T20:48:22+00:00",
+  "source": "aopa",
+  "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "f60ee1fd18b8d23e",
+  "title": "United Airlines Won't Fly From This Major Hub To These 2 Countries In 2027",
+  "link": "https://simpleflying.com/united-airlines-wont-fly-from-this-major-hub-to-these-2-countries-in-2027/",
+  "summary": "Dulles remains a major United gateway, with service spanning the Americas, Europe and several other regions.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-757-200.jpg",
+  "date": "2026-12-17T20:47:08+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "a19cb575a59fad0c",
+  "title": "FAA Approves BX Turbo-Beaver Conversion",
+  "link": "https://avweb.com/aviation-news/faa-approves-bx-turbo-beaver-conversion/",
+  "summary": "Supplemental type certification opens the U.S. market to the 750-horsepower turboprop conversion of the DHC-2 Beaver.",
+  "image": "",
+  "date": "2026-12-17T20:44:24+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "a0be1b4377842245",
+  "title": "From Taurus to Leopards: Germany splashes $22 billion on major defense programs",
+  "link": "https://breakingdefense.com/2026/12/from-taurus-to-leopards-germany-splashes-22-billion-on-major-defense-programs/",
+  "summary": "This year alone, Berlin logged a total of 93 major weapons projects, valued at an estimated $65 billion.",
+  "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/06/20260612_111617-1024x577.jpg",
+  "date": "2026-12-17T20:34:46+00:00",
+  "source": "breakingdefense-air",
+  "source_name": "Breaking Defense – Air",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "7a29ed9abf254e31",
+  "title": "Powering America’s drone dominance starts with domestic battery manufacturing",
+  "link": "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing/",
+  "summary": "[Sponsored] Building reliable supply chains is critical to meeting increasing demand for battery capacity.",
+  "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MDP_20250327_0500_ADVANCED-AUTOMATION-LINE-1024x683.jpg",
+  "date": "2026-12-17T20:16:26+00:00",
+  "source": "breakingdefense-air",
+  "source_name": "Breaking Defense – Air",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
   "id": "f0e2421ab71453d5",
   "title": "DOT urges DOJ to challenge Santa Monica airport closure",
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/17/dot-urges-doj-to-challenge-santa-monica-airport-closure?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
@@ -12,6 +82,20 @@
   "categories": [
    "legere",
    "civil"
+  ]
+ },
+ {
+  "id": "8b369e6fcec5cbd6",
+  "title": "Europe selects MBDA-led consortium to advance hypersonic interceptor program",
+  "link": "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/",
+  "summary": "The HYDIS offer centres on Aquila, a hypersonic interceptor that MBDA will manufacture, which the company says is also able to stop ballistic missiles reaching 3,500 kilometers.",
+  "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/06/IMG_5010-scaled-e1687262826163-1024x576.jpg",
+  "date": "2026-12-17T20:08:31+00:00",
+  "source": "breakingdefense-air",
+  "source_name": "Breaking Defense – Air",
+  "lang": "en",
+  "categories": [
+   "militaire"
   ]
  },
  {
@@ -29,17 +113,73 @@
   ]
  },
  {
-  "id": "0505c6aeaece0d49",
-  "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
+  "id": "bb1d76d9118b55f2",
+  "title": "Ex-Marine Pilot Extradited Over China Training Charges",
+  "link": "https://avweb.com/aviation-news/ex-marine-pilot-extradited-china-training/",
+  "summary": "Former Harrier pilot faces U.S. charges following a four-year extradition battle in Australia.",
   "image": "",
-  "date": "2026-12-17T19:46:12+00:00",
-  "source": "aopa",
-  "source_name": "AOPA (US)",
+  "date": "2026-12-17T20:02:39+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "7c4bc24290567369",
+  "title": "Escape Winter: Allegiant Air Debuts 22 Nonstop Routes Starting February 2027",
+  "link": "https://simpleflying.com/escape-winter-allegiant-air-debuts-22-nonstop-routes-starting-february-2027/",
+  "summary": "No routes begin in January, but many do in February...",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/allegiant-air-airbus-a320neo-custom-thumbnail.jpg",
+  "date": "2026-12-17T20:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "a3ad9aa48abf18db",
+  "title": "How Much An Airbus A220 Costs Compared With The Embraer E195-E2",
+  "link": "https://simpleflying.com/how-much-airbus-a220-costs-compared-embraer-e195-e2/",
+  "summary": "These are the two narrowbody jets to watch out for.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797357843811.png",
+  "date": "2026-12-17T20:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "538937a0ea1cbb5d",
+  "title": "Son Finishes Late Mother’s Air Racing Memoir",
+  "link": "https://generalaviationnews.com/2026/12/17/son-finishes-late-mothers-air-racing-memoir/",
+  "summary": "Chronicling global adventures and cockpit triumphs, some of the proceeds from Emmie van Wyk’s story will fund flight training for future female pilots.",
+  "image": "",
+  "date": "2026-12-17T20:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "3b6771c4bff7df92",
+  "title": "US Congress passes landmark safety bill requiring ADS-B In by end of 2031",
+  "link": "https://www.aerotime.aero/articles/us-congress-passes-rotor-act-ads-b-in-mandate",
+  "summary": "The US Congress has passed aviation safety legislation that would require aircraft operating in airspace where ADS-B Out… ",
+  "image": "",
+  "date": "2026-12-17T19:50:38+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
   ]
  },
  {
