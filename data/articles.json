@@ -5,7 +5,7 @@
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-17T16:51:18+00:00",
+  "date": "2026-12-17T17:44:11+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
@@ -19,13 +19,84 @@
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/17/dot-urges-doj-to-challenge-santa-monica-airport-closure?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "The Department of Transportation (DOT) and the General Services Administration (GSA) asked the Department of Justice to file a legal challenge that could modify or nullify a 2017 agreement that allows the California city to close Santa Monica Municipal Airport after December 31,…",
   "image": "",
-  "date": "2026-12-17T16:51:18+00:00",
+  "date": "2026-12-17T17:44:11+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere",
    "civil"
+  ]
+ },
+ {
+  "id": "c16c7c8bc4b31f15",
+  "title": "World's Fastest Private Jet: Lufthansa Technik Buys 6 Bombardier Global 8000s For German Air Force",
+  "link": "https://simpleflying.com/lufthansa-technik-buys-bombardier-global-8000-german-air-force/",
+  "summary": "The company has procured the business jets to update Germany's VIP transport",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/frbr_240726_bombardier_global_8000_n100bd_03-enhanced-1797528958354.jpg",
+  "date": "2026-12-17T17:42:11+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "ac48b67f00b0f6ad",
+  "title": "L’Allemagne passe une grosse commande de missiles israéliens Extra pour le système d’artillerie EuroPULS",
+  "link": "https://www.opex360.com/2026/12/17/lallemagne-passe-une-grosse-commande-de-missiles-israeliens-extra-pour-le-systeme-dartillerie-europuls/",
+  "summary": "En décembre 2022, l’israélien Elbit Systems fit part de son intention de nouer un partenariat avec KNDS Deutschland afin de proposer une version européanisée de son lance-roquettes multiple PULS [Multi-Purpose Universal Launching System ou système de lancement universel…",
+  "image": "",
+  "date": "2026-12-17T17:42:01+00:00",
+  "source": "opex360",
+  "source_name": "Zone Militaire (opex360)",
+  "lang": "fr",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "776b233baa2ae350",
+  "title": "Air Canada's New Airbus A350-1000 Unlocks Routes Its Boeing 777-300ER Could Never Fly Nonstop",
+  "link": "https://simpleflying.com/air-canada-airbus-a350-1000-unlocks-routes-boeing-777-300er-could-never-fly-nonstop/",
+  "summary": "The jet promises to break the barriers of ultra-long-haul flight, opening up new routes and transforming the passenger experience.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/air-canada-s-new-airbus-a350-1000-unlocks-routes-its-boeing-777-300er-could-never-fly-nonstop.jpg",
+  "date": "2026-12-17T17:39:04+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "3d95caa09d5569f4",
+  "title": "Boeing Secures 2nd US 777X Order As UPS Commits To 12 777-8s",
+  "link": "https://simpleflying.com/ups-boeing-777x-order/",
+  "summary": "UPS becomes Boeing's second US 777X customer, ordering 12 next-generation freighters and pushing global 777-8F orders beyond 100.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/ups_777_8f_1920x1080.jpg",
+  "date": "2026-12-17T17:28:34+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "a9f7e2b01fb60228",
+  "title": "Vashon Aircraft Unveils MOSAIC Retrofit Kits for Rangers",
+  "link": "https://generalaviationnews.com/2026/12/17/vashon-aircraft-unveils-mosaic-retrofit-kits-for-rangers/",
+  "summary": "Existing owners can increase maximum gross weight or add factory-installed instrument capabilities under new FAA rules beginning in early 2027.",
+  "image": "",
+  "date": "2026-12-17T17:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
   ]
  },
  {
@@ -155,6 +226,20 @@
   "categories": [
    "civil",
    "militaire"
+  ]
+ },
+ {
+  "id": "499d0e89bab53ad4",
+  "title": "Hyderabad bans drone, paraglider flights on December 21 ahead of President's visit - The Pioneer",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNFF5V0htakppYTVqYTB1VXhHNVJMLXlwSFZJVFpuUC1pSVZMM2xSTnlYRl9jd3FUbkRIOTg4cnUxNmJzdklES3ZVc1FGbDJ2VzBySkNSZWdFZUFoRVVYVzFFWFBzVHZUTjJoMEkwOGQ3cHFvYnhtSlp1YVZjS09Id2U4T2pqVVZXUl8wY2ZTUUVTSHRGak1XMNIBpgFBVV95cUxPQkhUajhEd2E3Ul9SMUREbGFDb3VMNWxjc1VTZW1NeGduQngzMHNPYVVnNUNvUEZXZnVCUC1xcEItRS1LVlVIbF9zMnJtb0t4NGlyemF2Z21FaXkwbWY3SThnRVZMRG14andEQlNFMWhPelpSU2F1eC1nX3NxX0hWMnBvVXRMYlI0V1ZYNEVSSlNvajk3bkpTYUtBWExSMEVfTXhONUlB?oc=5",
+  "summary": "Hyderabad bans drone, paraglider flights on December 21 ahead of President's visit The Pioneer",
+  "image": "",
+  "date": "2026-12-17T16:03:32+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
   ]
  },
  {
@@ -6406,8 +6491,8 @@
   "summary": "Deux morts dans le crash d'un ULM en Allemagne, à quelques kilomètres de l'Alsace France 3 Régions",
   "image": "",
   "date": "2026-12-12T18:48:02+00:00",
-  "source": "gnews-ulm-be",
-  "source_name": "Google Actualités – ULM Belgique",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
   "lang": "fr",
   "categories": [
    "legere"
@@ -8972,20 +9057,6 @@
   ]
  },
  {
-  "id": "edc9369e90a3c68c",
-  "title": "On leur avait dit qu'il faudrait deux ans pour faire voler une Citroën 2CV, ils y sont parvenus en deux mois et demi - Auto Plus",
-  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOXhtaFRFbFdIQVE3UHpzQlExakdma1NEOG1vZ3dYNWZ3NEloSHhNbGZUdGVRRzRVOS1HbjNNWFRwaE9SYV9kODdkdGM1ZUFTNG9mRW1RZkk1LW5GUmlwcXVONHFsRDEwdWtRZkFMWVZLbmJsTUEySHZHQXFRa2xVN3N6VFk2MWVNTWNMRVNVb3lyenB0cE15c0dfQkpBNVl0RjhhT0E3NG9LMHVqQ3JmdG4wMVl1dXZYcjd0NDVha05KWEJ5cFRzR09qSUt4OUhKaFRKS3NWbDRDT281ZGFLWHNvTEdLcjk2dmEtUWpabzFsc3ZlOGpjY0tLZ1laejg?oc=5",
-  "summary": "On leur avait dit qu'il faudrait deux ans pour faire voler une Citroën 2CV, ils y sont parvenus en deux mois et demi Auto Plus",
-  "image": "",
-  "date": "2026-12-09T13:15:00+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "971bdcd66b18f6b8",
   "title": "L’US Air Force cherche un remplaçant bon marché au MQ-9 Reaper",
   "link": "https://www.aerobuzz.fr/breves-defense/lus-air-force-cherche-un-remplacant-bon-marche-au-mq-9-reaper/",
@@ -9142,6 +9213,20 @@
   ]
  },
  {
+  "id": "edc9369e90a3c68c",
+  "title": "On leur avait dit qu'il faudrait deux ans pour faire voler une Citroën 2CV, ils y sont parvenus en deux mois et demi - Auto Plus",
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOXhtaFRFbFdIQVE3UHpzQlExakdma1NEOG1vZ3dYNWZ3NEloSHhNbGZUdGVRRzRVOS1HbjNNWFRwaE9SYV9kODdkdGM1ZUFTNG9mRW1RZkk1LW5GUmlwcXVONHFsRDEwdWtRZkFMWVZLbmJsTUEySHZHQXFRa2xVN3N6VFk2MWVNTWNMRVNVb3lyenB0cE15c0dfQkpBNVl0RjhhT0E3NG9LMHVqQ3JmdG4wMVl1dXZYcjd0NDVha05KWEJ5cFRzR09qSUt4OUhKaFRKS3NWbDRDT281ZGFLWHNvTEdLcjk2dmEtUWpabzFsc3ZlOGpjY0tLZ1laejg?oc=5",
+  "summary": "On leur avait dit qu'il faudrait deux ans pour faire voler une Citroën 2CV, ils y sont parvenus en deux mois et demi Auto Plus",
+  "image": "",
+  "date": "2026-12-09T08:00:00+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "afa1ad9c7382927b",
   "title": "Cuba warns of consequences if Canadian pilot tries to return to its airspace - Miami Herald",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSHIwdndFWWY1di1LeU5MNEN3QXd1cXhTak5RaTdDVHJ1bkVpclViSHBndDN3V0lFUzR0bVljODluTXoyVjlDSVo3dWtjbXF6X0hQYTNIc29MbFpqV0stWkF1cjBsZkp0SmVZMmpXWUNQUkJEeTIyN2l4RUdFVk5PTXlHUVZuMVBuaWthTTBGSXLSAZABQVVfeXFMTmpreGFQWWVKWl94MFM0X1UxcDZPa3AtWV9VVzh3MllJSkVlVEpBMjlXcTZiMmZrQll6b2pnaUVEWUlTNTdmNWhzRlhWSnhRSVhad3JHU2FlcGJ0TzlzcWctS3M4cUMyRkpxRjFKMmNQcTBGNUhQZEVmN0lubVVDWWhJanpQMUlFVHNRZHVJeExV?oc=5",
@@ -9151,6 +9236,20 @@
   "source": "gnews-microlight",
   "source_name": "Google News – Microlight / ultralight",
   "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "be932ec5308d5733",
+  "title": "7/9 à 3-points et un nouveau record en EuroCup : l'acte de naissance de Meissa Faye ! - BeBasket",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdkxzQVJZRGJpLV9CMV9HU0ZXOHY0aUhHYXFTWG5ZaDdBYzJhMFBfeW00Q2FKako3NzVjYkt4MjczbWJKdndMdFZnSS1mSXNfWGlUX0tvSUhHOFV2aU0tTDVIdXYwNnNfYnAtWmkyQjIxb3JVSWtkWHhHdVU4VVZLbG1mQjUtT1lTMUc2N2k2YTNUZGZLczFpc3poWGlUcFVUdHBQYXo1U2E?oc=5",
+  "summary": "7/9 à 3-points et un nouveau record en EuroCup : l'acte de naissance de Meissa Faye ! BeBasket",
+  "image": "",
+  "date": "2026-12-09T08:00:00+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
   "categories": [
    "legere"
   ]
