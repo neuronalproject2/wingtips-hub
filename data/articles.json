@@ -1,16 +1,87 @@
 [
  {
-  "id": "d723b020a55dc994",
+  "id": "0505c6aeaece0d49",
   "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-18T07:08:00+00:00",
+  "date": "2026-12-18T08:12:56+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "2f7aedd59e8da08b",
+  "title": "Air Europa double sa commande d'Airbus A350-900 à 40 exemplaires pour 2028-2035",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/air-europa-double-sa-commande-dairbus-a350-900-a-40-exemplaires-pour-2028-2035",
+  "summary": "La compagnie espagnole Air Europa lève 20 options supplémentaires sur l'Airbus A350-900 (accord conclu le 3 décembre, rendu public le 7 décembre), portant son total à 40 appareils livrables de 2028 à 2035.",
+  "image": "",
+  "date": "2026-12-18T08:02:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "fa1717011d845ad5",
+  "title": "L’EASA certifie le Cessna Citation Ascend",
+  "link": "https://www.journal-aviation.com/actualites-industrie-aeronautique/leasa-certifie-le-cessna-citation-ascend-20261218.html",
+  "summary": "Le Cessna Citation Ascend va pouvoir entrer en service en Europe. L’appareil de Textron Aviation a obtenu sa certification de la part de l’agence européenne pour la sécurité aérienne (EASA) […] L’article L’EASA certifie le Cessna Citation Ascend a été publié sur Le Journal de…",
+  "image": "",
+  "date": "2026-12-18T08:00:47+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil",
+   "reglementation"
+  ]
+ },
+ {
+  "id": "db805558b976386c",
+  "title": "New SunExpress CEO Marcus Schnabel on fuel costs, MAX 10s and new partnerships",
+  "link": "https://www.aerotime.aero/articles/new-sunexpress-ceo-marcus-schnabel-on-fuel-costs-max-10s-and-new-partnerships",
+  "summary": "When AeroTime sat down with the previous CEO of SunExpress, Max Kownatzki, in late 2023, the airline had… ",
+  "image": "",
+  "date": "2026-12-18T07:42:27+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "ad55d6f3c1c065ea",
+  "title": "Lufthansa Technik commande six Global 8000 à Bombardier Défense pour l’armée allemande",
+  "link": "https://www.journal-aviation.com/avions-daffaires/lufthansa-technik-commande-six-global-8000-a-bombardier-defense-pour-larmee-allemande-20261218.html",
+  "summary": "L’armée allemande a mandaté Lufthansa Technik pour acquérir six Global 8000 auprès de Bombardier Défense, puis effectuer les modifications nécessaires à leur intégration dans l’armée de l’air allemande. Ils rejoindront […] L’article Lufthansa Technik commande six Global 8000 à…",
+  "image": "",
+  "date": "2026-12-18T07:30:55+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "1d629b303101c561",
+  "title": "Les États-Unis votent le retour des vols supersoniques au-dessus des terres",
+  "link": "https://www.aerobuzz.fr/breves-industrie/les-etats-unis-votent-le-retour-des-vols-supersoniques-au-dessus-des-terres/",
+  "summary": "Le Congrès américain a adopté, le 14 décembre 2026, un texte visant à autoriser les vols supersoniques civils au-dessus du territoire américain. Après le Sénat, le 10 décembre dernier, la Chambre des représentants a adopté à l’unanimité le Supersonic Aviation Modernization Act.…",
+  "image": "",
+  "date": "2026-12-18T07:30:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
   ]
  },
  {
@@ -76,6 +147,20 @@
   "summary": "Under their wing: Human ‘mothers’ who led an ibis odyssey Cebu Daily News",
   "image": "",
   "date": "2026-12-18T04:46:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "20a343db0d98bb9e",
+  "title": "Pilot killed after microlight hit wire fence on approach to East Fortune Airfield, AAIB finds - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTWxNWGpSdVhOcEpKUHFRV1NMODlnZDB0ZERMalpNUUg4US1kTWZ1MWJTZUJZMG90SUo5UFBiRjhiT2tCeDgzb1QycDlPYzdleGliTmU2RUZudUVGaTVRcDdEaDd5THRiYVh3N3VrUjFHa0E?oc=5",
+  "summary": "Pilot killed after microlight hit wire fence on approach to East Fortune Airfield, AAIB finds Avi-Go",
+  "image": "",
+  "date": "2026-12-18T04:17:35+00:00",
   "source": "gnews-microlight",
   "source_name": "Google News – Microlight / ultralight",
   "lang": "en",
@@ -1263,7 +1348,7 @@
   "title": "Etihad adds Malta to summer 2027 destinations with daily flights from Abu Dhabi",
   "link": "https://www.aerotime.aero/articles/etihad-adds-malta-to-summer-2027-destinations-with-daily-flights-from-abu-dhabi",
   "summary": "Etihad Airways is set to launch daily seasonal flights between Abu Dhabi and Malta from June 18, 2027,… ",
-  "image": "https://www.aerotime.aero/images/2024/10/Etihad-Airways-Airbus-A380-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2024/10/Etihad-Airways-Airbus-A380-80x80.jpg",
   "date": "2026-12-17T13:28:08+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -3193,7 +3278,7 @@
   "title": "Air Tahiti Nui returns to Sydney after 17 years with nonstop flight from Papeete",
   "link": "https://www.aerotime.aero/articles/air-tahiti-nui-returns-to-sydney-after-17-years-with-nonstop-flight-from-papeete",
   "summary": "Air Tahiti Nui has launched nonstop flights between Papeete and Sydney, giving Australian travelers a direct link to… ",
-  "image": "https://www.aerotime.aero/images/2026/03/Untitled-design-15-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2026/03/Untitled-design-15-80x80.jpg",
   "date": "2026-12-16T10:29:17+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
