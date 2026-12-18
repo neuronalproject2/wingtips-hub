@@ -1,13 +1,98 @@
 [
  {
-  "id": "d723b020a55dc994",
+  "id": "0505c6aeaece0d49",
   "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-18T15:45:30+00:00",
+  "date": "2026-12-18T16:44:51+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "b5d4029a800a1e8b",
+  "title": "LaGuardia Controllers Suspended, Not Fired",
+  "link": "https://avweb.com/aviation-news/laguardia-controllers-suspended-not-fired/",
+  "summary": "The controllers reportedly received 30-day suspensions despite an earlier announcement that they had been terminated.",
+  "image": "",
+  "date": "2026-12-18T16:40:19+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "b5f2a2459be32811",
+  "title": "Aircalin Takes Delivery Of Its 1st Airbus A350 For Its 26-Hour Route To Paris Via Bangkok",
+  "link": "https://simpleflying.com/aircalin-first-airbus-a350-900-delivery-paris-bangkok/",
+  "summary": "The new jet will be a substantial step up for its long-haul capabilities",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/aircalin-takes-delivery-of-its-first-airbus-a350-900-enhanced-1797610425142.jpg",
+  "date": "2026-12-18T16:21:05+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "8d92c1b7bf1eb60c",
+  "title": "Une demande solide, une offre toujours sous tension",
+  "link": "https://www.journal-aviation.com/actualites-industrie-aeronautique/une-demande-solide-une-offre-toujours-sous-tension-20261218.html",
+  "summary": "2026 : nouvelle année, nouvelle crise. Le conflit qui a éclaté en février au Moyen-Orient a de nouveau secoué l’industrie de l’aviation. Côté transport aérien, la déflagration a particulièrement touché les […] L’article Une demande solide, une offre toujours sous tension a été…",
+  "image": "",
+  "date": "2026-12-18T16:16:44+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "465ee29a526ee5c6",
+  "title": "FAA’s bid to fire LaGuardia controllers ends in 30-day suspensions instead",
+  "link": "https://www.aerotime.aero/articles/faa-laguardia-air-traffic-controllers-suspended",
+  "summary": "Two air traffic controllers who left work early on the night of a fatal runway collision at New… ",
+  "image": "",
+  "date": "2026-12-18T16:11:32+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "9e6a0ca53426bc95",
+  "title": "Why Congress Wants 32 F-22 Raptors The Air Force Says Can't Fight Kept Flying Until 2032",
+  "link": "https://simpleflying.com/why-congress-wants-32-f-22-raptors-air-force-cant-fight-kept-flying-until-2032/",
+  "summary": "The battle between the Pentagon and Capitol Hill over the fate of the stealth fighter drags on.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797359910980.png",
+  "date": "2026-12-18T16:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "9a8c3c2edc9ac5f7",
+  "title": "Community Aviation Releases AI Flight Instruction Standard",
+  "link": "https://generalaviationnews.com/2026/12/18/community-aviation-releases-ai-flight-instruction-standard/",
+  "summary": "New voluntary guidelines establish rules for artificial intelligence training materials while keeping certified instructors in command.",
+  "image": "",
+  "date": "2026-12-18T16:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
   "lang": "en",
   "categories": [
    "legere"
@@ -11348,6 +11433,20 @@
   "summary": "Canadian pilot and his dog drop leaflets over Havana in \"Operation Meat Stick\" Caribbean360",
   "image": "",
   "date": "2026-12-07T16:55:35+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "e0b410ed54a049da",
+  "title": "Steven Mylrea and Dog Survive Everglades Aircraft Accident - bsinews.id",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5obDhCWVNzM2FxR181WkZqOHh3czVidUVGd1NpakJhdU5zWUpVV180b19sUXFWWG9xZl81Yk1hWmhDUVJCVjVxSGxCbXdsd1oyZjBhQlhlcmN0SE9wTkZpSGNkRUdJMzF5?oc=5",
+  "summary": "Steven Mylrea and Dog Survive Everglades Aircraft Accident bsinews.id",
+  "image": "",
+  "date": "2026-12-07T16:29:00+00:00",
   "source": "gnews-microlight",
   "source_name": "Google News – Microlight / ultralight",
   "lang": "en",
