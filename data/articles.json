@@ -1,16 +1,142 @@
 [
  {
-  "id": "0505c6aeaece0d49",
+  "id": "d723b020a55dc994",
   "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-18T16:44:51+00:00",
+  "date": "2026-12-18T17:42:49+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "688c4275839ffdfb",
+  "title": "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
+  "link": "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
+  "summary": "This was the fourth Ukrainian attack on the bridge in just over a month with just the railway span still standing. ",
+  "image": "https://www.twz.com/wp-content/uploads/2026/12/Kerch-Bridge-satellite.jpg?quality=85",
+  "date": "2026-12-18T17:29:09+00:00",
+  "source": "twz",
+  "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "d2bf0458239d1b17",
+  "title": "La France et la Belgique ont établi un «cadre de coopération bilatérale» pour la dissuasion nucléaire avancée",
+  "link": "https://www.opex360.com/2026/12/18/la-france-et-la-belgique-ont-etabli-un-cadre-de-cooperation-bilaterale-pour-la-dissuasion-nucleaire-avancee/",
+  "summary": "Récemment validé par la commission des achats militaires de la Chambre des représentants, le projet visant à commander onze chasseurs-bombardiers F-35A supplémentaires au profit de la force aérienne belge risque de ne pas se concrétiser de sitôt. En effet, ayant remis sa…",
+  "image": "",
+  "date": "2026-12-18T17:23:01+00:00",
+  "source": "opex360",
+  "source_name": "Zone Militaire (opex360)",
+  "lang": "fr",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "eda32f9051f11501",
+  "title": "EgyptAir Secures Slots For 9,000-Mile Airbus A350 Route After 25-Year Absence",
+  "link": "https://simpleflying.com/egyptair-secures-slots-for-9000-mile-airbus-a350-route/",
+  "summary": "EgyptAir has secured Sydney Airport slots for three anticipated weekly Airbus A350 services from Cairo via Singapore.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/egyptair_a350_1920x1080.jpg",
+  "date": "2026-12-18T17:21:26+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "c4ec55be8a3a7737",
+  "title": "3 Antonov An-124s Stranded In Germany For 4 Years Sold To UAE Firm Backed By Ex-Football Star",
+  "link": "https://simpleflying.com/3-antonov-an-124-stranded-leipzig-sold-uae-rmp-avia/",
+  "summary": "The UAE international footballer is helping to start a cargo operation based in his home country.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/antonov_an-124-100_lej-enhanced-1797611385903.jpg",
+  "date": "2026-12-18T17:07:50+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "06a6d7c9a7bb16be",
+  "title": "United Airlines Adds 5 Routes, With 1 Returning After 35+ Years",
+  "link": "https://simpleflying.com/united-airlines-adds-5-routesincluding-1-returning-after-35-years/",
+  "summary": "They're from two hubs on opposite sides of the country. Find all the routes here!",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/gemini_generated_image_274d1c6b7bd20047.jpeg",
+  "date": "2026-12-18T17:05:19+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "73bce7ca4f532272",
+  "title": "Is It True That Airbus Bought The Bombardier CSeries For Just $1?",
+  "link": "https://simpleflying.com/true-airbus-bought-bombardier-cseries-1/",
+  "summary": "A closer look at why Bombardier gave away its share in the CSeries program and how the A220 is performing for Airbus today.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797358746956.png",
+  "date": "2026-12-18T17:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "5904654a55c43352",
+  "title": "Congress Sends ROTOR Act to President With GA ADS-B In Path",
+  "link": "https://generalaviationnews.com/2026/12/18/congress-sends-rotor-act-to-president-with-ga-ads-b-in-path/",
+  "summary": "The measure follows the 2025 KDCA midair tragedy, bars ADS-B landing fee tracking until 2029, and adds military broadcast rules.",
+  "image": "",
+  "date": "2026-12-18T17:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "3662bcafcbf305a3",
+  "title": "Aircalin réceptionne son premier Airbus A350-900 et prend une nouvelle envergure",
+  "link": "https://www.journal-aviation.com/actualites-industrie-aeronautique/avions-commerciaux/aircalin-receptionne-son-premier-airbus-a350-900-et-prend-une-nouvelle-envergure-20261218.html",
+  "summary": "Une nouvelle page de l’histoire d’Aircalin s’apprête à s’écrire avec l’arrivée de l’Airbus A350 dans sa flotte. Plus de quarante ans après la mise en service de son premier appareil, […] L’article Aircalin réceptionne son premier Airbus A350-900 et prend une nouvelle envergure a…",
+  "image": "",
+  "date": "2026-12-18T16:58:25+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "c2fe0d26275f22d8",
+  "title": "Transat s’inquiète pour sa survie",
+  "link": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/transat-sinquiete-pour-sa-survie-20261218.html",
+  "summary": "Le groupe Transat lance à son tour l’alerte sur sa situation économique. A l’occasion de la présentation de ses résultats du 4e trimestre, il a annoncé le 17 décembre qu’il […] L’article Transat s’inquiète pour sa survie a été publié sur Le Journal de l’Aviation .",
+  "image": "",
+  "date": "2026-12-18T16:54:59+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
   ]
  },
  {
@@ -507,6 +633,20 @@
   "lang": "en",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "236d6dbd019350b2",
+  "title": "Tiny Hat : un Linux ultra léger - Programmez!",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05UDEwZnBJWmVidEF2LXJCN3EyYmc1Z2FCWEs4R0Q2SDhyZkFRMlRLSEhLNDV5emdmTFllR0VVWVJqVllFdFJ0V1hQQ2lBS0pjWkNGMUhKQUJRM2FpblZmYUpUcW9uLV9SeGVaRGpuYXFVa1BaTzZLenZya000UQ?oc=5",
+  "summary": "Tiny Hat : un Linux ultra léger Programmez!",
+  "image": "",
+  "date": "2026-12-18T11:12:18+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
@@ -2545,20 +2685,6 @@
   ]
  },
  {
-  "id": "7211beb16de5e267",
-  "title": "Chennai Police Impose 60-Day Ban On Manja, Drones, Paragliders And Microlight Aircraft - Dailyhunt",
-  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdUtPTm9jcExmRjlhWjVCdUEzQkp4cnU3SER4VDVkZzhEYmYyVHFSelhadVFPS3ZRSU14bkxZUk9Ram9UNUNOMTVUNVNWTEVxWEJWalJGZmtPTU5QOFN4Vi1Fb1RGa1NZQXdKeXB6RUN6TXJkMkRscUw3ZU11M1o0bXNqN05vWVE1cFF0LWR1QnBzSGVWUEZxbjdLeEtuWWtmdVllMWd3UmR6a0Q1LUc0aElaNmhkMHdLYVNBQTRuVk1sYnp1ZXY2QTdsRmh5THd2YWlSbmdrSVZmMmtXLWhGM2IzbTctY2E4ZEZSRk0zU1VELUlqS1Y0aTFiX1JRQQ?oc=5",
-  "summary": "Chennai Police Impose 60-Day Ban On Manja, Drones, Paragliders And Microlight Aircraft Dailyhunt",
-  "image": "",
-  "date": "2026-12-17T08:54:06+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "499563b2f4640f60",
   "title": "Vol inaugural du premier Airbus A330 MRTT+",
   "link": "https://www.aeroweb-fr.net/actualites/2026/12/vol-inaugural-du-premier-airbus-a330-mrtt",
@@ -2585,6 +2711,20 @@
   "lang": "fr",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "7211beb16de5e267",
+  "title": "Chennai Police Impose 60-Day Ban On Manja, Drones, Paragliders And Microlight Aircraft - Dailyhunt",
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdUtPTm9jcExmRjlhWjVCdUEzQkp4cnU3SER4VDVkZzhEYmYyVHFSelhadVFPS3ZRSU14bkxZUk9Ram9UNUNOMTVUNVNWTEVxWEJWalJGZmtPTU5QOFN4Vi1Fb1RGa1NZQXdKeXB6RUN6TXJkMkRscUw3ZU11M1o0bXNqN05vWVE1cFF0LWR1QnBzSGVWUEZxbjdLeEtuWWtmdVllMWd3UmR6a0Q1LUc0aElaNmhkMHdLYVNBQTRuVk1sYnp1ZXY2QTdsRmh5THd2YWlSbmdrSVZmMmtXLWhGM2IzbTctY2E4ZEZSRk0zU1VELUlqS1Y0aTFiX1JRQQ?oc=5",
+  "summary": "Chennai Police Impose 60-Day Ban On Manja, Drones, Paragliders And Microlight Aircraft Dailyhunt",
+  "image": "",
+  "date": "2026-12-17T07:54:06+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
   ]
  },
  {
