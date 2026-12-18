@@ -5,12 +5,26 @@
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-18T09:54:37+00:00",
+  "date": "2026-12-18T10:51:18+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "92a9bf0cd52243ab",
+  "title": "Canadian Addition? The Airline That Could Be oneworld’s Newest Member",
+  "link": "https://simpleflying.com/canadian-addition-airline-porter-good-fit-oneworld/",
+  "summary": "Is growth on the cards?",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/new-alliance-member-why-this-canadian-airline-would-be-a-great-fit-for-oneworld.jpg",
+  "date": "2026-12-18T10:16:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
   ]
  },
  {
@@ -37,6 +51,20 @@
   "source": "aerobuzz",
   "source_name": "Aerobuzz",
   "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "d2ae9148fabfea0b",
+  "title": "Moldova orders first short-range air defense systems from Saab",
+  "link": "https://www.aerotime.aero/articles/moldova-orders-first-short-range-air-defense-systems-from-saab",
+  "summary": "Moldova has placed its first-ever order for short-range air defense systems with Sweden’s Saab, under an EU-funded procurement managed… ",
+  "image": "",
+  "date": "2026-12-18T09:28:06+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
   "categories": [
    "civil"
   ]
@@ -482,6 +510,20 @@
   ]
  },
  {
+  "id": "56110d120bffdf03",
+  "title": "EASA publishes report analysing book and claim approaches for sustainable aviation fuel in the EU",
+  "link": "https://www.easa.europa.eu/newsroom-and-events/news/easa-publishes-report-analysing-book-and-claim-approaches-sustainable-aviation-fuel-eu",
+  "summary": "The first two years of implementation of the ReFuelEU Aviation Regulation have seen significant progress in expanding the availability and supply of sustainable aviation fuel (SAF) across the EU. At the same time, early implementation has highlighted a number of market and…",
+  "image": "",
+  "date": "2026-12-17T22:00:00+00:00",
+  "source": "easa-news",
+  "source_name": "EASA – News",
+  "lang": "en",
+  "categories": [
+   "reglementation"
+  ]
+ },
+ {
   "id": "3df08c3b28bf2fd8",
   "title": "United Airlines Sets Date For Transcon Airbus A321neo Coastliner Debut, Puts Tickets On Sale",
   "link": "https://simpleflying.com/united-airlines-sets-date-for-transcon-airbus-a321neo-coastliner-debut-puts-tickets-on-sale/",
@@ -766,7 +808,7 @@
   "id": "3b6771c4bff7df92",
   "title": "US Congress passes landmark safety bill requiring ADS-B In by end of 2031",
   "link": "https://www.aerotime.aero/articles/us-congress-passes-rotor-act-ads-b-in-mandate",
-  "summary": "The US Congress has passed aviation safety legislation that would require aircraft operating in airspace where ADS-B Out… ",
+  "summary": "The US Congress has passed aviation safety legislation that would require aircraft operating in airspace in which ADS-B… ",
   "image": "",
   "date": "2026-12-17T19:50:38+00:00",
   "source": "aerotime",
@@ -1460,7 +1502,7 @@
   "title": "Etihad adds Malta to summer 2027 destinations with daily flights from Abu Dhabi",
   "link": "https://www.aerotime.aero/articles/etihad-adds-malta-to-summer-2027-destinations-with-daily-flights-from-abu-dhabi",
   "summary": "Etihad Airways is set to launch daily seasonal flights between Abu Dhabi and Malta from June 18, 2027,… ",
-  "image": "https://www.aerotime.aero/images/2024/10/Etihad-Airways-Airbus-A380-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2024/10/Etihad-Airways-Airbus-A380-80x80.jpg.webp",
   "date": "2026-12-17T13:28:08+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -3390,7 +3432,7 @@
   "title": "Air Tahiti Nui returns to Sydney after 17 years with nonstop flight from Papeete",
   "link": "https://www.aerotime.aero/articles/air-tahiti-nui-returns-to-sydney-after-17-years-with-nonstop-flight-from-papeete",
   "summary": "Air Tahiti Nui has launched nonstop flights between Papeete and Sydney, giving Australian travelers a direct link to… ",
-  "image": "https://www.aerotime.aero/images/2026/03/Untitled-design-15-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/03/Untitled-design-15-80x80.jpg.webp",
   "date": "2026-12-16T10:29:17+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
