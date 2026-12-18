@@ -5,12 +5,82 @@
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
   "image": "",
-  "date": "2026-12-18T08:57:49+00:00",
+  "date": "2026-12-18T09:54:37+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "3a00848ac0bf7018",
+  "title": "United Passengers On Sydney-Bound 787 Spend 10 Hours In Honolulu After Mid-Pacific Diversion",
+  "link": "https://simpleflying.com/united-airlines-boeing-787-sydney-honolulu-diversion/",
+  "summary": "The flight ended up reaching Australia at the end of the day as opposed to its planned morning arrival.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2723332213-enhanced-1797584001160-golden_cropped.jpg",
+  "date": "2026-12-18T09:30:03+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "545e6a6b8f9e4830",
+  "title": "Air Tahiti Nui inaugure sa nouvelle liaison directe sur Sydney",
+  "link": "https://www.aerobuzz.fr/breves-transport-aerien/air-tahiti-nui-inaugure-sa-nouvelle-liaison-directe-sur-sydney/",
+  "summary": "Air Tahiti Nui a célébré lundi 14 décembre 2026 le lancement de sa nouvelle ligne directe reliant la Polynésie à l’Australie, entre Tahiti et Sydney. Ce premier vol marque une nouvelle étape dans le développement du réseau de la compagnie polynésienne et renforce son…",
+  "image": "",
+  "date": "2026-12-18T09:30:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "08b6e9d2e6730106",
+  "title": "Korean Air finalise l’intégration historique d’Asiana Airlines",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/korean-air-finalise-lintegration-historique-dasiana-airlines",
+  "summary": "Le ministère sud-coréen des Transports (MOLIT) a accordé le 16 décembre 2026 l'AOC intégré à Korean Air, ouvrant la voie le 17 décembre au lancement officiel de la compagnie unifiée regroupant Korean Air et Asiana Airlines.",
+  "image": "",
+  "date": "2026-12-18T09:15:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "1d3e44b8011fefba",
+  "title": "London Gatwick détaille son programme de transformation de 7 milliards de livres",
+  "link": "https://www.journal-aviation.com/actualites-transport-aerien/aeroports/london-gatwick-detaille-son-programme-de-transformation-de-7-milliards-de-livres-20261218.html",
+  "summary": "Le projet de transformation de London Gatwick se concrétise. Libéré de tout obstacle judiciaire depuis le mois d’août, l’aéroport a présenté son programme d’investissements Going further, qui annonce 7 milliards […] L’article London Gatwick détaille son programme de…",
+  "image": "",
+  "date": "2026-12-18T09:00:40+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "6cacd29ba81e64d3",
+  "title": "Over 40 Million: How Many Passengers Does Canada's Busiest Airport Handle Every Year?",
+  "link": "https://simpleflying.com/how-many-passengers-canadas-busiest-airport-handle-every-year/",
+  "summary": "Analyzing Toronto International's annual traffic by the numbers.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797358504329.png",
+  "date": "2026-12-18T09:00:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
   ]
  },
  {
@@ -398,6 +468,20 @@
   ]
  },
  {
+  "id": "094d353378b6061e",
+  "title": "New EASA Ground Handling web pages now available",
+  "link": "https://www.easa.europa.eu/newsroom-and-events/news/new-easa-ground-handling-web-pages-now-available",
+  "summary": "EASA has launched a new domain, Ground Handling, on its website. With the full applicability of the European Union's Ground Handling Regulations less than 15 months away, this new domain offers a single access point to key information for ground handling organisations (GHOs),…",
+  "image": "",
+  "date": "2026-12-17T22:00:00+00:00",
+  "source": "easa-news",
+  "source_name": "EASA – News",
+  "lang": "en",
+  "categories": [
+   "reglementation"
+  ]
+ },
+ {
   "id": "3df08c3b28bf2fd8",
   "title": "United Airlines Sets Date For Transcon Airbus A321neo Coastliner Debut, Puts Tickets On Sale",
   "link": "https://simpleflying.com/united-airlines-sets-date-for-transcon-airbus-a321neo-coastliner-debut-puts-tickets-on-sale/",
@@ -415,7 +499,7 @@
   "id": "db265dba1e881ac6",
   "title": "NTSB: Learjet 60 descended at more than 50,000 fpm before fatal Florida crash",
   "link": "https://www.aerotime.aero/articles/ntsb-florida-learjet-crash-50000-fpm-descent",
-  "summary": "A Learjet 60 was descending at more than 50,000 feet per minute moments before it crashed in Florida’s… ",
+  "summary": "A Learjet 60 was descending at more than 50,000 feet per minute just before it crashed in Florida’s… ",
   "image": "",
   "date": "2026-12-17T21:28:53+00:00",
   "source": "aerotime",
@@ -10856,6 +10940,20 @@
   "source": "gnews-ulm-fr",
   "source_name": "Google Actualités – ULM",
   "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "21c24fa17b605c6b",
+  "title": "Canadian pilot who dropped leaflets over Havana missing after crash in the Everglades - MercoPress",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTXk5SXlaYjlndnV5RkhVa0NBR1Ayd0pZT2NLMmhJVzhTaGJTaGxsdExJMVJRQm1pOFppU3R3Xzd0N3dpR2RENnQzdkVyeVg4TjFuUFNVQ3M0Qm1nOFllbnpVQWpMV251Z0FoclhkdTg1Yk96VThPQy1DTXNIVkRyYXQ5ZFd5cUlJaE9yVjlSanlMWGhjcVhrckxRVWp2R1dLeTBZODZydHhELVhfZUwwUjc3VjZQSVNXX3l2YkszVQ?oc=5",
+  "summary": "Canadian pilot who dropped leaflets over Havana missing after crash in the Everglades MercoPress",
+  "image": "",
+  "date": "2026-12-07T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
   "categories": [
    "legere"
   ]
