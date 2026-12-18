@@ -1,5 +1,47 @@
 [
  {
+  "id": "d723b020a55dc994",
+  "title": "The difference between 'named' and 'additional' insured",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
+  "image": "",
+  "date": "2026-12-18T23:19:00+00:00",
+  "source": "aopa",
+  "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "c66b9eff9f1bbe7e",
+  "title": "Duffy Tightens FAA Network Oversight",
+  "link": "https://avweb.com/aviation-news/duffy-tightens-faa-network-oversight/",
+  "summary": "Transportation secretary says improved monitoring tools are being deployed following November’s nationwide ground stop.",
+  "image": "",
+  "date": "2026-12-18T21:41:27+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "a069867468106e42",
+  "title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
+  "link": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
+  "summary": "Epirus' Leonidas high-power microwave counter-drone system is finally making its operational stateside debut. ",
+  "image": "https://www.twz.com/wp-content/uploads/2026/12/Epirus-Leonidas-deployment.jpg?quality=85",
+  "date": "2026-12-18T21:39:15+00:00",
+  "source": "twz",
+  "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
   "id": "63ba6125ae3dadb4",
   "title": "Girl in motion",
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/girl-in-motion?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
@@ -14,14 +56,42 @@
   ]
  },
  {
-  "id": "d723b020a55dc994",
-  "title": "The difference between 'named' and 'additional' insured",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/18/the-difference-between-named-and-additional-insured?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-  "summary": "When reviewing your aircraft insurance policy, you may come across the terms \"named insured\" and \"additional insured.\" While they sound similar, they serve different purposes and provide different levels of protection.",
+  "id": "370bc47c3e3fe28a",
+  "title": "Whistleblower alleges misconduct in $1.4B US Homeland Security deals involving aircraft purchases",
+  "link": "https://www.aerotime.aero/articles/whistleblower-us-homeland-security-aircraft-deal",
+  "summary": "A whistleblower has alleged that senior officials at the US Department of Homeland Security (DHS) helped steer a… ",
   "image": "",
-  "date": "2026-12-18T20:45:03+00:00",
-  "source": "aopa",
-  "source_name": "AOPA (US)",
+  "date": "2026-12-18T21:14:33+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "3fa9a8de9a17b2b2",
+  "title": "How Southwest Airlines Is Planning To Beat Out United's 54,000-Square-Foot Lounge Capacity Game",
+  "link": "https://simpleflying.com/southwest-airlines-planning-beat-out-united-lounge-54000-square-foot-capacity-game/",
+  "summary": "Southwest Airlines is planning the largest airline lounge in the Americas, opening in 2029.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797096489419.png",
+  "date": "2026-12-18T21:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "b2ac946d8170716e",
+  "title": "123west Software Releases Naviator NX EFB App",
+  "link": "https://generalaviationnews.com/2026/12/18/123west-software-releases-naviator-nx-efb-app/",
+  "summary": "The rebuilt cross-platform flight planning tool offers synthetic vision, offline charts, and seamless migration for legacy users.",
+  "image": "",
+  "date": "2026-12-18T21:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
   "lang": "en",
   "categories": [
    "legere"
@@ -103,7 +173,7 @@
   "title": "American Airlines Plans Shannon Return With Daily Airbus A321XLR Flights For Ryder Cup 2027",
   "link": "https://simpleflying.com/american-airlines-plans-shannon-return-daily-airbus-a321xlr-flights-ryder-cup-2027/",
   "summary": "American Airlines is returning to Shannon with daily Airbus A321XLR flights to capitalize on demand for the Ryder Cup.",
-  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/american_airlines_a321xlr_1920x1080.png",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/gemini_generated_image_3e6454542bc1179f.jpg",
   "date": "2026-12-18T20:08:25+00:00",
   "source": "simpleflying",
   "source_name": "Simple Flying",
@@ -2285,6 +2355,20 @@
   "source": "gnews-microlight",
   "source_name": "Google News – Microlight / ultralight",
   "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "547baa405701a44f",
+  "title": "L’aéroclub de Sorigny s’est ouvert à la visite des élèves du brevet d’initiation à l’aéronautique - lanouvellerepublique.fr",
+  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbTRXcjc0ZDBiejFWUUUzVW1mdTZIanNWR3IyaEJ0bmNKMlFYbTJJOHNQUzljbUhIVDN1Q1NZczc2el8yUGwtNmRLTVpoU2ZCQlJuYXQtMEduVnBTRF95eHBLdzN5Wk5WNjZNaEtHRDVaRk9EMEJKMHB2NFN4aVY0bHlXelFNSzdBM3o0VTRFaklrT0pidVY1V3NPWl9fVGZwLXZfbE5XS2ZHMHlsTk54ZnFuZ3dxalVTWnFLMTk2N25wdXZjcGlJelJOUnRJTWRwYlpiN3lHUy1PeE1lY2VsaTRuMWxEcnNZTnVpN0h1NlZNNGRRQnBSNS1nZHpIVlV6b0VGTUtR?oc=5",
+  "summary": "L’aéroclub de Sorigny s’est ouvert à la visite des élèves du brevet d’initiation à l’aéronautique lanouvellerepublique.fr",
+  "image": "",
+  "date": "2026-12-17T15:35:58+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
   "categories": [
    "legere"
   ]
