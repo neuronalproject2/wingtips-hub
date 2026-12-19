@@ -1,5 +1,19 @@
 [
  {
+  "id": "db67d78aec65962e",
+  "title": "How Much Bigger Is The Airbus A350 Than The Boeing 787 Dreamliner?",
+  "link": "https://simpleflying.com/airbus-a350-how-much-bigger-than-the-boeing-787-dreamliner/",
+  "summary": "A side-by-side look at two of the top widebodies.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/bigger.jpg",
+  "date": "2026-12-19T22:31:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "d3f3dad05533a60f",
   "title": "How Much Cheaper Frontier Airlines Really Is Than Delta Once You Add Bag & Seat Fees",
   "link": "https://simpleflying.com/how-much-cheaper-frontier-airlines-really-delta-add-bag-seat-fees/",
@@ -15323,20 +15337,6 @@
   "lang": "en",
   "categories": [
    "legere"
-  ]
- },
- {
-  "id": "8061f7276dfe9fde",
-  "title": "EASA provides complete Easy Access Rules publication history in XML",
-  "link": "https://www.easa.europa.eu/newsroom-and-events/news/easa-provides-complete-easy-access-rules-publication-history-xml",
-  "summary": "EASA now offers a single machine‑readable XML file that contains the full publication history of all Easy Access Rules (EARs) ever published on its website. This new file helps you to:",
-  "image": "",
-  "date": "2026-11-04T22:00:00+00:00",
-  "source": "easa-news",
-  "source_name": "EASA – News",
-  "lang": "en",
-  "categories": [
-   "reglementation"
   ]
  }
 ]
