@@ -1,5 +1,19 @@
 [
  {
+  "id": "cd4d29bb34375d3b",
+  "title": "Delta A321neo Diverts After Pilots Report Overspeed In Severe Turbulence Over The Atlantic",
+  "link": "https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic/",
+  "summary": "The pilots reported airspeed swings of 30 knots before deciding to turn back to the US.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-airbus-a321neo-flying.jpg",
+  "date": "2026-12-20T09:05:05+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "bf047242a7504c8e",
   "title": "NOËL 26 / « Les zozos de l’espace » ou la farce cachée de l’exploration spatiale",
   "link": "https://www.aerobuzz.fr/culture-aero/noel-26-les-zozos-de-lespace-ou-la-farce-cachee-de-lexploration-spatiale/",
@@ -11401,20 +11415,6 @@
   ]
  },
  {
-  "id": "3d141e1eda76b318",
-  "title": "La Clayette. Deux membres du club d’ULM médaillés - Le JSL",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVTBKZlhyZHppblhOaHJBRjlfYzYwQTRQRFh6WVRDRkZKZ0l0Y2FuMGR5cmRURlF6UGRFNzNWZG00em1KSzVlV2tFSjRHblphbWZjNHpyS2RvZ0VFemZrVzNIR1V2ZXgyNFNEbndhek91RlNHSW1JeWVrZm5WVkFSZ285VQ?oc=5",
-  "summary": "La Clayette. Deux membres du club d’ULM médaillés Le JSL",
-  "image": "",
-  "date": "2026-12-10T13:17:00+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "86ea7aa30a9941fa",
   "title": "Air Force aims to slash EW update time in half with new AI, ‘Anubis’",
   "link": "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis/",
@@ -11650,6 +11650,20 @@
   "lang": "en",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "3d141e1eda76b318",
+  "title": "La Clayette. Deux membres du club d’ULM médaillés - Le JSL",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVTBKZlhyZHppblhOaHJBRjlfYzYwQTRQRFh6WVRDRkZKZ0l0Y2FuMGR5cmRURlF6UGRFNzNWZG00em1KSzVlV2tFSjRHblphbWZjNHpyS2RvZ0VFemZrVzNIR1V2ZXgyNFNEbndhek91RlNHSW1JeWVrZm5WVkFSZ285VQ?oc=5",
+  "summary": "La Clayette. Deux membres du club d’ULM médaillés Le JSL",
+  "image": "",
+  "date": "2026-12-10T08:00:00+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
