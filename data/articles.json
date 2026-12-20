@@ -1,5 +1,92 @@
 [
  {
+  "id": "7a8e22548dd7d1af",
+  "title": "Here’s How Much More Range The Boeing 787-9 Has Compared To The Airbus A330-900",
+  "link": "https://simpleflying.com/how-much-more-range-boeing-787-9-vs-the-airbus-a330neo/",
+  "summary": "Both aircraft are capable of flying long distances, but which comes out on top?",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/range-2.jpg",
+  "date": "2026-12-20T10:15:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "fd5f03c8d71d47cc",
+  "title": "Emirates Is Spending $5 Billion To Fix A Business Class Mistake It Made A Decade Ago",
+  "link": "https://simpleflying.com/emirates-is-spending-5-billion-fix-business-mistake-decade-ago/",
+  "summary": "Can Emirates bring itself back to the very top of global business class offerings? Its latest retrofit project aims to achieve just that.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/emirates-is-spending-5-billion-to-fix-a-business-class-mistake-it-made-a-decade-ago.jpg",
+  "date": "2026-12-20T10:15:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "3e8aa4b0b93faef3",
+  "title": "Alti Aero et Zlin Aviation intègrent la turbine Turbotech TP-R150 au Norden - AeroWeb-fr.net",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWGJYU1NzbWluSElXZnZoanlCRXBaYWZxQ1hTMFA1Nl9sOVROb2dVMGRtbjd5Tm1hTHJ4Tk9BVlREUkcxQWx1YW1aX292YUJlWVlRUFNObDExM29mVk9aN3pLR0lrVmpKWXJZeURJUVhESG5vYldScjdfNDBDLWZiMWdYM0diNkNrTjlDSXVlTnZkLXZBd09aT3hTRzNOTW1KMjJmcjBaZnZHQ3NEQzkwUmJGSG02aWEwckFVY1dB?oc=5",
+  "summary": "Alti Aero et Zlin Aviation intègrent la turbine Turbotech TP-R150 au Norden AeroWeb-fr.net",
+  "image": "",
+  "date": "2026-12-20T10:14:37+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "505c582eae1b328e",
+  "title": "Alti Aero et Zlin Aviation intègrent la turbine Turbotech TP-R150 au Norden",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/alti-aero-et-zlin-aviation-integrent-la-turbine-turbotech-tp-r150-au-norden",
+  "summary": "Alti Aero et Zlin Aviation s'associent à Turbotech pour motoriser le Norden avec la turbine TP-R150 en Europe, avec une déclinaison ULM-S de 600 kg (109 hp) et une version expérimentale de 750 kg (140 hp) attendues début 2029.",
+  "image": "",
+  "date": "2026-12-20T10:13:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil",
+   "legere",
+   "reglementation"
+  ]
+ },
+ {
+  "id": "505da049a64f1e13",
+  "title": "Air Canada completes the Boeing Dreamliner pack with first 787-10 arrival",
+  "link": "https://www.aerotime.aero/articles/air-canada-boeing-dreamliner-first-787-10-arrival",
+  "summary": "Air Canada has completed the Boeing Dreamliner pack with the arrival of its first 787-10, joining an exclusive… ",
+  "image": "https://www.aerotime.aero/images/2026/05/Air-Canada-Airbus-A321XLR-1200x800.jpg",
+  "date": "2026-12-20T10:00:58+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "838831146987df92",
+  "title": "Le Cessna Citation Ascend obtient sa certification européenne",
+  "link": "https://www.aerobuzz.fr/breves-aviation-affaires/le-cessna-citation-ascend-obtient-sa-certification-europeenne/",
+  "summary": "La certification EASA du Cessna Citation Ascend ouvre la voie aux livraisons en Europe du tout dernier jet d’affaires de taille moyenne de la famille Citation. Suite à cette étape importante, le Citation Ascend entrera prochainement en service dans la région, marquant ainsi son…",
+  "image": "",
+  "date": "2026-12-20T10:00:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil",
+   "reglementation"
+  ]
+ },
+ {
   "id": "cd4d29bb34375d3b",
   "title": "Delta A321neo Diverts After Pilots Report Overspeed In Severe Turbulence Over The Atlantic",
   "link": "https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic/",
@@ -1738,7 +1825,7 @@
   "title": "Xiamen Airlines flies Mazu, the Chinese goddess of the sea, to Bangkok via MF853",
   "link": "https://www.aerotime.aero/articles/xiamen-airlines-flies-mazu-the-chinese-goddess-of-the-sea-to-bangkok-via-mf853",
   "summary": "Xiamen Airlines carried an unusual passenger to Thailand on December 18, 2026: a statue of Mazu, the Chinese… ",
-  "image": "https://www.aerotime.aero/images/2026/11/A-Xiamen-Airlines-Boeing-737-MAX-8-approaches-Shanghai-Hongqiao-International-Airport-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2026/11/A-Xiamen-Airlines-Boeing-737-MAX-8-approaches-Shanghai-Hongqiao-International-Airport-80x80.jpg",
   "date": "2026-12-18T14:11:01+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -1922,7 +2009,7 @@
   "title": "United to debut coast-to-coast Coastliner A321 with lie-flat seats and snack bar",
   "link": "https://www.aerotime.aero/articles/united-to-debut-coast-to-coast-coastliner-a321-with-lie-flat-seats-and-snack-bar",
   "summary": "United Airlines is set to begin flying its new ‘Coastliner’ Airbus A321 on January 7, 2027, introducing an… ",
-  "image": "https://www.aerotime.aero/images/2026/11/Washington-Dulles-Transformation-Conceptual-Rendering-North-Interior-July-2026-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2026/11/Washington-Dulles-Transformation-Conceptual-Rendering-North-Interior-July-2026-80x80.jpg",
   "date": "2026-12-18T12:54:01+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -1993,7 +2080,7 @@
   "title": "LATAM receives 400th aircraft, becomes one of world’s 15 largest airlines",
   "link": "https://www.aerotime.aero/articles/latam-receives-400th-aircraft-becomes-one-of-worlds-15-largest-airlines",
   "summary": "LATAM Airlines welcomed its 400th aircraft on December 17, 2026. The South American airline reached this symbolic milestone,… ",
-  "image": "https://www.aerotime.aero/images/2025/12/Executive-Spotlight-1920x1200-Roberto-Alvo-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2025/12/Executive-Spotlight-1920x1200-Roberto-Alvo-80x80.jpg",
   "date": "2026-12-18T11:33:46+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -3674,7 +3761,7 @@
   "title": "Etihad adds Malta to summer 2027 destinations with daily flights from Abu Dhabi",
   "link": "https://www.aerotime.aero/articles/etihad-adds-malta-to-summer-2027-destinations-with-daily-flights-from-abu-dhabi",
   "summary": "Etihad Airways is set to launch daily seasonal flights between Abu Dhabi and Malta from June 18, 2027,… ",
-  "image": "https://www.aerotime.aero/images/2024/10/Etihad-Airways-Airbus-A380-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2024/10/Etihad-Airways-Airbus-A380-80x80.jpg",
   "date": "2026-12-17T13:28:08+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
