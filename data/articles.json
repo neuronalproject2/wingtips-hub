@@ -1,16 +1,115 @@
 [
  {
-  "id": "26990db2b0e39fb6",
-  "title": "VietJet reçoit son 1er Airbus A330neo",
-  "link": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/vietjet-recoit-son-1er-airbus-a330neo-20261221.html",
-  "summary": "VietJet a célébré la livraison de son premier Airbus A330-900. L’appareil, immatriculé VN-A821 et peint d’un ruban doré, a été remis à la compagnie vietnamienne le 18 décembre à Toulouse […] L’article VietJet reçoit son 1er Airbus A330neo a été publié sur Le Journal de…",
+  "id": "33d2953bac3fcb45",
+  "title": "Volotea ouvre une ligne entre Lille et Tirana",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/volotea-ouvre-une-ligne-entre-lille-et-tirana",
+  "summary": "Volotea lance la vente de vols directs entre Lille et Tirana du 19 avril à octobre 2027, chaque lundi, portant à 41 destinations l'offre de la compagnie sur sa base nordiste.",
   "image": "",
-  "date": "2026-12-21T12:56:06+00:00",
+  "date": "2026-12-21T14:03:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "b26f7c333c1dcf5d",
+  "title": "Airline Pilots Retire At 65, But Many Captains Say That’s 2 Years Too Soon",
+  "link": "https://simpleflying.com/airline-pilots-retire-65-many-captains-say-2-years-too-soon/",
+  "summary": "A veteran captain's last landing offers a glimpse of the judgment and mentorship that can be hard to measure on a flight deck.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797668229041.png",
+  "date": "2026-12-21T14:00:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "4c590618d30a74cb",
+  "title": "Cathay Pacific lance des vols directs vers Harbin",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/cathay-pacific-lance-des-vols-directs-vers-harbin",
+  "summary": "Cette nouvelle liaison, opérée quatre fois par semaine, reliera Hong Kong à la capitale de la province du Heilongjiang à partir du 8 janvier 2027",
+  "image": "",
+  "date": "2026-12-21T13:50:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "8ae8cd8a19d9a9d9",
+  "title": "IndiGo va bientôt finaliser sa commande géante de plus de 1000 moteurs LEAP-1A avec CFM International",
+  "link": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/indigo-va-bientot-finaliser-sa-commande-geante-de-plus-de-1000-moteurs-leap-1a-avec-cfm-international-20261221.html",
+  "summary": "Le conseil d’administration d’InterGlobe Aviation, maison mère de la compagnie aérienne indienne IndiGo, a approuvé le 19 décembre la signature de plusieurs contrats avec CFM International, donnant ainsi suite au […] L’article IndiGo va bientôt finaliser sa commande géante de…",
+  "image": "",
+  "date": "2026-12-21T13:45:34+00:00",
   "source": "journal-aviation",
   "source_name": "Le Journal de l'Aviation",
   "lang": "fr",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "7a9686830fad658b",
+  "title": "American Airlines Axing Its A330s, 757s, & 767s Became A Financial Fumble It Didn't See Coming",
+  "link": "https://simpleflying.com/video/american-airlines-axing-its-a330s-757s-767s-became-a-financial-fumble-it-didn-t-see-coming/",
+  "summary": "During the 2020 pandemic and resulting cash crunch, American Airlines made a short-term financial trade by retiring five entire aircraft types in a single day to slash immediate operating expenses. American mothballed all its Embraer E190s, Boeing 757s, 767-300ERs, and all the…",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-fleet-ax.jpg",
+  "date": "2026-12-21T13:35:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "26990db2b0e39fb6",
+  "title": "VietJet reçoit son 1er Airbus A330neo",
+  "link": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/vietjet-recoit-son-1er-airbus-a330neo-20261221.html",
+  "summary": "VietJet a célébré la livraison de son premier Airbus A330-900. L’appareil, immatriculé VN-A821 et peint d’un ruban doré, a été remis à la compagnie vietnamienne le 18 décembre à Toulouse […] L’article VietJet reçoit son 1er Airbus A330neo a été publié sur Le Journal de…",
+  "image": "",
+  "date": "2026-12-21T13:13:06+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "459d4109984ea57d",
+  "title": "Boeing 777X : Lufthansa et Emirates ne croient plus à une mise en service en 2027",
+  "link": "https://www.journal-aviation.com/actualites-industrie-aeronautique/avions-commerciaux/boeing-777x-lufthansa-et-emirates-ne-croient-plus-a-une-mise-en-service-en-2027-20261221.html",
+  "summary": "Les perspectives d’une entrée en service commerciale du Boeing 777-9 en 2027 sont repoussées. Confrontées aux nouvelles incertitudes entourant le calendrier de certification du très gros-porteur américain, les compagnies aériennes […] L’article Boeing 777X : Lufthansa et…",
+  "image": "",
+  "date": "2026-12-21T13:12:48+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "2480db971a9da19b",
+  "title": "Le Brésil commande 16 Gripen supplémentaires à Saab",
+  "link": "https://www.journal-aviation.com/actualites-defense-espace/contrats-de-defense/le-bresil-commande-16-gripen-supplementaires-a-saab-20261221.html",
+  "summary": "Saab a annoncé le 18 décembre la signature d’un avenant à son contrat avec le gouvernement brésilien portant sur l’acquisition de 16 avions de combat Gripen E supplémentaires. D’un montant […] L’article Le Brésil commande 16 Gripen supplémentaires à Saab a été publié sur Le…",
+  "image": "",
+  "date": "2026-12-21T13:11:37+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil",
+   "militaire"
   ]
  },
  {
@@ -183,6 +282,20 @@
   ]
  },
  {
+  "id": "ad0448c6135edd34",
+  "title": "Sculptor, soldier and pilot Mark Coreth RIP : - FLYER magazine",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4WjRfOGcyS2ZXUV9xb3FCbXpxMHJ2TEFuS3V3VVp4TW5ja0M1dW11Nmh0RTdCemNVQUhHN1c1NkJhTXh6bnZ5RXJjdElhU1RuZ1k5eGp5WUtkd2FWYmVxR0dGWnZsZHdUZWxfMks5Wnk?oc=5",
+  "summary": "Sculptor, soldier and pilot Mark Coreth RIP : FLYER magazine",
+  "image": "",
+  "date": "2026-12-21T10:30:14+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "aaf1c726bdd4e180",
   "title": "Bruxelles veut simplifier la réglementation sur les SAF - www.deplacementspros.com",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSFpqaHkycXpreldabVJSREFIdDA4Q3EzYS1OenNGeVdDalJmellFblcyeXc4QUlWUllRYUl0U1pOdm0wS1BtWlQ4X3hhLWFKdVo5QzFJM3M1bVhMWkRiQ3NQY2otWHdPRXF1c0hnSkduSWRiX21zZUJuQWZZcVpKbllJM0RmN0ktakY5eW40RENjdmVfRjV1MHFsZnhtdXM?oc=5",
@@ -264,20 +377,6 @@
   "lang": "en",
   "categories": [
    "civil"
-  ]
- },
- {
-  "id": "ad0448c6135edd34",
-  "title": "Sculptor, soldier and pilot Mark Coreth RIP : - flyer.co.uk",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4WjRfOGcyS2ZXUV9xb3FCbXpxMHJ2TEFuS3V3VVp4TW5ja0M1dW11Nmh0RTdCemNVQUhHN1c1NkJhTXh6bnZ5RXJjdElhU1RuZ1k5eGp5WUtkd2FWYmVxR0dGWnZsZHdUZWxfMks5Wnk?oc=5",
-  "summary": "Sculptor, soldier and pilot Mark Coreth RIP : flyer.co.uk",
-  "image": "",
-  "date": "2026-12-21T08:54:46+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
   ]
  },
  {
