@@ -1,13 +1,42 @@
 [
  {
-  "id": "066dd7809ee72139",
+  "id": "e0f8febd2738ba4b",
   "title": "Florida pilots lead effort to reopen Everglades airport",
-  "link": "https://aopa.org/news-and-media/all-news/2026/december/21/florida-pilots-lead-effort-to-reopen-everglades-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/21/florida-pilots-lead-effort-to-reopen-everglades-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "The Miami-Dade Aviation Department reopened Dade-Collier Training and Transition Airport on December 18, after it closed unexpectedly in June 2025 when the State of Florida took over the site to build an immigration detention facility through an emergency order.",
   "image": "",
-  "date": "2026-12-21T22:48:49+00:00",
+  "date": "2026-12-21T23:43:05+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere",
+   "civil"
+  ]
+ },
+ {
+  "id": "53b89d9faef4ecd2",
+  "title": "Flights Forced To Make Unexpected Fuel Stops As Powerful Headwinds Disrupt Holiday Travel",
+  "link": "https://simpleflying.com/flights-unexpected-fuel-stops-headwinds-disrupt-holiday-travel/",
+  "summary": "Powerful Pacific headwinds are forcing unexpected refueling stops, while some eastbound flights are nearly five hours shorter.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_787_pacific_jet_stream_1920x1080.jpg",
+  "date": "2026-12-21T23:04:30+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "33a5804a3304e55e",
+  "title": "Boeing Funds 15 Student Scholarships at Rose State",
+  "link": "https://generalaviationnews.com/2026/12/21/boeing-funds-15-student-scholarships-at-rose-state/",
+  "summary": "Boeing recently donated $35,000 to Rose State College to fund 15 student scholarships and support Oklahoma's aerospace workforce.",
+  "image": "",
+  "date": "2026-12-21T23:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
   "lang": "en",
   "categories": [
    "legere",
@@ -453,20 +482,6 @@
   "categories": [
    "civil",
    "militaire"
-  ]
- },
- {
-  "id": "ed4504d1f97af8b5",
-  "title": "Chambley-Bussières. C’est le plus gros club d’ULM français : « Nous avons de belles ambitions pour notre sport » - Le Republicain Lorrain",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYXZUQlFMOG1XbU56X3NvTE1Ta1NTUDYyVnllXzQwdzJwTlZGa2NhVHRkeWdOMVRsX2tWX1RlQm9MdloxajlucmhBeG9EdS1qRG9DMU45VnMwMmk5bmtkaWYxanRBczQ5b0ZJVGdybWd4ZnRhaHRXQVBIODVBTDR3aXgtRDZCdlNSdDJORjBmSHBPUGFUTmNLTTc1Um9qeFBHR01QRVBqRy1CeFhVYm5Ramp0WElGWXV6ZDg4RzJZejVsT0tqNmZ4bUlNU2lybUhwMzN1M2JvZw?oc=5",
-  "summary": "Chambley-Bussières. C’est le plus gros club d’ULM français : « Nous avons de belles ambitions pour notre sport » Le Republicain Lorrain",
-  "image": "",
-  "date": "2026-12-21T17:02:40+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
   ]
  },
  {
@@ -1267,6 +1282,20 @@
   "lang": "en",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "ed4504d1f97af8b5",
+  "title": "Chambley-Bussières. C’est le plus gros club d’ULM français : « Nous avons de belles ambitions pour notre sport » - Le Republicain Lorrain",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYXZUQlFMOG1XbU56X3NvTE1Ta1NTUDYyVnllXzQwdzJwTlZGa2NhVHRkeWdOMVRsX2tWX1RlQm9MdloxajlucmhBeG9EdS1qRG9DMU45VnMwMmk5bmtkaWYxanRBczQ5b0ZJVGdybWd4ZnRhaHRXQVBIODVBTDR3aXgtRDZCdlNSdDJORjBmSHBPUGFUTmNLTTc1Um9qeFBHR01QRVBqRy1CeFhVYm5Ramp0WElGWXV6ZDg4RzJZejVsT0tqNmZ4bUlNU2lybUhwMzN1M2JvZw?oc=5",
+  "summary": "Chambley-Bussières. C’est le plus gros club d’ULM français : « Nous avons de belles ambitions pour notre sport » Le Republicain Lorrain",
+  "image": "",
+  "date": "2026-12-20T23:00:45+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
@@ -4668,6 +4697,20 @@
   "lang": "en",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "45058327a78c3042",
+  "title": "AlphaTango : fuite de données revendiquée, que doivent faire les télépilotes et exploitants de drones - Hassan KOHEN",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGhTTUpmSjE5T3VRZHQyYW1YTTZqWXF3UkVJTG1vdUdsMUpHNDM3Vi00LWhSck9aTGRyZGVxR2NsYzJFcGoteTQyZXlBT3BVT3FPc0lUMHhKMlBRb0p0WHZZV1VBdFppZDVKQXk2cFNIZk92SVJWWHN0dlRMZWRyS1labDhKTzJQcEZLem8td3FvRF9iS2J5SHFOb3I1VFZUcVJoX2p3?oc=5",
+  "summary": "AlphaTango : fuite de données revendiquée, que doivent faire les télépilotes et exploitants de drones Hassan KOHEN",
+  "image": "",
+  "date": "2026-12-17T21:32:00+00:00",
+  "source": "gnews-regl-fr",
+  "source_name": "Google Actualités – Réglementation aérienne",
+  "lang": "fr",
+  "categories": [
+   "reglementation"
   ]
  },
  {
