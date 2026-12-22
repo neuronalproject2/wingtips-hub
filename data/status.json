@@ -8,8 +8,8 @@
   "ok": true,
   "error": null,
   "items": 30,
-  "new": 2,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "new": 1,
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "journal-aviation",
@@ -20,8 +20,8 @@
   "ok": true,
   "error": null,
   "items": 20,
-  "new": 1,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "new": 2,
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "aeroweb",
@@ -33,7 +33,7 @@
   "error": null,
   "items": 30,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "aerovfr",
@@ -45,7 +45,7 @@
   "error": null,
   "items": 20,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "lf5422",
@@ -57,7 +57,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "opex360",
@@ -69,7 +69,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "aviationist",
@@ -81,7 +81,7 @@
   "error": null,
   "items": 15,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "twz",
@@ -93,7 +93,7 @@
   "error": null,
   "items": 29,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "breakingdefense-air",
@@ -105,7 +105,7 @@
   "error": null,
   "items": 15,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "aerotime",
@@ -116,8 +116,8 @@
   "ok": true,
   "error": null,
   "items": 100,
-  "new": 3,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "new": 0,
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "simpleflying",
@@ -129,7 +129,7 @@
   "error": null,
   "items": 10,
   "new": 1,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "leeham",
@@ -141,7 +141,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "avweb",
@@ -153,7 +153,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "aopa",
@@ -164,8 +164,8 @@
   "ok": true,
   "error": null,
   "items": 95,
-  "new": 37,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "new": 3,
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "ganews",
@@ -177,7 +177,7 @@
   "error": null,
   "items": 10,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "easa-news",
@@ -189,7 +189,7 @@
   "error": null,
   "items": 50,
   "new": 23,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "easa-press",
@@ -201,7 +201,7 @@
   "error": null,
   "items": 50,
   "new": 34,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "easa-npa",
@@ -213,7 +213,7 @@
   "error": null,
   "items": 50,
   "new": 39,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "easa-opinions",
@@ -225,7 +225,7 @@
   "error": null,
   "items": 50,
   "new": 38,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "easa-regulations",
@@ -237,7 +237,7 @@
   "error": null,
   "items": 50,
   "new": 38,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "gnews-ulm-fr",
@@ -245,11 +245,11 @@
   "url": "https://news.google.com/rss/search?q=ULM+OR+ultral%C3%A9ger+OR+paramoteur+when:14d&hl=fr&gl=FR&ceid=FR:fr",
   "site": "https://news.google.com",
   "category": "legere",
-  "ok": true,
-  "error": null,
-  "items": 61,
-  "new": 2,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable",
+  "items": 0,
+  "new": 0,
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "gnews-ulm-be",
@@ -257,11 +257,11 @@
   "url": "https://news.google.com/rss/search?q=ULM+Belgique+OR+%22SPF+Mobilit%C3%A9%22+aviation+when:30d&hl=fr&gl=BE&ceid=BE:fr",
   "site": "https://news.google.com",
   "category": "legere",
-  "ok": true,
-  "error": null,
-  "items": 9,
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable",
+  "items": 0,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "gnews-regl-fr",
@@ -269,11 +269,11 @@
   "url": "https://news.google.com/rss/search?q=(DGAC+OR+EASA)+(r%C3%A8glement+OR+arr%C3%AAt%C3%A9+OR+r%C3%A9glementation)+when:30d&hl=fr&gl=FR&ceid=FR:fr",
   "site": "https://news.google.com",
   "category": "reglementation",
-  "ok": true,
-  "error": null,
-  "items": 18,
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable",
+  "items": 0,
   "new": 0,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "checked": "2026-12-22T11:52:11+00:00"
  },
  {
   "id": "gnews-microlight",
@@ -281,10 +281,10 @@
   "url": "https://news.google.com/rss/search?q=microlight+OR+ultralight+aircraft+when:14d&hl=en-GB&gl=GB&ceid=GB:en",
   "site": "https://news.google.com",
   "category": "legere",
-  "ok": true,
-  "error": null,
-  "items": 36,
-  "new": 1,
-  "checked": "2026-12-22T10:54:20+00:00"
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable",
+  "items": 0,
+  "new": 0,
+  "checked": "2026-12-22T11:52:11+00:00"
  }
 ]
