@@ -1,5 +1,19 @@
 [
  {
+  "id": "ade21549e57be545",
+  "title": "Airbus A320 Pilot Shares What It’s Like Flying Through One Of The World's Most Challenging Terrains",
+  "link": "https://simpleflying.com/airbus-a320-pilot-flying-world-challenging-terrains/",
+  "summary": "An Airbus A320 pilot reveals what it’s like flying through the Andes, sharing insight on terrain, training, and becoming a pilot in South America.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a320.jpg",
+  "date": "2026-12-22T02:30:19+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "400244e24d690ea2",
   "title": "This Startup Airline Wants To Launch Unlimited Summer Flights For Just $500",
   "link": "https://simpleflying.com/this-startup-airline-wants-to-launch-unlimited-summer-flights-for-500/",
@@ -12467,20 +12481,6 @@
   ]
  },
  {
-  "id": "867d5e984ce41619",
-  "title": "Feds impound plane used by Canadian pilot to drop anti-regime leaflets over Cuba - Miami Herald",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ0dpMXNxdU1lcmhHaEIxYWZlbmxlOHpxY0t0WlhDY01Bd0RWVHI4YVFZQ3llZVdwNlhGLWhnRWZQREV4c3llUjQ3UXRzNGs3V3IzRUlycFdNWWFLRHFmTmV4N0w5bUJJRFNtVGtuSl9UeW96ZlN5VmhjTVBLa0ZxbDlqRDc0Q2NQMDlKaXpnOWzSAZABQVVfeXFMT2NXY1k5SFJWVWxQUUdsUkt5RFp2b1EwUTQ0R3c0VEUxMWlPNVlLa0czWWxTMGR2NTM5Q1c3aTA0cHhUNTJNOFNUdk5IY096cERUY0R2MllxMUJRVDVwd09USW9lZHFhVHlkVnl3b1lYeGlyTEY2RHVkeDgyX3Z2a3RTWTlMV29pcVRRYTFiVXhr?oc=5",
-  "summary": "Feds impound plane used by Canadian pilot to drop anti-regime leaflets over Cuba Miami Herald",
-  "image": "",
-  "date": "2026-12-11T17:33:39+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "a3651d996b4b1a75",
   "title": "DGA Essais en vol a testé un algorithme d’IA dédié à la reconnaissance vocale à bord de l’un de ses Mirage 2000D",
   "link": "https://www.opex360.com/2026/12/11/dga-essais-en-vol-a-teste-un-algorithme-dia-dedie-a-la-reconnaissance-vocale-a-bord-de-lun-de-ses-mirage-2000d/",
@@ -12931,6 +12931,20 @@
   "source": "gnews-ulm-fr",
   "source_name": "Google Actualités – ULM",
   "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "867d5e984ce41619",
+  "title": "Feds impound plane used by Canadian pilot to drop anti-regime leaflets over Cuba - Miami Herald",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ0dpMXNxdU1lcmhHaEIxYWZlbmxlOHpxY0t0WlhDY01Bd0RWVHI4YVFZQ3llZVdwNlhGLWhnRWZQREV4c3llUjQ3UXRzNGs3V3IzRUlycFdNWWFLRHFmTmV4N0w5bUJJRFNtVGtuSl9UeW96ZlN5VmhjTVBLa0ZxbDlqRDc0Q2NQMDlKaXpnOWzSAZABQVVfeXFMT2NXY1k5SFJWVWxQUUdsUkt5RFp2b1EwUTQ0R3c0VEUxMWlPNVlLa0czWWxTMGR2NTM5Q1c3aTA0cHhUNTJNOFNUdk5IY096cERUY0R2MllxMUJRVDVwd09USW9lZHFhVHlkVnl3b1lYeGlyTEY2RHVkeDgyX3Z2a3RTWTlMV29pcVRRYTFiVXhr?oc=5",
+  "summary": "Feds impound plane used by Canadian pilot to drop anti-regime leaflets over Cuba Miami Herald",
+  "image": "",
+  "date": "2026-12-11T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
   "categories": [
    "legere"
   ]
