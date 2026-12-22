@@ -1,11 +1,11 @@
 [
  {
-  "id": "00f3c65379b35d14",
-  "title": "Training and Safety Tip: Use caution after maintenance",
-  "link": "https://aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-  "summary": "Flying an airplane fresh out of maintenance is a time to be extra vigilant—from flight planning to tiedown. Consider asking another pilot to fly with you. If a situation were to arise, it’s better to have another pilot with you so you can work together, rather than…",
+  "id": "6c3c5dd33be8882d",
+  "title": "What the ROTOR Act means for GA",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "summary": "The Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act—a long-awaited aviation safety bill—is poised to become law after it received overwhelming congressional approval. While much of the focus has been on the implications for the airlines and military, several…",
   "image": "",
-  "date": "2026-12-22T19:55:29+00:00",
+  "date": "2026-12-22T20:52:15+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
@@ -14,14 +14,113 @@
   ]
  },
  {
-  "id": "ccc0ada214519b78",
-  "title": "What the ROTOR Act means for GA",
-  "link": "https://aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-  "summary": "The Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act—a long-awaited aviation safety bill—is poised to become law after it received overwhelming congressional approval. While much of the focus has been on the implications for the airlines and military, several…",
+  "id": "6a30b963f9b051f4",
+  "title": "Training and Safety Tip: Use caution after maintenance",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "summary": "Flying an airplane fresh out of maintenance is a time to be extra vigilant—from flight planning to tiedown. Consider asking another pilot to fly with you. If a situation were to arise, it’s better to have another pilot with you so you can work together, rather than…",
   "image": "",
-  "date": "2026-12-22T19:55:29+00:00",
+  "date": "2026-12-22T20:52:15+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "4efeb0b14ad0ec8a",
+  "title": "Eve eVTOL Completes First Full Transition Flight",
+  "link": "https://avweb.com/aviation-news/eve-evtol-first-full-transition-flight/",
+  "summary": "The Embraer subsidiary’s prototype reached 85 knots during flight testing in Brazil.",
+  "image": "",
+  "date": "2026-12-22T20:35:53+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere",
+   "civil"
+  ]
+ },
+ {
+  "id": "b06c814ef465d492",
+  "title": "How Many Embraer E175s Does SkyWest Airlines Fly Across 4 Major US Carriers?",
+  "link": "https://simpleflying.com/how-many-embraer-e175s-skywest-airlines-fly-across-4-major-us-carriers/",
+  "summary": "A closer look at how America's largest operator of the iconic 'puddle jumper' built its fleet.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797513301836.jpg",
+  "date": "2026-12-22T20:30:19+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "5e015dcaa9b68355",
+  "title": "American Airlines A320 Declares Emergency After Navigation Failure Leaves Pilots Wildly Off Course Without Airport In Sight",
+  "link": "https://simpleflying.com/american-airlines-a320-emergency-navigation-failure-pilots-off-course-airport/",
+  "summary": "American Airlines Flight AA1733 declared an emergency after navigation failures caused major deviations during its approach to Dallas.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2801263235_cropped.jpg",
+  "date": "2026-12-22T20:19:57+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "474542df715b05e1",
+  "title": "United Airlines' Biggest-Ever International Expansion 2027: 10 New Cities & 1st-Ever Nonstops",
+  "link": "https://simpleflying.com/united-airlines-biggest-ever-international-expansion-2027-10-new-cities-1st-ever-nonstops/",
+  "summary": "They're from four hubs across the US. Find out what's happening!",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/06/768-united-airlines-boeing-777-200-robin-guess-_-shutterstock-2.jpg",
+  "date": "2026-12-22T20:06:19+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "6a67e58ba4f05bc8",
+  "title": "A Narrowbody Flew 10 Hours 52 Minutes From Hamburg To Dallas. It Wasn't The Only One",
+  "link": "https://simpleflying.com/narrowbody-10-hours-52-minutes-hamburg-dallas/",
+  "summary": "A321neo aircraft are flying almost 11-hour journeys, from IndiGo's Amsterdam route to American's remarkable Hamburg-Dallas delivery flight.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797461224655.png",
+  "date": "2026-12-22T20:00:19+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "e1fd93dedcc16d3b",
+  "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
+  "link": "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/",
+  "summary": "Artificial intelligence systems have evolved in just a few years from niche experiments to omnipresence — and 2026 saw the US military use it in real-world combat operations.",
+  "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/07/SecDef-Hegseth-Emil-Michael-RE-with-Kratos-XQ-58-at-Pentagon-Drone-Day-250716-D-PM193-1138K-scaled-e1752860021751-1024x577.jpeg",
+  "date": "2026-12-22T20:00:00+00:00",
+  "source": "breakingdefense-air",
+  "source_name": "Breaking Defense – Air",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "452cfece5091d668",
+  "title": "CAF Airbase Georgia Earns Non-Profit Award of Excellence",
+  "link": "https://generalaviationnews.com/2026/12/22/caf-airbase-georgia-earns-non-profit-award-of-excellence/",
+  "summary": "The Fayette County Chamber of Commerce recognized the volunteer aviation group for community contributions and dedicated historic aircraft preservation efforts.",
+  "image": "",
+  "date": "2026-12-22T20:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
   "lang": "en",
   "categories": [
    "legere"
@@ -552,9 +651,9 @@
  },
  {
   "id": "f05a3652fcaec31d",
-  "title": "Gap-Tallard : un hangar de l'aérodrome éventré par le vent - Alpes 1",
+  "title": "Aérodrome de Gap-Tallard : un hangar du Département endommagé par le vent - Alpes 1",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcXFiTlpCWFJlSXkzYmVnTFFtZXFjSC1mQnh6MWNBSncweWxkSUUwWWMwVDlZVkRNWkIyb2hRbHJUa1hpOHpNeGRSa0RwY3VDc3lxaEtxYnl6NEZKdlZmOURDVlpXWHdoRXZXQ1RwdE1EVFpXWHJ3U04xUmdrb3FOT202aUM3d2NnWlRBNkxfcFoxOFlTOFVGeVBGV0N1dVp2WExMTHYzeVFOU0xXQU9v?oc=5",
-  "summary": "Gap-Tallard : un hangar de l'aérodrome éventré par le vent Alpes 1",
+  "summary": "Aérodrome de Gap-Tallard : un hangar du Département endommagé par le vent Alpes 1",
   "image": "",
   "date": "2026-12-22T14:00:00+00:00",
   "source": "gnews-ulm-fr",
@@ -13218,6 +13317,20 @@
   "title": "‘An act of piracy:’ Canadian pilot who flew over Havana says feds seized his plane - Yahoo",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYU1HUEFuOGlQUWZlNHFPZEZURjZjNXRueWdfSU1JQ0VTWnY5dGxXNGRadXJ2d00yRkNZckxodFFPTXEtQUVBbnpiSmszQl9xb2pSY1E5NkpfNGVTMmM4Y3BBUml5cUtHT1hnSHdKbzJBWjhoRXRvNG43alRQXzZQUHh5Q2NOcEZadTIwVQ?oc=5",
   "summary": "‘An act of piracy:’ Canadian pilot who flew over Havana says feds seized his plane Yahoo",
+  "image": "",
+  "date": "2026-12-12T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "1d11dab85c3fe74a",
+  "title": "Pondicherry, Oulgaret Municipalities declared No Fly Zone on Dec 17, 18 in view of President’s visit to Puducherry - The Hindu",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMVgwUk9BbjJJTjdWbEhuMHdMcFY5NW1vVFdFTDBObjc0RnJtTG9GV1daS1piSTJhWktmcjBKT3JJMjVmanVFdkpCcy0tZXNWQ2dGTVpyN1laODYwT2VmMHQ5SXZxaXFnNWxzSnlLQU0xRjZSazFBNUVKV1h1MWFtU1RxWEI4Q0JSa2dYOGszb1ladUV5dzhoTEVEQ2Rpa0hCMjdxOFdGRTBTd2lKREZ0Slh1eTFZZnBjbWJPVXBJejBzODAxQ2FDbFRsUy1COVNEa1d5NFRjdVFJRE5sMmZ1YmhQV0h5cENjWTJJVmczbkR5amhFSzRpRHg2bEVUdWV2c0dVQ0VrYnQ1Y1nSAZICQVVfeXFMUDZMckpkZmM4Z3RxaEZyNVNoRmNmU0pRMDM5OEoxTTY5VGNSSnViZFpFUENYS2dYeGVTdVJYUUpfd1o2TXZIX0QzY21yRlh1c2NYWnFzWjV4cFE3RExGdDNYZUpqUHZlNldDZ1Y4VC0tQ3g2Ry1mTkZSN3dvRE10SHpFbUNCbDVKcEdkX25QTUNLZ2hHRWtFOEhJa2Nld0F5dEJDdWZJRDM3Uy1yYlBqRG5KeHUyVXdnb2wwRVBwNUN2TlNjUVVyTHBmWlJQYXJMc0VySkRpYVFxZTRxSEpFdmJTNWxpYlV5S05BcThWV3BzbHVvTWdQMU1EOWNMSGIwa0Z4Q2ZnUjBZeDRmNmJMRTctZw?oc=5",
+  "summary": "Pondicherry, Oulgaret Municipalities declared No Fly Zone on Dec 17, 18 in view of President’s visit to Puducherry The Hindu",
   "image": "",
   "date": "2026-12-12T08:00:00+00:00",
   "source": "gnews-microlight",
