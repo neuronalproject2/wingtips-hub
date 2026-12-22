@@ -1,13 +1,111 @@
 [
  {
-  "id": "6a30b963f9b051f4",
+  "id": "00f3c65379b35d14",
   "title": "Training and Safety Tip: Use caution after maintenance",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "Flying an airplane fresh out of maintenance is a time to be extra vigilant—from flight planning to tiedown. Consider asking another pilot to fly with you. If a situation were to arise, it’s better to have another pilot with you so you can work together, rather than…",
   "image": "",
-  "date": "2026-12-22T16:57:40+00:00",
+  "date": "2026-12-22T17:51:06+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "5b1b3e2af3bcc587",
+  "title": "How Much Do American Pilots Make Compared To European Pilots In 2026?",
+  "link": "https://simpleflying.com/how-much-american-pilots-make-compared-european-pilots-2026/",
+  "summary": "A detailed transatlantic pay deep dive shows how contracts, taxes and seniority reshape pilot career earnings.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/shutterstock_2822839647.jpg",
+  "date": "2026-12-22T17:30:19+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "47c31e72b335ea7b",
+  "title": "Air France proposera des vols directs entre Los Angeles, New York et la Côte d’Azur à l’occasion du Festival de Cannes, du Cannes Lions Festival et du Grand Prix de Monaco",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/air-france-proposera-des-vols-directs-entre-los-angeles-new-york-et-la-cote-dazur-a-loccasion-du-festival-de-cannes-du-cannes-lions-festival-et-du-grand-prix-de-monaco",
+  "summary": "Air France reconduit en mai et juin 2027 des vols spéciaux en Boeing 777-300ER entre Los Angeles, New York-JFK et Nice pour le Festival de Cannes, le Grand Prix de Monaco et les Cannes Lions.",
+  "image": "",
+  "date": "2026-12-22T17:29:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "c080dd353b0643aa",
+  "title": "Le Canada est sur le point de commander seize hélicoptères UH-160 Black Hawk américains pour 1,3 milliard de dollars",
+  "link": "https://www.opex360.com/2026/12/22/le-canada-est-sur-le-point-de-commander-seize-helicopteres-uh-160-black-hawk-americains-pour-13-milliard-de-dollars/",
+  "summary": "Entre provocations diplomatiques et bras de fer commercial, les relations entre Washington et Ottawa sont mises à rude épreuve depuis le retour du président Trump à la Maison Blanche. Cette situation a conduit le Canada à diversifier ses partenariats et ses alliances, en se…",
+  "image": "",
+  "date": "2026-12-22T17:25:55+00:00",
+  "source": "opex360",
+  "source_name": "Zone Militaire (opex360)",
+  "lang": "fr",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "7e5a84d8e32bc118",
+  "title": "Alaska Airlines Launches New 7-Hour Nonstop Hawaii Routes [Map]",
+  "link": "https://simpleflying.com/alaska-airlines-launches-new-7-hour-nonstop-hawaii-routes/",
+  "summary": "The airline is expanding its mainland gateway network while reshaping how passengers reach Hawaii's smaller islands.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/292-alaska-airlines-boeing-737-max-8-ken-wolter-preston-fiedler-_-shutterstock-_-simple-flying-1.jpg",
+  "date": "2026-12-22T17:17:46+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "0aec80efbf082ab4",
+  "title": "BlackFly Tests Autonomous Mission Software",
+  "link": "https://avweb.com/aviation-news/blackfly-tests-autonomous-mission-software/",
+  "summary": "Pivotal and Havoc complete seven test flights during a U.S. Army exercise in Texas.",
+  "image": "",
+  "date": "2026-12-22T17:17:12+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "df4c051c791e0745",
+  "title": "United Airlines Kicks Off 1st-Ever Nonstop Routes To This Sun-Soaked Gem [Map]",
+  "link": "https://simpleflying.com/united-airlines-kicks-off-1st-ever-nonstop-routes-to-this-sun-soaked-gem-map/",
+  "summary": "Four weekly departures from each hub arrive on the same days, briefly bringing two 737 MAX 8s together.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/958141145_1724135995750750_4582813889723848533_n-enhanced_cropped.jpg",
+  "date": "2026-12-22T17:05:19+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "d66f0f0030e88249",
+  "title": "FAA Confirms BasicMed Eligibility for Charitable Flights",
+  "link": "https://generalaviationnews.com/2026/12/22/faa-confirms-basicmed-eligibility-for-charitable-flights/",
+  "summary": "Pilots flying volunteer missions can resolve paperwork discrepancies using standard course completion certificates and evaluation checklists.",
+  "image": "",
+  "date": "2026-12-22T17:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
   "lang": "en",
   "categories": [
    "legere"
