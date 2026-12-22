@@ -5,12 +5,70 @@
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "Flying an airplane fresh out of maintenance is a time to be extra vigilant—from flight planning to tiedown. Consider asking another pilot to fly with you. If a situation were to arise, it’s better to have another pilot with you so you can work together, rather than…",
   "image": "",
-  "date": "2026-12-22T15:55:52+00:00",
+  "date": "2026-12-22T16:57:40+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "19757837fee42551",
+  "title": "FAA Proposes Expanded Safety Report Confidentiality",
+  "link": "https://avweb.com/aviation-news/faa-expanded-safety-report-confidentiality/",
+  "summary": "The proposal would extend disclosure protections for safety management system data shared voluntarily with the agency.",
+  "image": "",
+  "date": "2026-12-22T16:36:44+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "260171f32a7f55e6",
+  "title": "FP-7 ballistic missile hits Russian target in ‘first 100% effective strike’",
+  "link": "https://www.aerotime.aero/articles/fp-7-ballistic-missile-hits-russian-target-in-first-100-effective-strike",
+  "summary": "Ukraine’s domestically produced FP-7 ballistic missile struck a Russian military target in what President Volodymyr Zelenskyy described as… ",
+  "image": "https://www.aerotime.aero/images/2026/07/Models-of-Fire-Points-FP-7-tactical-ballistic-missile-and-larger-FP-9-ballistic-missile-displayed-at-Eurosatory-2026-in-Paris-e1786090544148-1200x800.jpg",
+  "date": "2026-12-22T16:12:51+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "f39b38757174afe2",
+  "title": "Sport Class Air Racing Clinic Coming to North Carolina",
+  "link": "https://generalaviationnews.com/2026/12/22/sport-class-air-racing-clinic-coming-to-north-carolina/",
+  "summary": "AeroSouth Technology and the Sport Class Air Racing Association are bringing a new Formation Flying Clinic to Laurinburg-Maxton Airport in April 2027. Led by Dee Child, the event helps qualified pilots take their first step toward Sport Class pylon racing certification. Space is…",
+  "image": "",
+  "date": "2026-12-22T16:03:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere",
+   "civil"
+  ]
+ },
+ {
+  "id": "fff028be30abd4b5",
+  "title": "The Boeing 737 Isn't The Only Plane Southwest Airlines Has Flown In Its 55-year History",
+  "link": "https://simpleflying.com/boeing-737-isnt-only-plane-southwest-airlines-flown-55-year-history/",
+  "summary": "The airline had some older Boeing narrowbodies in its fleet at some point.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/southwest-727.jpeg",
+  "date": "2026-12-22T16:00:19+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
   ]
  },
  {
@@ -45,7 +103,7 @@
   "id": "748837ed034680b1",
   "title": "L’Arabie saoudite a l’intention d’acquérir des satellites d’alerte avancée américains pour 12 milliards de dollars",
   "link": "https://www.opex360.com/2026/12/22/larabie-saoudite-a-lintention-dacquerir-des-satellites-dalerte-avancee-americains-pour-12-milliards-de-dollars/",
-  "summary": "Actuellement, la capacité des États-Unis à détecter les départs de missiles balistiques repose sur le système SBIRS [Space-Based Infrared System], lequel comprend une dizaine de satellites qui, dotés de capteurs infrarouge, évoluent sur une orbite géostationnaire, sur l’orbite…",
+  "summary": "Actuellement, la capacité des États-Unis à détecter les départs de missiles balistiques repose sur le système SBIRS [Space-Based Infrared System], lequel comprend une dizaine de satellites qui, dotés de capteurs infrarouges, évoluent sur une orbite géostationnaire, sur l’orbite…",
   "image": "",
   "date": "2026-12-22T15:16:12+00:00",
   "source": "opex360",
@@ -88,7 +146,7 @@
   "title": "Eve Air Mobility completes successful first eVTOL full transition flight",
   "link": "https://www.aerotime.aero/articles/eve-air-mobility-completes-successful-first-evtol-full-transition-flight",
   "summary": "Eve Air mobility, the advanced air mobility subsidiary of Brazilian aircraft maker Embraer, announced on December 22, 2026,… ",
-  "image": "https://www.aerotime.aero/images/2025/06/EVE-evtol-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2025/06/EVE-evtol-80x80.jpg.webp",
   "date": "2026-12-22T15:01:01+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -397,7 +455,7 @@
   "title": "Zvartnots International Airport to get $330M makeover to double capacity",
   "link": "https://www.aerotime.aero/articles/zvartnots-international-airport-to-get-330m-makeover-to-double-capacity",
   "summary": "Zvartnots International Airport (EVN), which serves the Armenian capital Erevan, has unveiled the design plans for its US$330… ",
-  "image": "https://www.aerotime.aero/images/2026/09/FlyOne-Armenia-A321neo-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/09/FlyOne-Armenia-A321neo-80x80.jpg.webp",
   "date": "2026-12-22T10:14:55+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -1345,7 +1403,7 @@
   "title": "Cebu Pacific keeps strongest PH airline brand title, brand value climbs to $494M",
   "link": "https://www.aerotime.aero/articles/cebu-pacific-keeps-strongest-ph-airline-brand-title-brand-value-climbs-to-494m",
   "summary": "Cebu Pacific has been named the Philippines’ strongest airline brand for the second year in a row by… ",
-  "image": "https://www.aerotime.aero/images/2026/11/Untitled-Design-2026-11-20T120913.224-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/11/Untitled-Design-2026-11-20T120913.224-80x80.jpg.webp",
   "date": "2026-12-21T15:08:20+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -1823,7 +1881,7 @@
   "title": "Sea-Tac snowstorm chaos: hours stranded on planes as 500+ flights cancelled",
   "link": "https://www.aerotime.aero/articles/sea-tac-snowstorm-stranded-planes-flight-cancellations-seattle-airport",
   "summary": "Seattle-Tacoma International Airport (SEA) and the wider area has been struck by crippling snowstorms that appear to have… ",
-  "image": "https://www.aerotime.aero/images/2026/12/Air-Canada-Boeing-787-10-Dreamliner-C-GAGC-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/12/Air-Canada-Boeing-787-10-Dreamliner-C-GAGC-80x80.jpg.webp",
   "date": "2026-12-21T09:35:32+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -4542,7 +4600,7 @@
   "title": "Xiamen Airlines flies Mazu, the Chinese goddess of the sea, to Bangkok via MF853",
   "link": "https://www.aerotime.aero/articles/xiamen-airlines-flies-mazu-the-chinese-goddess-of-the-sea-to-bangkok-via-mf853",
   "summary": "Xiamen Airlines carried an unusual passenger to Thailand on December 18, 2026: a statue of Mazu, the Chinese… ",
-  "image": "https://www.aerotime.aero/images/2026/11/A-Xiamen-Airlines-Boeing-737-MAX-8-approaches-Shanghai-Hongqiao-International-Airport-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/11/A-Xiamen-Airlines-Boeing-737-MAX-8-approaches-Shanghai-Hongqiao-International-Airport-80x80.jpg.webp",
   "date": "2026-12-18T14:11:01+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -4726,7 +4784,7 @@
   "title": "United to debut coast-to-coast Coastliner A321 with lie-flat seats and snack bar",
   "link": "https://www.aerotime.aero/articles/united-to-debut-coast-to-coast-coastliner-a321-with-lie-flat-seats-and-snack-bar",
   "summary": "United Airlines is set to begin flying its new ‘Coastliner’ Airbus A321 on January 7, 2027, introducing an… ",
-  "image": "https://www.aerotime.aero/images/2026/11/Washington-Dulles-Transformation-Conceptual-Rendering-North-Interior-July-2026-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/11/Washington-Dulles-Transformation-Conceptual-Rendering-North-Interior-July-2026-80x80.jpg.webp",
   "date": "2026-12-18T12:54:01+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -4797,7 +4855,7 @@
   "title": "LATAM receives 400th aircraft, becomes one of world’s 15 largest airlines",
   "link": "https://www.aerotime.aero/articles/latam-receives-400th-aircraft-becomes-one-of-worlds-15-largest-airlines",
   "summary": "LATAM Airlines welcomed its 400th aircraft on December 17, 2026. The South American airline reached this symbolic milestone,… ",
-  "image": "https://www.aerotime.aero/images/2025/12/Executive-Spotlight-1920x1200-Roberto-Alvo-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2025/12/Executive-Spotlight-1920x1200-Roberto-Alvo-80x80.jpg.webp",
   "date": "2026-12-18T11:33:46+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -6866,6 +6924,20 @@
   "lang": "fr",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "377d4e9678d64b77",
+  "title": "The Government gives the green light to tender a contract for 27.9 million euros to modernise air traffic control in Spain - Ministerio de Transportes y Movilidad Sostenible",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3BHNzRkdGYxMjJvc1FsazZiS0hTbEVkYkU5b3VVcm8zdkxDeFRPUkpINU8tYjZJZVJRd1A2dkZwbkxUMHBzblY5QVlPMTMxbjh5bzFuYmtqYTNOdF9KWWo3N3V0Z0tKZUlSZElLNWhnTlhMR2lFYklnRVAzVU1mcXlabjZxVTF4eF9wZ25IYlM?oc=5",
+  "summary": "The Government gives the green light to tender a contract for 27.9 million euros to modernise air traffic control in Spain Ministerio de Transportes y Movilidad Sostenible",
+  "image": "",
+  "date": "2026-12-17T09:29:15+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
   ]
  },
  {
@@ -13407,6 +13479,20 @@
   "lang": "en",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "c0571ca9d7884c5f",
+  "title": "Bristell Expands Presence in Georgia and Armenia Through Ambassadori Aviation Partnership - afm.aero",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa1o2eXRGZ0E2cU4yM1JsX0FUZkJZVVJlZ2l2UUFHdk14QkZjclhPTmMxd3RLY3RRZnliQlZ4VDlpWnpyamtSb3p3cThHczg1Q0NqOHJld3c3bnUwMnBxUWNKcTVEY3JvZTNkRGFpRFZWOU9FX3lhNGh3ZVpSN0xTa2JYQVhmWEYxaUhzR1hOREwzWTRYcU1rNnBaM09OOV8xWkdBOGNtT3plZw?oc=5",
+  "summary": "Bristell Expands Presence in Georgia and Armenia Through Ambassadori Aviation Partnership afm.aero",
+  "image": "",
+  "date": "2026-12-11T12:40:32+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
   ]
  },
  {
