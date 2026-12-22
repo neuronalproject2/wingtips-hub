@@ -1,5 +1,75 @@
 [
  {
+  "id": "7730a6beee55cbfa",
+  "title": "La composante drones de l’aéronavale française en ordre de marche",
+  "link": "https://www.aerobuzz.fr/defense/la-composante-drones-de-laeronavale-francaise-en-ordre-de-marche/",
+  "summary": "Le mardi 15 décembre 2026, sur la base d’aéronautique navale de Hyères (83), l’amiral Christophe Cluzel, chef d’état-major de la Marine (CEMM), a présidé la cérémonie de création de la composante drones et d’inauguration de sa première unité dédiée aux drones aériens, la…",
+  "image": "",
+  "date": "2026-12-22T10:30:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "2a8461de375275b4",
+  "title": "Safran souhaite acquérir Triumph Geared Solutions",
+  "link": "https://www.journal-aviation.com/actualites-industrie-aeronautique/safran-souhaite-acquerir-triumph-geared-solutions-20261222.html",
+  "summary": "Safran annonce avoir conclu un accord définitif avec le groupe Triumph pour reprendre sa filiale Triumph Geared Solutions (TGS). Conformément à la stratégie d’acquisition de Safran, l’activité de TGS s’intègre […] L’article Safran souhaite acquérir Triumph Geared Solutions a été…",
+  "image": "",
+  "date": "2026-12-22T10:21:44+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "0e645adcac92f0db",
+  "title": "Zvartnots International Airport to get $330M makeover to double capacity",
+  "link": "https://www.aerotime.aero/articles/zvartnots-international-airport-to-get-330m-makeover-to-double-capacity",
+  "summary": "Zvartnots International Airport (EVN), which serves the Armenian capital Erevan, has unveiled the design plans for its US$330… ",
+  "image": "https://www.aerotime.aero/images/2026/09/FlyOne-Armenia-A321neo-80x80.jpg.webp",
+  "date": "2026-12-22T10:14:55+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "93de89a1e4c5665c",
+  "title": "Volaris and Viva merger given conditional green light by Mexican authorities",
+  "link": "https://www.aerotime.aero/articles/volaris-viva-aerobus-merger-mexican-antitrust-commission",
+  "summary": "A merger between low-cost carriers Volaris and Viva Aerobus is nearing completion after the Mexican National Antitrust Commission… ",
+  "image": "https://www.aerotime.aero/images/2024/12/Volaris-Airbus-A320-233-1200x800.jpg",
+  "date": "2026-12-22T10:10:03+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "e0a703917ec8627c",
+  "title": "The Boeing 777-9 Is 75% Through Certification Flights, But Can't Begin ETOPS Testing Yet",
+  "link": "https://simpleflying.com/boeing-777-9-75-percent-certification-flights-etops-testing/",
+  "summary": "Boeing's new widebody has been cleared for its next round of test flights, but these will not cover ETOPS.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2416278879-enhanced-1797931717854_cropped.jpg",
+  "date": "2026-12-22T10:01:53+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "568964549d2f4261",
   "title": "United Flight Delayed 21 Hours In Tel Aviv After Passenger Refuses To Turn On Airplane Mode",
   "link": "https://simpleflying.com/united-airlines-tel-aviv-flight-delayed-21-hours-passenger-airplane-mode/",
@@ -8,6 +78,20 @@
   "date": "2026-12-22T09:44:55+00:00",
   "source": "simpleflying",
   "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "4c32077fe414a75e",
+  "title": "Canada eyes 16 Black Hawks for special forces as US approves possible $1.3B sale",
+  "link": "https://www.aerotime.aero/articles/canada-eyes-16-black-hawks-for-special-forces-as-us-approves-possible-1-3b-sale",
+  "summary": "The United States has approved the possible sale of up to 16 Sikorsky UH-60M Black Hawk helicopters to… ",
+  "image": "https://www.aerotime.aero/images/2026/10/An-MV-75-Cheyenne-gearbox-undergoing-testing-at-Bells-Drive-System-Test-Lab-in-Grand-Prairie-Texas-1-80x80.jpg",
+  "date": "2026-12-22T09:42:59+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
   "lang": "en",
   "categories": [
    "civil"
@@ -896,7 +980,7 @@
   "title": "Cebu Pacific keeps strongest PH airline brand title, brand value climbs to $494M",
   "link": "https://www.aerotime.aero/articles/cebu-pacific-keeps-strongest-ph-airline-brand-title-brand-value-climbs-to-494m",
   "summary": "Cebu Pacific has been named the Philippines’ strongest airline brand for the second year in a row by… ",
-  "image": "https://www.aerotime.aero/images/2026/11/Untitled-Design-2026-11-20T120913.224-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/11/Untitled-Design-2026-11-20T120913.224-80x80.jpg.webp",
   "date": "2026-12-21T15:08:20+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -1374,7 +1458,7 @@
   "title": "Sea-Tac snowstorm chaos: hours stranded on planes as 500+ flights cancelled",
   "link": "https://www.aerotime.aero/articles/sea-tac-snowstorm-stranded-planes-flight-cancellations-seattle-airport",
   "summary": "Seattle-Tacoma International Airport (SEA) and the wider area has been struck by crippling snowstorms that appear to have… ",
-  "image": "https://www.aerotime.aero/images/2026/12/Air-Canada-Boeing-787-10-Dreamliner-C-GAGC-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/12/Air-Canada-Boeing-787-10-Dreamliner-C-GAGC-80x80.jpg.webp",
   "date": "2026-12-21T09:35:32+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -4065,7 +4149,7 @@
   "title": "Xiamen Airlines flies Mazu, the Chinese goddess of the sea, to Bangkok via MF853",
   "link": "https://www.aerotime.aero/articles/xiamen-airlines-flies-mazu-the-chinese-goddess-of-the-sea-to-bangkok-via-mf853",
   "summary": "Xiamen Airlines carried an unusual passenger to Thailand on December 18, 2026: a statue of Mazu, the Chinese… ",
-  "image": "https://www.aerotime.aero/images/2026/11/A-Xiamen-Airlines-Boeing-737-MAX-8-approaches-Shanghai-Hongqiao-International-Airport-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/11/A-Xiamen-Airlines-Boeing-737-MAX-8-approaches-Shanghai-Hongqiao-International-Airport-80x80.jpg.webp",
   "date": "2026-12-18T14:11:01+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -4249,7 +4333,7 @@
   "title": "United to debut coast-to-coast Coastliner A321 with lie-flat seats and snack bar",
   "link": "https://www.aerotime.aero/articles/united-to-debut-coast-to-coast-coastliner-a321-with-lie-flat-seats-and-snack-bar",
   "summary": "United Airlines is set to begin flying its new ‘Coastliner’ Airbus A321 on January 7, 2027, introducing an… ",
-  "image": "https://www.aerotime.aero/images/2026/11/Washington-Dulles-Transformation-Conceptual-Rendering-North-Interior-July-2026-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2026/11/Washington-Dulles-Transformation-Conceptual-Rendering-North-Interior-July-2026-80x80.jpg.webp",
   "date": "2026-12-18T12:54:01+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -4320,7 +4404,7 @@
   "title": "LATAM receives 400th aircraft, becomes one of world’s 15 largest airlines",
   "link": "https://www.aerotime.aero/articles/latam-receives-400th-aircraft-becomes-one-of-worlds-15-largest-airlines",
   "summary": "LATAM Airlines welcomed its 400th aircraft on December 17, 2026. The South American airline reached this symbolic milestone,… ",
-  "image": "https://www.aerotime.aero/images/2025/12/Executive-Spotlight-1920x1200-Roberto-Alvo-80x80.jpg",
+  "image": "https://www.aerotime.aero/images/2025/12/Executive-Spotlight-1920x1200-Roberto-Alvo-80x80.jpg.webp",
   "date": "2026-12-18T11:33:46+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
