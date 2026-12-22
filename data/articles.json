@@ -1,5 +1,104 @@
 [
  {
+  "id": "568964549d2f4261",
+  "title": "United Flight Delayed 21 Hours In Tel Aviv After Passenger Refuses To Turn On Airplane Mode",
+  "link": "https://simpleflying.com/united-airlines-tel-aviv-flight-delayed-21-hours-passenger-airplane-mode/",
+  "summary": "A passenger's refusal to follow crew instructions left hundreds facing a lengthy delay.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-787-9-on-the-tarmac.jpg",
+  "date": "2026-12-22T09:44:55+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "e0878f6d12596d0a",
+  "title": "Cyber-attaque pour AlphaTango",
+  "link": "https://www.aerovfr.com/2026/12/cyber-attaque-pour-alphatango/",
+  "summary": "Le site de la DGAC pour gérer toutes les opérations liées aux drones… Hier soir, à une heure tardive, la DSAC a envoyé un mail pour informer les utilisateurs que son site internet AlphaTango avait été victime d’une cyberattaque. Alpha Tango est le portail officiel de la…",
+  "image": "https://i0.wp.com/www.aerovfr.com/wp-content/uploads/2026/12/AlphaT.png?resize=850%2C590&#038;ssl=1",
+  "date": "2026-12-22T09:36:52+00:00",
+  "source": "aerovfr",
+  "source_name": "aeroVFR",
+  "lang": "fr",
+  "categories": [
+   "legere",
+   "reglementation"
+  ]
+ },
+ {
+  "id": "c69cf9d2d44efb27",
+  "title": "UPS commande 20 avions-cargos Boeing 777 Freighter et 777-8 Freighter",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/ups-commande-20-avions-cargos-boeing-777-freighter-et-777-8-freighter",
+  "summary": "Boeing et UPS ont annoncé une commande de 20 cargos long-courriers, dont 12 Boeing 777-8 Freighter (plus 8 options) et 8 Boeing 777 Freighter, pour étendre sa capacité mondiale.",
+  "image": "",
+  "date": "2026-12-22T09:03:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "3a5da63639b4926f",
+  "title": "Why Airlines Don't Always Want To Fly Nonstop",
+  "link": "https://simpleflying.com/why-airlines-dont-always-want-to-fly-nonstop/",
+  "summary": "Longer-range aircraft are transforming commercial aviation, but eliminating intermediate stops does not always improve the economics of flying.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797668162450.png",
+  "date": "2026-12-22T09:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "6feae1306b307bb8",
+  "title": "Textron Aviation livre le 500e Cessna Citation Latitude à LUMINAIR",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/textron-aviation-livre-le-500e-cessna-citation-latitude-a-luminair",
+  "summary": "Textron Aviation a livré le 500e Cessna Citation Latitude à l'opérateur européen LUMINAIR pour renforcer ses opérations d'affrètement, appuyées par un réseau de soutien complet en Europe.",
+  "image": "",
+  "date": "2026-12-22T08:46:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "971a53fe7c06862d",
+  "title": "NOËL 26 / « Les avions CAP et leurs dérivés », une histoire d’hommes, de femmes et d’avions de voltige",
+  "link": "https://www.aerobuzz.fr/culture-aero/noel-26-les-avions-cap-et-leurs-derives-une-histoire-dhommes-de-femmes-et-davions-de-voltige/",
+  "summary": "Vous avez fait un vol de découverte de la voltige au cours des cinquante dernières années ? Alors, vous vous êtes alors forcément assis dans un CAP 10. Vous êtes allé dans un meeting aérien ? Ce jour-là, vous avez sans doute regardé au moins un de ses nombreux descendants.…",
+  "image": "",
+  "date": "2026-12-22T08:30:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "ec60da812d6d6106",
+  "title": "Vueling renforce la connectivité de la Corse avec le retour de sa liaison Bastia–Barcelone",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/vueling-renforce-la-connectivite-de-la-corse-avec-le-retour-de-sa-liaison-bastia-barcelone",
+  "summary": "À compter du 16 juin 2027, Vueling reliera Bastia à Barcelone à raison de deux vols hebdomadaires, les mercredis et samedis, jusqu’au 11 septembre.",
+  "image": "",
+  "date": "2026-12-22T08:19:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "eb7961909a2c35ef",
   "title": "easyJet renforce sa base de Bordeaux avec un 5e avion et ouvre Venise",
   "link": "https://www.aeroweb-fr.net/actualites/2026/12/easyjet-renforce-sa-base-de-bordeaux-avec-un-5e-avion-et-ouvre-venise",
@@ -322,6 +421,20 @@
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "8c51172e15272f81",
+  "title": "EASA publishes new European Plan for Aviation Safety, strengthening the link between strategy, risks and actions",
+  "link": "https://www.easa.europa.eu/newsroom-and-events/press-releases/easa-publishes-new-european-plan-aviation-safety-strengthening-link-between-strategy-risks-and",
+  "summary": "COLOGNE, December 22, 2026 – The European Union Aviation Safety Agency (EASA) has published the 2027 edition of the European Plan for Aviation Safety (EPAS), setting out the shared strategic direction and action plan of the European Commission, EASA and its Member States for…",
+  "image": "",
+  "date": "2026-12-21T22:00:00+00:00",
+  "source": "easa-press",
+  "source_name": "EASA – Communiqués",
+  "lang": "en",
+  "categories": [
+   "reglementation"
   ]
  },
  {
@@ -1380,20 +1493,6 @@
   "lang": "fr",
   "categories": [
    "legere"
-  ]
- },
- {
-  "id": "568964549d2f4261",
-  "title": "United Flight Delayed 21 Hours In Tel Aviv After Passenger Refuses To Turn On Airplane Mode",
-  "link": "https://simpleflying.com/united-airlines-tel-aviv-flight-delayed-21-hours-passenger-airplane-mode/",
-  "summary": "A passenger's refusal to follow crew instructions left hundreds facing a lengthy delay.",
-  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-787-9-on-the-tarmac.jpg",
-  "date": "2026-12-21T06:22:30+00:00",
-  "source": "simpleflying",
-  "source_name": "Simple Flying",
-  "lang": "en",
-  "categories": [
-   "civil"
   ]
  },
  {
