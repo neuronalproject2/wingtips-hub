@@ -1,5 +1,19 @@
 [
  {
+  "id": "5f0f38ab6cf17bad",
+  "title": "FAA Certifies BX Turbo-Beaver Turboprop Conversion",
+  "link": "https://generalaviationnews.com/2026/12/22/faa-certifies-bx-turbo-beaver-turboprop-conversion/",
+  "summary": "Aircraft owners gain access to modernized de Havilland airframes featuring PT6A turbine power and enhanced amphibious float capabilities.",
+  "image": "",
+  "date": "2026-12-23T01:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "6c3c5dd33be8882d",
   "title": "What the ROTOR Act means for GA",
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
@@ -8,6 +22,34 @@
   "date": "2026-12-23T00:01:38+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "2c4ab1430a7e3424",
+  "title": "Why Delta Air Lines Flies Both Airbus A220 Variants When It Could Theoretically Survive With Just 1",
+  "link": "https://simpleflying.com/why-delta-airlines-flies-both-airbus-a220-variants-theoretically-surive-just-1/",
+  "summary": "The A220 has found a comfortable home at Delta Air Lines, with both variants featuring for the airline",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797604945775.jpg",
+  "date": "2026-12-23T00:00:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "1f0c7ae3abcbfe6b",
+  "title": "Infinite Flight Pro Adds Ultra HD Visuals",
+  "link": "https://generalaviationnews.com/2026/12/22/infinite-flight-pro-adds-ultra-hd-visuals/",
+  "summary": "Mobile aviators gain upgraded high-fidelity scenery and resolution across iOS and Android flight simulation platforms.",
+  "image": "",
+  "date": "2026-12-23T00:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
   "lang": "en",
   "categories": [
    "legere"
@@ -13071,20 +13113,6 @@
   ]
  },
  {
-  "id": "112c8cbcd6b18ae3",
-  "title": "Allemagne. Deux hommes décèdent dans le crash d’un ULM près d’Ettenheim - L'Alsace",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS3JyMHIxV3JGTXpYUHdtTGRmYXZvQ0U4MjZReVZTbkZRaHRDMTU5ZU95UGhBSWNpNzVGaXVTN2dBMXNCX0loN25lbHpVNVREMUxUbi1NaUxDeG5wNnNFZmMxNjVUeGRCcXpzRzlmSWxBN19mdksxbzFheWx3cXJlQlY1WFM5VWNFMXJBaFdlLURQZGl3TUZUYXdNY3dUVnhXaTBHQ3MtclVBMWRZaGJwd0d6V0tfZw?oc=5",
-  "summary": "Allemagne. Deux hommes décèdent dans le crash d’un ULM près d’Ettenheim L'Alsace",
-  "image": "",
-  "date": "2026-12-12T17:18:00+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "a4769739900ba548",
   "title": "Museum of Flight Celebrates Solstice With Astronaut Karen Nyberg",
   "link": "https://generalaviationnews.com/2026/12/12/museum-of-flight-celebrates-solstice-with-astronaut-karen-nyberg/",
@@ -13352,6 +13380,20 @@
   "lang": "fr",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "112c8cbcd6b18ae3",
+  "title": "Allemagne. Deux hommes décèdent dans le crash d’un ULM près d’Ettenheim - L'Alsace",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS3JyMHIxV3JGTXpYUHdtTGRmYXZvQ0U4MjZReVZTbkZRaHRDMTU5ZU95UGhBSWNpNzVGaXVTN2dBMXNCX0loN25lbHpVNVREMUxUbi1NaUxDeG5wNnNFZmMxNjVUeGRCcXpzRzlmSWxBN19mdksxbzFheWx3cXJlQlY1WFM5VWNFMXJBaFdlLURQZGl3TUZUYXdNY3dUVnhXaTBHQ3MtclVBMWRZaGJwd0d6V0tfZw?oc=5",
+  "summary": "Allemagne. Deux hommes décèdent dans le crash d’un ULM près d’Ettenheim L'Alsace",
+  "image": "",
+  "date": "2026-12-12T08:00:00+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
