@@ -1,5 +1,47 @@
 [
  {
+  "id": "d59c05a879ae748b",
+  "title": "Lufthansa précise sa vision pour sa flotte court et moyen-courrier à horizon 2030",
+  "link": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/lufthansa-precise-sa-vision-pour-sa-flotte-court-et-moyen-courrier-a-horizon-2030-20261223.html",
+  "summary": "Le groupe Lufthansa a précisé ses objectifs concernant l’évolution de la flotte de sa compagnie aérienne historique (Lufthansa Classic). Selon les informations du quotidien économique allemand Handelsblatt, son PDG Carsten […] L’article Lufthansa précise sa vision pour sa flotte…",
+  "image": "",
+  "date": "2026-12-23T10:45:50+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "d82ca3644dbb4b32",
+  "title": "Fatal accidents involving US amateur-built aircraft fall to record low in FY2026",
+  "link": "https://www.aerotime.aero/articles/fatal-accidents-involving-us-amateur-built-aircraft-fall-to-record-low-in-fy2026",
+  "summary": "Fatal accidents involving amateur-built aircraft in the United States fell to their lowest level on record in the… ",
+  "image": "https://www.aerotime.aero/images/2026/12/Recently-Saved-1-of-1-13-1-80x80.jpeg",
+  "date": "2026-12-23T10:24:32+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "270830779ed527a0",
+  "title": "L’aéroport de Schiphol a terminé la construction de sa nouvelle jetée A",
+  "link": "https://www.journal-aviation.com/actualites-transport-aerien/aeroports/laeroport-de-schiphol-a-termine-la-construction-de-sa-nouvelle-jetee-a-20261223.html",
+  "summary": "L’aéroport d’Amsterdam-Schiphol a annoncé l’achèvement des travaux de construction de sa nouvelle jetée A, dont la mise en service est désormais prévue à la mi-avril 2027. Officiellement livrée par le […] L’article L’aéroport de Schiphol a terminé la construction de sa nouvelle…",
+  "image": "",
+  "date": "2026-12-23T10:20:39+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "1b18f058521ebe78",
   "title": "Air Canada tient son premier Boeing 787-10",
   "link": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/air-canada-tient-son-premier-boeing-787-10-20261223.html",
@@ -225,6 +267,20 @@
   ]
  },
  {
+  "id": "6fe72b096d0f0456",
+  "title": "RAF Protector Drone Ditches in the Mediterranean Sea",
+  "link": "https://theaviationist.com/2026/12/23/raf-protector-rg1-ditching-reports/",
+  "summary": "The Ministry of Defence has confirmed that a Royal Air Force MQ-9B Protector RG1 uncrewed aerial vehicle was ditched into the Mediterranean Sea on Dec. 21, 2026 after suffering a technical fault. The incident was first reported by the Daily Express, who had previously reported…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/ProtectorRG1Ditches_1.jpg",
+  "date": "2026-12-22T23:11:26+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
   "id": "2e5c8ead3ef7043e",
   "title": "FAA Moves To Force Flight Cuts At San Diego Airport Ahead Of Summer 2027",
   "link": "https://simpleflying.com/faa-flight-cuts-san-diego-airport-summer-2027/",
@@ -320,6 +376,20 @@
   "lang": "en",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "bb37d4ae1fa4fc65",
+  "title": "Shield AI’s X-BAT Prototype Runs Engine in Vertical Position on Launch Platform",
+  "link": "https://theaviationist.com/2026/12/22/x-bat-runs-engine-in-vertical-position/",
+  "summary": "The test marks another step in the development of the VTOL strike drone, as Shield AI prepares to test the aircraft with its F110 engine equipped with the AVEN thrust-vectoring nozzle. Shield AI took a major step forward with the X-BAT Vertical Take-Off and Landing (VTOL)…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/Shield-AI-XBAT-1.jpg",
+  "date": "2026-12-22T21:49:55+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire"
   ]
  },
  {
@@ -419,6 +489,20 @@
   "lang": "en",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "d48ccd0eef7ceeaa",
+  "title": "Italy “Categorically Denies” Transfer of Eurofighters to Ukraine",
+  "link": "https://theaviationist.com/2026/12/22/italy-categorically-denies-transfer-of-eurofighters-to-ukraine/",
+  "summary": "The Italian Ministry of Defense denied the transfer of 12 Tranche 1 Eurofighters to Ukraine reported by Bloomberg. The Italian Ministry of Defense “categorically denied” the information in a report by Bloomberg which mentioned the transfer of 12 Italian Eurofighter Typhoons to…",
+  "image": "https://theaviationist.com/wp-content/uploads/2024/07/Italy_Eurofighter_Typhoon__Tranche_4_2.jpg",
+  "date": "2026-12-22T20:07:19+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire"
   ]
  },
  {
@@ -1166,6 +1250,20 @@
   "lang": "fr",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "4a296f599ba5bbeb",
+  "title": "Drone-Fragment Damage Seen on Ukrainian F-16 at Belgian Repair Facility",
+  "link": "https://theaviationist.com/2026/12/22/drone-fragment-damage-ukrainian-f-16/",
+  "summary": "A news feature by Belgium’s VRT News showed a Ukrainian Air Force F-16 being repaired at Sabena Engineering, with damage caused by debris from a close-range interception of a Russian kamikaze drone. A news segment by Belgium’s VRT News, a Flemish-language news channel, showed…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/Ukraine-F-16-Battle-Damaged-1.jpg",
+  "date": "2026-12-22T11:07:40+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire"
   ]
  },
  {
@@ -1946,6 +2044,21 @@
   ]
  },
  {
+  "id": "4641664e8b154647",
+  "title": "MQ-25A Stingray Arrives at NAS Patuxent River",
+  "link": "https://theaviationist.com/2026/12/21/mq-25a-stingray-arrives-at-nas-patuxent-river/",
+  "summary": "The MQ-25A Stingray completed its first ferry flight from MidAmerica Airport to NAS Patuxent River, flying 875 miles nonstop. The U.S. Navy announced that the MQ-25A Stingray uncrewed tanker completed its first ferry flight on Dec. 20, 2026. The aircraft flew 875 miles nonstop…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/MQ-25_Pax_River_10171805.jpg",
+  "date": "2026-12-21T18:09:33+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire",
+   "civil"
+  ]
+ },
+ {
   "id": "d870849dd4c703e0",
   "title": "Southwest Ends Only International Route From Atlanta After Just 1 Flight in 2027",
   "link": "https://simpleflying.com/southwest-ends-only-international-route-from-atlanta-after-just-1-flight-2027/",
@@ -2131,6 +2244,20 @@
   ]
  },
  {
+  "id": "311832a668398dde",
+  "title": "Royal Air Force Begins Trials of New Aerial Firefighting Capability",
+  "link": "https://theaviationist.com/2026/12/21/raf-trials-firefighting-capability/",
+  "summary": "On Dec. 17, 2026, JADTEU commenced live test drops of the Caylym Guardian firefighting system from an A400M Atlas C1. Using pallet-loaded cardboard crates, the system could also be carried by the RAF’s C-17s and Chinooks. The Joint Air Delivery Test and Evaluation Unit (JADTEU)…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/UK_AerialFirefighting_1.jpg",
+  "date": "2026-12-21T15:33:15+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
   "id": "4a7c54223cc1902e",
   "title": "Le Brésil commande seize avions de combat Gripen E/F de plus",
   "link": "https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/",
@@ -2197,6 +2324,21 @@
   "source_name": "AeroTime",
   "lang": "en",
   "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "7223cc274e25bbb5",
+  "title": "Fourth T-7A Red Hawk Arrives at Randolph as Questions Remain Over Training Readiness",
+  "link": "https://theaviationist.com/2026/12/21/fourth-t-7a-red-hawk-arrives-at-randolph/",
+  "summary": "The delivery marks progress in the long-delayed program, although technical deficiencies and proposed congressional restrictions could still affect the start of student pilot training. Boeing has delivered another T-7A Red Hawk advanced jet trainer to the U.S. Air Force, with…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/10168493.jpg",
+  "date": "2026-12-21T14:37:07+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire",
    "civil"
   ]
  },
@@ -18637,6 +18779,20 @@
   "title": "Pilotes et propriétaires d’avions concernés par une fuite de données à la DGAC - Air Journal",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSTJMMFpqUC1KdjhpbGw4aVFUSEI4MUs2d1hXRVNNRWdZdERzVnlZNXZwekRyb0YzX2F3Rm94VFVGWFFwSVdDcjBUanViSUtoeVFHMlZhUGpBT0hTb3VWWjc1a3FQd3YtR3g0TDNRMGlSLXdSNHhha0R5MlpLYnlRSWVmSmdmZFJnUjljdFBaendGdFdKWTI0bU8wR0VIbzk0c0R4dWwtZ0xNOUsyVjJ2dno1OFFQVkFOTl9RUk12T3dWXzBWYmZF?oc=5",
   "summary": "Pilotes et propriétaires d’avions concernés par une fuite de données à la DGAC Air Journal",
+  "image": "",
+  "date": "2026-11-25T08:00:00+00:00",
+  "source": "gnews-regl-fr",
+  "source_name": "Google Actualités – Réglementation aérienne",
+  "lang": "fr",
+  "categories": [
+   "reglementation"
+  ]
+ },
+ {
+  "id": "78413ac32d1d9e3a",
+  "title": "Aviation civile piratée en France : qui est concerné et ce qui a fui de votre carte bancaire - Selectra",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa1lIWUZ6NW5ORUtXbUhjaUhEY3lsbW84aVV2S0s3T3RFQmMzXzJXMHBlaEJDU2hva0lpTWlvSFJEa1hjZGpiSVBtTHVlX1ZwY0piS0lMaG1tNHRveHF4RVQ3Y05iUU5oczlZS0RRNkU3Q2Z3aGtLMWVYbmtRVWZ2TWJXRW85cWVJMUlEaTBiSGhOQlV5RHlrTE53?oc=5",
+  "summary": "Aviation civile piratée en France : qui est concerné et ce qui a fui de votre carte bancaire Selectra",
   "image": "",
   "date": "2026-11-25T08:00:00+00:00",
   "source": "gnews-regl-fr",
