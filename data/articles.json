@@ -1,5 +1,90 @@
 [
  {
+  "id": "1b18f058521ebe78",
+  "title": "Air Canada tient son premier Boeing 787-10",
+  "link": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/air-canada-tient-son-premier-boeing-787-10-20261223.html",
+  "summary": "Air Canada a pris livraison de son premier Boeing 787-10, la version la plus capacitaire de la famille Dreamliner. Immatriculé C-GAGC (LN 1322), ce nouvel appareil a rejoint San Antonio […] L’article Air Canada tient son premier Boeing 787-10 a été publié sur Le Journal de…",
+  "image": "",
+  "date": "2026-12-23T09:52:18+00:00",
+  "source": "journal-aviation",
+  "source_name": "Le Journal de l'Aviation",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "b6718b47c02509ae",
+  "title": "Alaska & Hawaiian Pilots Reject Deal Paying Top Captains Almost $500 An Hour",
+  "link": "https://simpleflying.com/alaska-hawaiian-pilots-reject-deal-captains-almost-500-hour/",
+  "summary": "The wider Alaska Air Group says that it is committed to finding a practical long-term solution to the wage war.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/754-hawaiian-airlines-airbus-a330-karolis-kavolelis-_-shutterstock.jpg",
+  "date": "2026-12-23T09:47:36+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "42fed2bead9233b0",
+  "title": "L’US Air Force veut désembourber ses Hercules",
+  "link": "https://www.aerobuzz.fr/breves-defense/lus-air-force-veut-desembourber-ses-hercules/",
+  "summary": "Les Américains veulent donner à leurs équipages une possibilité de se sortir eux-mêmes de situations délicates sur des terrains non préparés. A défaut d’utiliser des avions plus légers… La perte en avril 2026 par les forces spéciales de deux MC-130J Hercules en Iran, victimes de…",
+  "image": "",
+  "date": "2026-12-23T09:30:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "84742633f7eda895",
+  "title": "A 5th Freedom Boeing 787, 737 MAX & Dash 8: My Adventure Flying With Ethiopian Airlines",
+  "link": "https://simpleflying.com/send-to-sumit-for-title-and-image-ethiopian-airlines-review/",
+  "summary": "Ethiopian Airlines is now the largest and most connected airline in Africa although flying internationally and domestically are very different affairs",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2193478961.jpeg",
+  "date": "2026-12-23T09:00:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "85509626505843fb",
+  "title": "Largest US airlines by capacity in 2026: United tops the ranking",
+  "link": "https://www.aerotime.aero/articles/largest-us-airlines-capacity-2026-united-american-delta",
+  "summary": "US airlines are likely anticipating another challenging year as they scramble to deal with increased fuel prices, resulting… ",
+  "image": "https://www.aerotime.aero/images/allegiant_airbus_takes_off_from_phoenix-1024x682.jpg",
+  "date": "2026-12-23T09:00:00+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "a33234dfdb3a1ab5",
+  "title": "NOËL 26 / « Itinéraires dans les étoiles », à jamais le premier français dans l’espace",
+  "link": "https://www.aerobuzz.fr/culture-aero/noel-26-itineraires-dans-les-etoiles-a-jamais-le-premier-francais-dans-lespace/",
+  "summary": "Premier Français et premier Européen de l’Ouest à s’être envolé pour l’espace, Jean-Loup Chrétien se raconte dans une autobiographie publiée chez Sophia Éditions. Au fil des anecdotes et des photographies personnelles, l’ancien pilote de chasse dévoile une personnalité…",
+  "image": "",
+  "date": "2026-12-23T08:30:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "60583e98151ee605",
   "title": "Watch: United 737 Pilots Abort Las Vegas Landing As Crosswind Tips Wing Toward Runway",
   "link": "https://simpleflying.com/united-airlines-boeing-737-pilots-abort-las-vegas-landing-crosswind/",
@@ -807,7 +892,7 @@
   "title": "Eve Air Mobility completes successful first eVTOL full transition flight",
   "link": "https://www.aerotime.aero/articles/eve-air-mobility-completes-successful-first-evtol-full-transition-flight",
   "summary": "Eve Air mobility, the advanced air mobility subsidiary of Brazilian aircraft maker Embraer, announced on December 22, 2026,… ",
-  "image": "https://www.aerotime.aero/images/2025/06/EVE-evtol-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2025/06/EVE-evtol-80x80.jpg",
   "date": "2026-12-22T15:01:01+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -1116,7 +1201,7 @@
   "title": "Zvartnots International Airport to get $330M makeover to double capacity",
   "link": "https://www.aerotime.aero/articles/zvartnots-international-airport-to-get-330m-makeover-to-double-capacity",
   "summary": "Zvartnots International Airport (EVN), which serves the Armenian capital Erevan, has unveiled the design plans for its US$330… ",
-  "image": "https://www.aerotime.aero/images/2026/09/FlyOne-Armenia-A321neo-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2026/09/FlyOne-Armenia-A321neo-80x80.jpg",
   "date": "2026-12-22T10:14:55+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -2064,7 +2149,7 @@
   "title": "Cebu Pacific keeps strongest PH airline brand title, brand value climbs to $494M",
   "link": "https://www.aerotime.aero/articles/cebu-pacific-keeps-strongest-ph-airline-brand-title-brand-value-climbs-to-494m",
   "summary": "Cebu Pacific has been named the Philippines’ strongest airline brand for the second year in a row by… ",
-  "image": "https://www.aerotime.aero/images/2026/11/Untitled-Design-2026-11-20T120913.224-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2026/11/Untitled-Design-2026-11-20T120913.224-80x80.jpg",
   "date": "2026-12-21T15:08:20+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -2542,7 +2627,7 @@
   "title": "Sea-Tac snowstorm chaos: hours stranded on planes as 500+ flights cancelled",
   "link": "https://www.aerotime.aero/articles/sea-tac-snowstorm-stranded-planes-flight-cancellations-seattle-airport",
   "summary": "Seattle-Tacoma International Airport (SEA) and the wider area has been struck by crippling snowstorms that appear to have… ",
-  "image": "https://www.aerotime.aero/images/2026/12/Air-Canada-Boeing-787-10-Dreamliner-C-GAGC-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2026/12/Air-Canada-Boeing-787-10-Dreamliner-C-GAGC-80x80.jpg",
   "date": "2026-12-21T09:35:32+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -5247,7 +5332,7 @@
   "title": "Xiamen Airlines flies Mazu, the Chinese goddess of the sea, to Bangkok via MF853",
   "link": "https://www.aerotime.aero/articles/xiamen-airlines-flies-mazu-the-chinese-goddess-of-the-sea-to-bangkok-via-mf853",
   "summary": "Xiamen Airlines carried an unusual passenger to Thailand on December 18, 2026: a statue of Mazu, the Chinese… ",
-  "image": "https://www.aerotime.aero/images/2026/11/A-Xiamen-Airlines-Boeing-737-MAX-8-approaches-Shanghai-Hongqiao-International-Airport-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2026/11/A-Xiamen-Airlines-Boeing-737-MAX-8-approaches-Shanghai-Hongqiao-International-Airport-80x80.jpg",
   "date": "2026-12-18T14:11:01+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -5431,7 +5516,7 @@
   "title": "United to debut coast-to-coast Coastliner A321 with lie-flat seats and snack bar",
   "link": "https://www.aerotime.aero/articles/united-to-debut-coast-to-coast-coastliner-a321-with-lie-flat-seats-and-snack-bar",
   "summary": "United Airlines is set to begin flying its new ‘Coastliner’ Airbus A321 on January 7, 2027, introducing an… ",
-  "image": "https://www.aerotime.aero/images/2026/11/Washington-Dulles-Transformation-Conceptual-Rendering-North-Interior-July-2026-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2026/11/Washington-Dulles-Transformation-Conceptual-Rendering-North-Interior-July-2026-80x80.jpg",
   "date": "2026-12-18T12:54:01+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
@@ -5502,7 +5587,7 @@
   "title": "LATAM receives 400th aircraft, becomes one of world’s 15 largest airlines",
   "link": "https://www.aerotime.aero/articles/latam-receives-400th-aircraft-becomes-one-of-worlds-15-largest-airlines",
   "summary": "LATAM Airlines welcomed its 400th aircraft on December 17, 2026. The South American airline reached this symbolic milestone,… ",
-  "image": "https://www.aerotime.aero/images/2025/12/Executive-Spotlight-1920x1200-Roberto-Alvo-80x80.jpg.webp",
+  "image": "https://www.aerotime.aero/images/2025/12/Executive-Spotlight-1920x1200-Roberto-Alvo-80x80.jpg",
   "date": "2026-12-18T11:33:46+00:00",
   "source": "aerotime",
   "source_name": "AeroTime",
