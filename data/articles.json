@@ -1,5 +1,75 @@
 [
  {
+  "id": "d721652680f7a1d4",
+  "title": "FAA’s Part 108 Drone Rule Clears White House Review",
+  "link": "https://avweb.com/aviation-news/part-108-clears-white-house-review/",
+  "summary": "Federal review concludes more than two weeks after the congressional deadline, though the final regulations have yet to be published.",
+  "image": "",
+  "date": "2026-12-24T16:54:39+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "e8ddbb18b3afee67",
+  "title": "Continental Acquires Third Engine Service Business in a Month",
+  "link": "https://avweb.com/aviation-news/continental-acquires-3rd-engine-service/",
+  "summary": "The acquisition of Aircraft Specialties Services follows Continental's purchases of Western Skyways and Penn Yan Aero.",
+  "image": "",
+  "date": "2026-12-24T16:37:43+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "05d85f512d27c21e",
+  "title": "American, Delta & 10 Others Launch 39 New Transatlantic Routes In 2027",
+  "link": "https://simpleflying.com/american-delta-10-others-launch-39-new-transatlantic-routes-2027/",
+  "summary": "The Airbus A321XLR is driving transatlantic expansion as 12 airlines introduce new and returning routes across the Atlantic.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_4250537297-1-1.jpg",
+  "date": "2026-12-24T16:05:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "bab0e0179f186177",
+  "title": "Eve Air Mobility Prototype Achieves Wing-Borne Flight",
+  "link": "https://generalaviationnews.com/2026/12/24/eve-air-mobility-prototype-achieves-wing-borne-flight/",
+  "summary": "Engineers logged 85 knots during a crucial test phase validating aerodynamic transition ahead of conforming aircraft assembly.",
+  "image": "",
+  "date": "2026-12-24T16:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "b91abd0deb8e3619",
+  "title": "Un portable ultraléger avec 32 Go de RAM : test du Lenovo ThinkBook 14x G2 IWC - Notebookcheck.fr",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZkV5UnFJRkJ5THdjZHI1Z1RpVTFaMDc1czRGLXdBNjNZUDlsSWthb01LWnlkNHd3UzBmc2RZWmFwelRCNnR0RFBLU184MDNPM21mam40UUVYOGVycEVJOGFtamUwTzB5UGdndWdtcnlmdE5ERDFCaDhVTWhnUzhiVE90OEdKcnFJendpQ085UVUxcVFYTnZfOFlhOVhFay01SnpGaGZsdk9nQ0xSdHlIZ1UtZExWeUxEM1JCT3F3?oc=5",
+  "summary": "Un portable ultraléger avec 32 Go de RAM : test du Lenovo ThinkBook 14x G2 IWC Notebookcheck.fr",
+  "image": "",
+  "date": "2026-12-24T15:51:00+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "a5fe6838fbb7c01c",
   "title": "L’Estonie confirme son intention de se doter à nouveau d’une aviation de combat avec l’achat de 6 chasseurs légers",
   "link": "https://www.opex360.com/2026/12/24/lestonie-confirme-son-intention-de-se-doter-a-nouveau-dune-aviation-de-combat-avec-lachat-de-6-chasseurs-legers/",
@@ -16039,20 +16109,6 @@
   ]
  },
  {
-  "id": "485ab834cd27d194",
-  "title": "4 Light Sport Aircraft You Can Buy That Cost Less Than The Average Car - SlashGear",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUJLRm1oQjdfclJicHBPUklTa0FIRkFKXy1xTy1jQkswVHM2TmgwVklTRVN2eUZwRmVtRVMxMGNJSlVKVlB3elhncGk3NmY0TDEyM1RsMEJ3Z3FvazJnbEwwWklZR2R0Q1JLTDY2ZnhTaXVqUFhqeE56MmdmVEttamRzNA?oc=5",
-  "summary": "4 Light Sport Aircraft You Can Buy That Cost Less Than The Average Car SlashGear",
-  "image": "",
-  "date": "2026-12-11T11:30:00+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "bf2e2ad49f88a0a9",
   "title": "La France veut son missile balistique conventionnel",
   "link": "https://www.aerobuzz.fr/breves-defense/la-france-veut-son-missile-balistique-conventionnel/",
@@ -16176,6 +16232,20 @@
   "source": "gnews-ulm-fr",
   "source_name": "Google Actualités – ULM",
   "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "485ab834cd27d194",
+  "title": "4 Light Sport Aircraft You Can Buy That Cost Less Than The Average Car - SlashGear",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUJLRm1oQjdfclJicHBPUklTa0FIRkFKXy1xTy1jQkswVHM2TmgwVklTRVN2eUZwRmVtRVMxMGNJSlVKVlB3elhncGk3NmY0TDEyM1RsMEJ3Z3FvazJnbEwwWklZR2R0Q1JLTDY2ZnhTaXVqUFhqeE56MmdmVEttamRzNA?oc=5",
+  "summary": "4 Light Sport Aircraft You Can Buy That Cost Less Than The Average Car SlashGear",
+  "image": "",
+  "date": "2026-12-11T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
   "categories": [
    "legere"
   ]
