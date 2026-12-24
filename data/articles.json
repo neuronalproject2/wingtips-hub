@@ -1,5 +1,48 @@
 [
  {
+  "id": "c8f8e972b02def5e",
+  "title": "Continental Aerospace Technologies Acquires Aircraft Specialties Services",
+  "link": "https://generalaviationnews.com/2026/12/23/continental-aerospace-technologies-acquires-aircraft-specialties-services/",
+  "summary": "The Tulsa machine shop brings specialized crankshaft and camshaft reconditioning capabilities into the piston engine manufacturer's expanding aftermarket network.",
+  "image": "",
+  "date": "2026-12-24T01:01:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "ca1979305f47d2bb",
+  "title": "Final Approach Prep Debuts Free Flashcards for Student Pilots",
+  "link": "https://generalaviationnews.com/2026/12/23/final-approach-prep-debuts-free-flashcards-for-student-pilots/",
+  "summary": "The interactive study aid covers 20 core aviation topics, pairing immediate answer verification with direct regulatory citations to boost exam readiness.",
+  "image": "",
+  "date": "2026-12-24T00:01:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "a7114e14166509ac",
+  "title": "I Found The Remains Of American WWII Aircraft On A Remote Pacific Island",
+  "link": "https://simpleflying.com/remains-of-american-wwii-aircraft-on-a-remote-pacific-island/",
+  "summary": "Micronesia's far flung Yap Island is home to lost US fighter, dive bomber, and bomber wrecks side-by-side with WWII Japanese wrecks in the jungle.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/wreck-of-american-corsair.jpeg",
+  "date": "2026-12-24T00:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
   "id": "a59138831e83a9f8",
   "title": "Could the Cuban army withstand a U.S. military intervention? This is what Bloomberg says - CiberCuba",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNlJRZ0pfQUwza19iYU1zSDJ1b0RVSzZuWWkzaWxkTERaaWQzSUI0d1JNSk5qTUtkbHQ4UUF3NTFQM3lCZjVQWUlQTkhTUVB2Wk9yMVFldmlVU3BQcy1CZFlYcTdHTE5YU0xiZGhaWUt1eUdxSFMzeGl6ZHQwMUxkRXRpTnVlX2h3c3IzMGJ1Rjk3YlE4Yzd3TF9VclhBcGpmd2RWVDdfNktRZWhDekNPcllKY1B2N0lZWnlaQkxhanZTX0E?oc=5",
@@ -13440,20 +13483,6 @@
   ]
  },
  {
-  "id": "d2a770adf8dda5b9",
-  "title": "Beaulieu-sur-Loire : projet de renaturation de l'ancienne base ULM avec soutien financier régional - La République du Centre",
-  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNEpwNDhjbkJaQmZLWW5IaFJObHdKa3JUU0NPemhaVTF0LTJnWGlWZW5GUlZxUUhjU2NRRkd4UTdmcWZrSndPN3k5U0k3MHNnVE9jMGZvYXJkTzhBSzk5bUtweTF0WWdIS1doSHJfeWxhUHFYQWhJajBqeVB6SFRFNWwyQ3NUcXNZVjRvX1NwVlhHRktOX0dNbnZkdzN4MExTbTMtT2RnOUswcUVaOUlmMmtwSzE2eHV2NEVJT05IdU5ibFJCYmZVNl90X3dPUUlBOGlZaU5yaXduVDBUZWppX1k2dW5yUVVIVFZoQ0xDOGRtMXZ2LXc?oc=5",
-  "summary": "Beaulieu-sur-Loire : projet de renaturation de l'ancienne base ULM avec soutien financier régional La République du Centre",
-  "image": "",
-  "date": "2026-12-14T08:00:00+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "75897d5ba6cdd442",
   "title": "L’odyssée du Voyager (épisode 1/3)",
   "link": "https://www.aerovfr.com/2026/12/lodyssee-du-voyager-episode-1/",
@@ -13530,6 +13559,20 @@
   "summary": "Monterblanc. ULM du Golfe prépare la suite Ouest-France",
   "image": "",
   "date": "2026-12-14T05:30:47+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "d2a770adf8dda5b9",
+  "title": "Beaulieu-sur-Loire : projet de renaturation de l'ancienne base ULM avec soutien financier régional - La République du Centre",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNEpwNDhjbkJaQmZLWW5IaFJObHdKa3JUU0NPemhaVTF0LTJnWGlWZW5GUlZxUUhjU2NRRkd4UTdmcWZrSndPN3k5U0k3MHNnVE9jMGZvYXJkTzhBSzk5bUtweTF0WWdIS1doSHJfeWxhUHFYQWhJajBqeVB6SFRFNWwyQ3NUcXNZVjRvX1NwVlhHRktOX0dNbnZkdzN4MExTbTMtT2RnOUswcUVaOUlmMmtwSzE2eHV2NEVJT05IdU5ibFJCYmZVNl90X3dPUUlBOGlZaU5yaXduVDBUZWppX1k2dW5yUVVIVFZoQ0xDOGRtMXZ2LXc?oc=5",
+  "summary": "Beaulieu-sur-Loire : projet de renaturation de l'ancienne base ULM avec soutien financier régional La République du Centre",
+  "image": "",
+  "date": "2026-12-14T04:43:00+00:00",
   "source": "gnews-ulm-fr",
   "source_name": "Google Actualités – ULM",
   "lang": "fr",
