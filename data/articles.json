@@ -1,9 +1,53 @@
 [
  {
+  "id": "a5fe6838fbb7c01c",
+  "title": "L’Estonie confirme son intention de se doter à nouveau d’une aviation de combat avec l’achat de 6 chasseurs légers",
+  "link": "https://www.opex360.com/2026/12/24/lestonie-confirme-son-intention-de-se-doter-a-nouveau-dune-aviation-de-combat-avec-lachat-de-6-chasseurs-legers/",
+  "summary": "En 1938, l’Estonie négocia l’achat de douze avions de combat Spitfire MKI auprès du constructeur britannique Vickers Supermarine afin de remplacer les biplans Bristol Bulldog alors utilisés par sa force aérienne, créée vingt ans plus tôt. Mais ces appareils ne lui furent jamais…",
+  "image": "",
+  "date": "2026-12-24T15:45:51+00:00",
+  "source": "opex360",
+  "source_name": "Zone Militaire (opex360)",
+  "lang": "fr",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "86ba3ce92896cbca",
+  "title": "Des F/A-18 Hornet finlandais abattent un aéronef inconnu",
+  "link": "https://www.aerobuzz.fr/defense/des-f-a-18-hornet-finlandais-abattent-un-aeronef-inconnu/",
+  "summary": "Deux F/A-18 finlandais ont intercepté, le 23 décembre, un objet ayant pénétré dans l’espace aérien national depuis l’Est. Détruit par un missile AMRAAM, il reste à identifier. Pour la première fois depuis la Seconde Guerre mondiale, selon ses responsables, l’Armée de l’air…",
+  "image": "",
+  "date": "2026-12-24T15:40:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "4b05e962fecb26bb",
+  "title": "Timmerman Airport Adds Self-Serve 100LL Fuel",
+  "link": "https://generalaviationnews.com/2026/12/24/timmerman-airport-adds-self-serve-100ll-fuel/",
+  "summary": "Available 24-hours per day, the self-serve fuel opened in early December 2026.",
+  "image": "",
+  "date": "2026-12-24T15:07:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere",
+   "civil"
+  ]
+ },
+ {
   "id": "ae9c2b4788c5f1da",
   "title": "80-Minute Flight To Nowhere: United 787 Diverts To London Amid System Failure Indications",
   "link": "https://simpleflying.com/united-airlines-heathrow-diversion/",
-  "summary": "The 11-hour flight was only in the air for around 80 minutes.",
+  "summary": "The 11-hour flight had to turn around over the Midlands.",
   "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/54441977974_6646fc331e_o_cropped.jpg",
   "date": "2026-12-24T14:45:04+00:00",
   "source": "simpleflying",
@@ -15995,6 +16039,20 @@
   ]
  },
  {
+  "id": "485ab834cd27d194",
+  "title": "4 Light Sport Aircraft You Can Buy That Cost Less Than The Average Car - SlashGear",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUJLRm1oQjdfclJicHBPUklTa0FIRkFKXy1xTy1jQkswVHM2TmgwVklTRVN2eUZwRmVtRVMxMGNJSlVKVlB3elhncGk3NmY0TDEyM1RsMEJ3Z3FvazJnbEwwWklZR2R0Q1JLTDY2ZnhTaXVqUFhqeE56MmdmVEttamRzNA?oc=5",
+  "summary": "4 Light Sport Aircraft You Can Buy That Cost Less Than The Average Car SlashGear",
+  "image": "",
+  "date": "2026-12-11T11:30:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "bf2e2ad49f88a0a9",
   "title": "La France veut son missile balistique conventionnel",
   "link": "https://www.aerobuzz.fr/breves-defense/la-france-veut-son-missile-balistique-conventionnel/",
@@ -16118,20 +16176,6 @@
   "source": "gnews-ulm-fr",
   "source_name": "Google Actualités – ULM",
   "lang": "fr",
-  "categories": [
-   "legere"
-  ]
- },
- {
-  "id": "485ab834cd27d194",
-  "title": "4 Light Sport Aircraft You Can Buy That Cost Less Than The Average Car - SlashGear",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUJLRm1oQjdfclJicHBPUklTa0FIRkFKXy1xTy1jQkswVHM2TmgwVklTRVN2eUZwRmVtRVMxMGNJSlVKVlB3elhncGk3NmY0TDEyM1RsMEJ3Z3FvazJnbEwwWklZR2R0Q1JLTDY2ZnhTaXVqUFhqeE56MmdmVEttamRzNA?oc=5",
-  "summary": "4 Light Sport Aircraft You Can Buy That Cost Less Than The Average Car SlashGear",
-  "image": "",
-  "date": "2026-12-11T08:00:00+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
   "categories": [
    "legere"
   ]
