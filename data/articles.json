@@ -1,5 +1,48 @@
 [
  {
+  "id": "4eaf3e9f88cccf2b",
+  "title": "American Eagle ERJ145 Left Nearly “Impossible To Control” Amid Extreme Turbulence Encounter",
+  "link": "https://simpleflying.com/american-eagle-erj145-nearly-impossible-control-extreme-turbulence-encounter/",
+  "summary": "An American Eagle regional jet landed safely just 12 minutes after encountering the highest classification of aviation turbulence.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_eagle_erj145_wide_1920x1080.jpg",
+  "date": "2026-12-25T18:52:34+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "e3b605141cd126cc",
+  "title": "Clock Is Ticking: Allegiant Air Flights At This Major City End In 2 Weeks",
+  "link": "https://simpleflying.com/clock-is-ticking-allegiant-air-ends-all-flights-at-this-major-city-in-2-weeks/",
+  "summary": "Allegiant is abandoning one of America's largest cities despite filling almost 87% of seats on its remaining flights.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/allegiant_centered_1920x1080-1.jpg",
+  "date": "2026-12-25T18:05:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "8e2ff5aa30e36e5e",
+  "title": "Bozouls. La pluie n’arrête pas le père Noël - Centre Presse Aveyron",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGEyQmg4U0dJdDFJM1VtNGo4Q05xeFVia2Rhcl9HWndvb3hFeWlqVmh0Y2Q2VDlMejJpRFQwR2RxRk5RU0tUWmNjM2FWT1ZHTnhkcEV4X2FXek51ekpFM0lVTm1lMF8zbkFRUVRpalUyV0dpZEFmLVhJM0ZMbWN4RzNfelROcm5hUURvcklOODFndGp3bGZ3?oc=5",
+  "summary": "Bozouls. La pluie n’arrête pas le père Noël Centre Presse Aveyron",
+  "image": "",
+  "date": "2026-12-25T17:49:00+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere",
+   "reglementation"
+  ]
+ },
+ {
   "id": "a5903f798469de4c",
   "title": "Airlander Developer Enters Administration",
   "link": "https://avweb.com/aviation-news/airlander-developer-enters-administration/",
@@ -722,7 +765,7 @@
   "id": "88e964a435ede9e3",
   "title": "L’armée de l’Air & de l’Espace valide une nouvelle capacité pour le drone MQ-9A Reaper",
   "link": "https://www.opex360.com/2026/12/24/larmee-de-lair-de-lespace-valide-une-nouvelle-capacite-pour-le-drone-mq-9a-reaper/",
-  "summary": "Que ce soit à cause d’une dégradation des conditions météorologiques, d’une avarie ou, plus simplement d’un impératif opérationnel, il peut être intéressant de permettre à un drone MALE [Moyenne Altitude Longue Endurance] MQ-9A Reaper de se poser sur un terrain secondaire. Le…",
+  "summary": "Que ce soit à cause d’une dégradation des conditions météorologiques, d’une avarie ou, plus simplement, d’un impératif opérationnel, il peut être intéressant de permettre à un drone MALE [Moyenne Altitude Longue Endurance] MQ-9A Reaper de se poser sur un terrain secondaire. Le…",
   "image": "",
   "date": "2026-12-24T18:58:47+00:00",
   "source": "opex360",
@@ -10581,6 +10624,20 @@
   ]
  },
  {
+  "id": "5d7498fe1dad46a6",
+  "title": "Fatal plane crash occurred after aircraft struck wire fence at East Lothian airfield - Edinburgh News",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU2I3ZVpqN2liblpYWWgyVzBRZlNNVE5qV2YyLWZSZ2hMV0o4WGo1c3lMV19xTTRnT0hKS1VxR01DbXVZeUtfVWFPd01JUmY5QnRYNDVhM01MYklUSjhDWThEMjc5UVg2Q0NUUktfZVdiSXYxVkdQR0JQbjlJM1p0cXlDODNkd1hLOGF0VUtEb25qelMzRW9NUFpXYldKTUtWaEgycXMtUlhocHZlYk9QaW53c2sxWkFKT1l1ZWhXai10MEd6SGpUbUx2WUJKRG03SFcwSjZmSnNUYUNMcWZR?oc=5",
+  "summary": "Fatal plane crash occurred after aircraft struck wire fence at East Lothian airfield Edinburgh News",
+  "image": "",
+  "date": "2026-12-17T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "0c84d9945fa78674",
   "title": "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago",
   "link": "https://simpleflying.com/southwest-airlines-boeing-737-pilots-mystery-object-landing-lights-chicago/",
@@ -14062,20 +14119,6 @@
   ]
  },
  {
-  "id": "8568893ae29c7b25",
-  "title": "Pilot who dropped pro-democracy leaflets over Cuba arrested while walking dog - The Washington Post",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLXAwSlZ4ZjdhNGRRbmpZWGNDeWFrRy1UVk9mNGFsUkllMTBNM19EanRaZm9na1NzUjdOcTd1YzgtVFh0WllzSGs3VGNheDh4WnZpbUpKRVZUWXFTOGxpcWo3VFYxWFdoWWVVTjk1UEljVy0zeHR1d1JqMXRZVnA1MklwS0QxVHEyLVQ3Rl9tRnFQR0w5VXk3dmhKRi14X2FpWThCVm9xMFhtRGNueTF5NlhfTjNBOFhLcWt4Z0h1YmRzUTBZanc?oc=5",
-  "summary": "Pilot who dropped pro-democracy leaflets over Cuba arrested while walking dog The Washington Post",
-  "image": "",
-  "date": "2026-12-14T20:01:01+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "a7af0250425b4c46",
   "title": "FAA Approves MT-Propeller Four-Blade Upgrade for Piper PA-42",
   "link": "https://generalaviationnews.com/2026/12/14/faa-approves-mt-propeller-four-blade-upgrade-for-piper-pa-42/",
@@ -15049,6 +15092,20 @@
   ]
  },
  {
+  "id": "8568893ae29c7b25",
+  "title": "Pilot who dropped pro-democracy leaflets over Cuba arrested while walking dog - The Washington Post",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLXAwSlZ4ZjdhNGRRbmpZWGNDeWFrRy1UVk9mNGFsUkllMTBNM19EanRaZm9na1NzUjdOcTd1YzgtVFh0WllzSGs3VGNheDh4WnZpbUpKRVZUWXFTOGxpcWo3VFYxWFdoWWVVTjk1UEljVy0zeHR1d1JqMXRZVnA1MklwS0QxVHEyLVQ3Rl9tRnFQR0w5VXk3dmhKRi14X2FpWThCVm9xMFhtRGNueTF5NlhfTjNBOFhLcWt4Z0h1YmRzUTBZanc?oc=5",
+  "summary": "Pilot who dropped pro-democracy leaflets over Cuba arrested while walking dog The Washington Post",
+  "image": "",
+  "date": "2026-12-14T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "131b21d63abcf424",
   "title": "Canadian pilot who reportedly dropped leaflets over Havana arrested in Florida on unrelated charge - CBC",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQlh5b1FZOUlhOVQyRHdCUS00bS1tV2J5b0U0X0FCR3NnekU3SjU4Ti1TR1JaSkczMHJYX3dvQTFIbnVjMmY5THhyZjdSR0YyQ1VMRE1UdERBZXpKU2tQTHpPb2Z0c0EySzlYMTROS3NMMEZDZDBlNFBYVTVfb0NkSWZ1dTVBUUNmbGduOHVn?oc=5",
@@ -15086,6 +15143,20 @@
   "source": "gnews-ulm-fr",
   "source_name": "Google Actualités – ULM",
   "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "9d033030ac356f8c",
+  "title": "Beachgoer Watched Plane Flip Over During Emergency Landing, but Says Pilot and Passenger Got Out Like ‘Nothing Happened’ - AOL.com",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMV9qalNXVHlwYS1XejA1cEswRFR2b05uQWRHQXE3T011SHUzNzFBTkVsS2ZsOVZKN1hLM2dVVEVpSW95MDhJamN6VmdIaDRjQ1M2a3F6dzdxLXdseHg5dDJRbTZBQ1Fma0k2dGw4cUlSWkJDNzY1OXJkbThuc3R6b3pVcw?oc=5",
+  "summary": "Beachgoer Watched Plane Flip Over During Emergency Landing, but Says Pilot and Passenger Got Out Like ‘Nothing Happened’ AOL.com",
+  "image": "",
+  "date": "2026-12-14T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
   "categories": [
    "legere"
   ]
