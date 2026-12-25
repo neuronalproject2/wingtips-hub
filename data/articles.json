@@ -1,5 +1,62 @@
 [
  {
+  "id": "0ed20a8217f9e037",
+  "title": "Les baptèmes de l’air en Spitfire reprennent à Solent en 2027",
+  "link": "https://www.aerobuzz.fr/aviation-generale/les-baptemes-de-lair-en-spitfire-reprennent-a-solent-en-2027/",
+  "summary": "Après l’arrêt des vols passagers en Spitfire biplace pour raisons de sécurité, un nouvel exploitant annonce leur retour en 2027. Une reprise qui interroge. Au Royaume-Uni, le Spitfire ne restera pas longtemps absent de Lee-on-Solent. FlyaSpitfire, implanté à Biggin Hill, prévoit…",
+  "image": "",
+  "date": "2026-12-25T10:30:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "cd507434bab0a0b6",
+  "title": "Is It True That The McDonnell Douglas MD-11’s Tail Engine Makes It Difficult To Fly?",
+  "link": "https://simpleflying.com/mcdonnell-douglas-md-11s-tail-engine-difficult-fly/",
+  "summary": "The MD-11 tail engine does not make the aircraft more difficult to fly, but a number of engineering choices to enhance its efficiency do.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/02/tale-engine.jpg",
+  "date": "2026-12-25T10:09:56+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "8642829f63961783",
+  "title": "How Many F-4 Phantoms Were Built?",
+  "link": "https://simpleflying.com/how-many-f-4-phantoms-were-built/",
+  "summary": "Tallying one of America's most popular fighter jets ever made.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/06/f4phantoms.avif",
+  "date": "2026-12-25T10:00:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "bab29186dfbd1951",
+  "title": "Zone Militaire vous souhaite un très joyeux Noël 2026 !",
+  "link": "https://www.opex360.com/2026/12/25/zone-militaire-vous-souhaite-un-tres-joyeux-noel-2026/",
+  "summary": "Voici donc Noël. En ce jour si particulier qui appelle la joie, l’espérance et la concorde, que vous soyez en famille, en opération, seuls ou avec vos frères d’armes, Zone Militaire vous souhaite un heureux Noël 2026. Une pensée particulière pour ceux qui, ici ou ailleurs, au…",
+  "image": "",
+  "date": "2026-12-25T10:00:12+00:00",
+  "source": "opex360",
+  "source_name": "Zone Militaire (opex360)",
+  "lang": "fr",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
   "id": "fed528a04e48ebce",
   "title": "50 American Airlines Passengers Give Up Seats On Shanghai Flight After Offers Hit $8,000",
   "link": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
@@ -704,6 +761,20 @@
   ]
  },
  {
+  "id": "9df29efa01936a7d",
+  "title": "Future Norwegian Merlin ASW Crews Will Train Side By Side With Royal Navy Experts",
+  "link": "https://theaviationist.com/2026/12/24/norway-merlin-asw-crews/",
+  "summary": "Norwegian personnel due to fly newly ordered anti-submarine Merlin helicopters will train with experienced British crews at RNAS Culdrose, over 50 years after prospective Norwegian Sea King crews made the same trip. In an additional sign of how close the partnership between…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/NorwegianMerlinCrewTraining_1.jpg",
+  "date": "2026-12-24T15:03:55+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
   "id": "ae9c2b4788c5f1da",
   "title": "80-Minute Flight To Nowhere: United 787 Diverts To London Amid System Failure Indications",
   "link": "https://simpleflying.com/united-airlines-heathrow-diversion/",
@@ -1214,6 +1285,20 @@
   ]
  },
  {
+  "id": "ecd938484157900f",
+  "title": "The Italian Air Force Retires Its Tornado ECRs As The SEAD Mission Moves To The F-35A",
+  "link": "https://theaviationist.com/2026/12/24/italian-tornado-ecr-retirement/",
+  "summary": "The type served for almost 29 years with the 155° Gruppo, flying combat missions over the Balkans and Libya. On Dec. 16, 2026, the last two operational Tornado ECR (Electronic Combat Reconnaissance) aircraft of the 155° Gruppo ETS (Electronic Warfare Tactical Suppression) of the…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/ECR_160222_0905_logo.jpg",
+  "date": "2026-12-23T23:20:44+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
   "id": "a59138831e83a9f8",
   "title": "Could the Cuban army withstand a U.S. military intervention? Here's what Bloomberg says - CiberCuba",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNlJRZ0pfQUwza19iYU1zSDJ1b0RVSzZuWWkzaWxkTERaaWQzSUI0d1JNSk5qTUtkbHQ4UUF3NTFQM3lCZjVQWUlQTkhTUVB2Wk9yMVFldmlVU3BQcy1CZFlYcTdHTE5YU0xiZGhaWUt1eUdxSFMzeGl6ZHQwMUxkRXRpTnVlX2h3c3IzMGJ1Rjk3YlE4Yzd3TF9VclhBcGpmd2RWVDdfNktRZWhDekNPcllKY1B2N0lZWnlaQkxhanZTX0E?oc=5",
@@ -1337,6 +1422,20 @@
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "c1c9f77ddeed71c0",
+  "title": "Finnish F/A-18 Hornets Shoot Down Unidentified Aerial Threat Over Finland",
+  "link": "https://theaviationist.com/2026/12/23/finnish-f-a-18-hornets-shoot-down-threat/",
+  "summary": "The Finnish Air Force intercepted an unidentified aerial target, assessed as likely to be an unmanned aerial vehicle (UAV), that violated the country’s airspace. The Finnish Air Force said it has shot down an unidentified aerial target over central Finland after tracking it…",
+  "image": "https://theaviationist.com/wp-content/uploads/2026/12/FinnishHornetCover.jpg",
+  "date": "2026-12-23T21:28:06+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
+  "lang": "en",
+  "categories": [
+   "militaire"
   ]
  },
  {
@@ -1518,6 +1617,20 @@
   "date": "2026-12-23T19:19:56+00:00",
   "source": "twz",
   "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "ab1c1d8bf3c32dec",
+  "title": "U.S. Lawmakers Call for Sale of at Least 100 F-16s to Ukraine",
+  "link": "https://theaviationist.com/2026/12/23/us-lawmakers-call-for-sale-100-f-16s-to-ukraine/",
+  "summary": "More than 60 bipartisan members of Congress are calling for the sale of up to 100 F-16s Fighting Falcons to Ukraine, with at least 17 aircraft proposed for delivery in 2027. More than 60 members of the U.S. Congress are urging the Trump administration to sell Ukraine at least…",
+  "image": "https://theaviationist.com/wp-content/uploads/2025/11/image-2-Ukrainian-Air-Force-Photo.jpg",
+  "date": "2026-12-23T19:04:08+00:00",
+  "source": "aviationist",
+  "source_name": "The Aviationist",
   "lang": "en",
   "categories": [
    "militaire"
