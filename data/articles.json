@@ -1,5 +1,48 @@
 [
  {
+  "id": "ae1c89349a7efc5a",
+  "title": "Multi-Engine Check Ride Ends in Gear-Up Landing",
+  "link": "https://generalaviationnews.com/2026/12/26/multi-engine-check-ride-ends-in-gear-up-landing/",
+  "summary": "Probable Cause: The pilot’s failure to lower the landing gear before touchdown, which resulted in a gear-up landing. Contributing was the designated pilot examiner’s inadequate monitoring and lack of remedial action.",
+  "image": "",
+  "date": "2026-12-26T14:09:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "ed709a38c9c74524",
+  "title": "Qantas Airbus A380 Retirement: 2027 Could Be The Last Chance To Fly These Routes",
+  "link": "https://simpleflying.com/qantas-a380-retirement-2027-last-chance-routes/",
+  "summary": "By the end of 2027, new A350-1000ULRs will start taking over A380 routes, with the superjumbo starting to retire down under soon after.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/qantas-a380-in-air.png",
+  "date": "2026-12-26T14:00:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "e409507254e218be",
+  "title": "Un Spit en kit carbone so British !",
+  "link": "https://www.aerobuzz.fr/aviation-generale/un-spit-en-kit-carbone-so-british/",
+  "summary": "Great British Supermarine Ltd travaille sur une réplique grandeur nature du Spitfire Mk IX. Biplace, construite en composites et proposée en kit, elle reste pour l’instant au stade de la maquette. Faire revivre le chasseur le plus célèbre de la RAF avec des matériaux du XXIe…",
+  "image": "",
+  "date": "2026-12-26T14:00:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
   "id": "40904b38cbd7d39a",
   "title": "L’Agence de l’innovation de défense va tester un drone intercepteur pouvant être lancé «depuis une arme du fantassin»",
   "link": "https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin/",
@@ -10635,20 +10678,6 @@
   ]
  },
  {
-  "id": "ea882dcaf2e4f36d",
-  "title": "Hyderabad bans drone flights across 20-km radius ahead of President’s visit on December 21 - Hyderabad Mail",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlBFZGE2dkRHNjBkRE9vUVo5aVZNMW5XV21FQWc1QmdFbW1ZckVjLWNHZElQdHpjU2lRU2FkU0JqRGNIZDVDZWgyNUZkUWVlbV9pYjBVMXluN2hNdEdVTXZSYzFjY3FwbFBTNEQySWJyVkRsV1Nlb0l5RTNBMlhTTmNCZmJFdw?oc=5",
-  "summary": "Hyderabad bans drone flights across 20-km radius ahead of President’s visit on December 21 Hyderabad Mail",
-  "image": "",
-  "date": "2026-12-17T13:07:34+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "c304c4f602527c9c",
   "title": "ROTOR Act clears Congress as DCA crash families thank all ‘who stood beside us’",
   "link": "https://www.aerotime.aero/articles/rotor-act-clears-congress-dca-midair-crash-families-victims",
@@ -11071,6 +11100,20 @@
   "lang": "fr",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "ea882dcaf2e4f36d",
+  "title": "Hyderabad bans drone flights across 20-km radius ahead of President’s visit on December 21 - Hyderabad Mail",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlBFZGE2dkRHNjBkRE9vUVo5aVZNMW5XV21FQWc1QmdFbW1ZckVjLWNHZElQdHpjU2lRU2FkU0JqRGNIZDVDZWgyNUZkUWVlbV9pYjBVMXluN2hNdEdVTXZSYzFjY3FwbFBTNEQySWJyVkRsV1Nlb0l5RTNBMlhTTmNCZmJFdw?oc=5",
+  "summary": "Hyderabad bans drone flights across 20-km radius ahead of President’s visit on December 21 Hyderabad Mail",
+  "image": "",
+  "date": "2026-12-17T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
   ]
  },
  {
