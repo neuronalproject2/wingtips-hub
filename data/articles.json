@@ -1,5 +1,33 @@
 [
  {
+  "id": "187cca2f3eab3f5c",
+  "title": "United Express Bombardier CRJ200 Squawks Emergency & Diverts After 22,000-Foot Plunge",
+  "link": "https://simpleflying.com/united-express-bombardier-crj200-squawks-emergency-diverts-22000-foot-plunge/",
+  "summary": "The CRJ-200 held near 7,700 feet for several minutes, with a mechanical inspection planned to help clarify the cause.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-crj200-taking-off-from-airport.jpg",
+  "date": "2026-12-26T18:18:35+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "1152f8e6d2453317",
+  "title": "Why Boeing Hasn't Built A 787 Freighter While Airbus Develops The A350F",
+  "link": "https://simpleflying.com/why-boeing-hasnt-built-787-freighter-airbus-develops-a350f/",
+  "summary": "A business case doesn't yer exist for a 787 freighter, while the A350F plays in an entirely different market against Boeing's own 777-8F.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a350f-msn700-first-flight-flight-crew-arrival_ai-pho-0459-kp-a350f-msn700-first-flight-flight-crew-arrival-026.jpg",
+  "date": "2026-12-26T18:00:17+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "fed528a04e48ebce",
   "title": "50 American Airlines Passengers Give Up Seats On Shanghai Flight After Offers Hit $8,000",
   "link": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
@@ -86,9 +114,9 @@
  },
  {
   "id": "9821fd61a4a3bef3",
-  "title": "Le Service de santé des armées veut pouvoir utiliser des bus et des trains civils pour faire face un afflux massif de blessés",
+  "title": "Le Service de santé des armées veut pouvoir utiliser des bus et des trains civils pour faire face à un afflux massif de blessés",
   "link": "https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/",
-  "summary": "Son expérience opérationnelle n’est plus à démontrer, le Service de santé des armées [SSA] va devoir se réapproprier certains savoir-faire afin de faire éventuellement face à un engagement de haute intensité. « Le constat est clair : nous ne sommes plus dans la logique des…",
+  "summary": "Son expérience opérationnelle n’étant plus à démontrer, le Service de santé des armées [SSA] va pourtant devoir se réapproprier certains savoir-faire afin de faire éventuellement face à un engagement de haute intensité. « Le constat est clair : nous ne sommes plus dans la…",
   "image": "",
   "date": "2026-12-26T15:04:11+00:00",
   "source": "opex360",
@@ -316,6 +344,20 @@
   "summary": "Accident d'ULM à Boulouparis Gouvernement de la Nouvelle-Calédonie |",
   "image": "",
   "date": "2026-12-26T08:47:01+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "badc3c275801ee2b",
+  "title": "Ulm - Trier - Flashscore.fr",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTFDamNqQjVQWGdGLThBM1FUTERIbWNLSTV2cWVsZXlSeFVXNkNub1dWb0pPVkh4ckJNQVZ1bUtNM3liTjJidjZzZEpwMU9hOGhoX0ItOFhqbldRdWlGS1U0WVJKdWp1akRTR0lpN0c2aFVqVk5HbXo4eVFodUwyYWJNS0ZLSFpOTFZNTFctTQ?oc=5",
+  "summary": "Ulm - Trier Flashscore.fr",
+  "image": "",
+  "date": "2026-12-26T08:35:38+00:00",
   "source": "gnews-ulm-fr",
   "source_name": "Google Actualités – ULM",
   "lang": "fr",
@@ -2072,6 +2114,20 @@
   "categories": [
    "civil",
    "militaire"
+  ]
+ },
+ {
+  "id": "72d50de20f5995a9",
+  "title": "MSFS aircraft list: 700+ planes for MSFS 2024 & 2020 - MSFS Addons",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CbGp1YS1rS1JIUUFyNkN4cTU0cjJNNXlFX1lCYzhHcExIRHRyYjZGY1BndmcySnpzTXdHemdMM3ZOSEtzTExidTRpVXBMcWVfdG1iLQ?oc=5",
+  "summary": "MSFS aircraft list: 700+ planes for MSFS 2024 & 2020 MSFS Addons",
+  "image": "",
+  "date": "2026-12-24T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
   ]
  },
  {
@@ -7793,20 +7849,6 @@
   "categories": [
    "civil",
    "militaire"
-  ]
- },
- {
-  "id": "72d50de20f5995a9",
-  "title": "MSFS aircraft list: 700+ planes for MSFS 2024 & 2020 - MSFS Addons",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CbGp1YS1rS1JIUUFyNkN4cTU0cjJNNXlFX1lCYzhHcExIRHRyYjZGY1BndmcySnpzTXdHemdMM3ZOSEtzTExidTRpVXBMcWVfdG1iLQ?oc=5",
-  "summary": "MSFS aircraft list: 700+ planes for MSFS 2024 & 2020 MSFS Addons",
-  "image": "",
-  "date": "2026-12-19T08:00:00+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
   ]
  },
  {
