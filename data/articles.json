@@ -1,5 +1,33 @@
 [
  {
+  "id": "2bbb3b364a80927b",
+  "title": "Le Royaume-Uni a envisagé d’acquérir des Rafale Marine en 2006",
+  "link": "https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006/",
+  "summary": "En 1999, la France proposa au Royaume-Uni de nouer une coopération pour construire trois porte-avions, dont un pour la Marine nationale, afin de réduire les coûts dans un contexte déjà marqué par les contraintes budgétaires. Et cela alors que les Britanniques venaient de lancer…",
+  "image": "",
+  "date": "2026-12-27T11:22:28+00:00",
+  "source": "opex360",
+  "source_name": "Zone Militaire (opex360)",
+  "lang": "fr",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "18c1d3c09f19a3f2",
+  "title": "Delta Passengers Delayed 14 Hours On Christmas Day After Door Repair Sets Off Emergency Slide",
+  "link": "https://simpleflying.com/delta-passengers-delayed-14-hours-christmas-day-emergency-slide/",
+  "summary": "The mishap left passengers stranded after the aircraft's slide inflated into a jet bridge.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-airbus-a220-300.jpg",
+  "date": "2026-12-27T10:57:44+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "ec2340bc1cc56d4b",
   "title": "Only 3 Airlines Still Fly Passenger Boeing 747-8s: The US Military Wants Them All",
   "link": "https://simpleflying.com/3-airlines-fly-boeing-747-8-us-military-wants-all/",
@@ -9550,20 +9578,6 @@
   ]
  },
  {
-  "id": "1a33ac957ef40e72",
-  "title": "Taxi volant électrique à Dubaï : lancement prévu en 2027 - Tinynews",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBESC16MjdhekNDS01aam5hMFR3ZnQ2Y3p4bm4wdlBDdmMwNXNRUTJuWmR1ZW50b0ZSbzBueXYyTE84Q0VIQ2JzVUwwZEtkazlhendGRFMtbGdCR0FtWVYxVm5QbmpVWXFRS19oS0daSFA?oc=5",
-  "summary": "Taxi volant électrique à Dubaï : lancement prévu en 2027 Tinynews",
-  "image": "",
-  "date": "2026-12-18T11:15:44+00:00",
-  "source": "gnews-regl-fr",
-  "source_name": "Google Actualités – Réglementation aérienne",
-  "lang": "fr",
-  "categories": [
-   "reglementation"
-  ]
- },
- {
   "id": "08a5e4538e464689",
   "title": "Pilot died after hitting fence at East Lothian airfield - but recommendation to remove them can’t be enforced - ScottishNews.com",
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ2I4UHoxOVE3OUZWdkNoQzM4b05CaFB3bDhIcWVHNDNyQktlWG9QM0R5dzdpbWZwYnFlX0pDUUpZYU9EUG42RlR5dWp1VXhBeEhhWEgxZ2k5YW9hdW5ZSkE3dGt4M0hjdERVWUtyWUl0ZjJEX1F2UHZjc3p6OFRRRU1NU1VWNEZ4S0Q1SWY5WXhCV0RzN2h3ci1laWNUSl9HMWM3cnBwdWMweEFUSFVweDFhRGFab0wzT2dPRnRFTm1IZ2tSeno0Y2VYLXJCTXowMHc0bm9PbFhvYk9R?oc=5",
@@ -9814,6 +9828,20 @@
   "lang": "fr",
   "categories": [
    "civil",
+   "reglementation"
+  ]
+ },
+ {
+  "id": "1a33ac957ef40e72",
+  "title": "Taxi volant électrique à Dubaï : lancement prévu en 2027 - Tinynews",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBESC16MjdhekNDS01aam5hMFR3ZnQ2Y3p4bm4wdlBDdmMwNXNRUTJuWmR1ZW50b0ZSbzBueXYyTE84Q0VIQ2JzVUwwZEtkazlhendGRFMtbGdCR0FtWVYxVm5QbmpVWXFRS19oS0daSFA?oc=5",
+  "summary": "Taxi volant électrique à Dubaï : lancement prévu en 2027 Tinynews",
+  "image": "",
+  "date": "2026-12-18T08:00:00+00:00",
+  "source": "gnews-regl-fr",
+  "source_name": "Google Actualités – Réglementation aérienne",
+  "lang": "fr",
+  "categories": [
    "reglementation"
   ]
  },
