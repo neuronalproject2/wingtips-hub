@@ -1,5 +1,48 @@
 [
  {
+  "id": "194e79d7043b5496",
+  "title": "32-Year-Old United Boeing 757 Declares Flight Control Emergency Minutes Before Landing",
+  "link": "https://simpleflying.com/united-airlines-boeing-757-emergency-flight-control-landing-newark/",
+  "summary": "The jet was on approach to Newark when the crew declared an emergency.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-757-200-taking-off.jpg",
+  "date": "2026-12-27T09:37:33+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "867232cedeeb5860",
+  "title": "Air Tahiti Nui passe sa ligne Papeete – Tokyo-Narita en saisonnier dès l'été 2027",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/air-tahiti-nui-passe-sa-ligne-papeete-tokyo-narita-en-saisonnier-des-l-ete-2027",
+  "summary": "Air Tahiti Nui suspend sa liaison directe entre Tahiti et Tokyo-Narita de juillet à octobre 2027 pour optimiser ses capacités face aux coûts de l'énergie et au marché.",
+  "image": "https://www.aeroweb-fr.net/uploads/media/large/2019/45/6580.jpg",
+  "date": "2026-12-27T09:20:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "e62de1eb72348d1d",
+  "title": "Embraer livre son premier Praetor 500E à Flexjet, son client de lancement.",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/embraer-livre-son-premier-praetor-500e-a-flexjet-son-client-de-lancement",
+  "summary": "Cette livraison fait suite à la livraison du premier Praetor 600E à Flexjet en septembre 2026. Le Praetor 500E a reçu la triple certification de l'ANAC, de la FAA et de l'EASA en juin 2026.",
+  "image": "https://www.aeroweb-fr.net/uploads/articles/2026/12/flexjet-praetor-500e-1-1600x1067-ee279919-c98d-4358-bce9-bdef9772b3da-c882a7b5fae4.jpg",
+  "date": "2026-12-27T09:14:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil",
+   "reglementation"
+  ]
+ },
+ {
   "id": "6a667e2fe881b560",
   "title": "Le Turbo-Beaver certifié par la FAA",
   "link": "https://www.aerobuzz.fr/aviation-generale/le-turbo-beaver-certifie-par-la-faa/",
@@ -515,20 +558,6 @@
   "summary": "With extreme conditions at high altitude and to ensure safe egress of pilots at altitude, U-2 pilots don special astronaut-type suits.",
   "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/u-2-dragon-lady-at-high-altitude.jpg",
   "date": "2026-12-26T12:00:18+00:00",
-  "source": "simpleflying",
-  "source_name": "Simple Flying",
-  "lang": "en",
-  "categories": [
-   "civil"
-  ]
- },
- {
-  "id": "194e79d7043b5496",
-  "title": "32-Year-Old United Boeing 757 Declares Flight Control Emergency Minutes Before Landing",
-  "link": "https://simpleflying.com/united-airlines-boeing-757-emergency-flight-control-landing-newark/",
-  "summary": "The jet was on approach to Newark when the crew declared an emergency.",
-  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-757-200-taking-off.jpg",
-  "date": "2026-12-26T11:23:55+00:00",
   "source": "simpleflying",
   "source_name": "Simple Flying",
   "lang": "en",
@@ -3776,6 +3805,20 @@
   "date": "2026-12-23T04:38:35+00:00",
   "source": "lf5422",
   "source_name": "LF5422 (aérodrome de Micheville)",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "d039ead37bfb8be8",
+  "title": "SSV Ulm 1846 Fussball - Aalen, Compositions, Onze de départ - Forza Football",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWhmbVZMSFZPc3Fta21mRUJhc1ZSMEQ5YWoxYzdNWWdwQ25oVFJvVHN3TWpzTDBaTWJhOUpDRkdnVmVVU1hOdVF6NDNFc0pvOHpUTEFUajNIelhGNUdadURVRUh6a0x0eC0xTFBKVE9zN0RQVEt2X0F6a3dFU2kxaTM3bGNYSnBl?oc=5",
+  "summary": "SSV Ulm 1846 Fussball - Aalen, Compositions, Onze de départ Forza Football",
+  "image": "",
+  "date": "2026-12-23T02:34:27+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
   "lang": "fr",
   "categories": [
    "legere"
@@ -9723,7 +9766,7 @@
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON1hJQ05sU1FrOC01aXlINDNxeGxOTWxobUN1UzBuWW1wOF9RMTI0dXk1OGNiY0FTcTMwN2RvLWROVWNnblpucnRHV2djWkNZZmNPaEVVMHJBcm4yOW16LTJRVGhpcmUwNmRrX1R0RGZEOGNhdGgxTDRRcldWblJUOWppRjJIUE42bUo0VGhLdklTX1dudTEtRVZkMjlBRDNhTUFmMmRwOEtEd2QzT2kxeWx3?oc=5",
   "summary": "Deux femmes, des oiseaux migrateurs et un voyage initiatique France 24",
   "image": "",
-  "date": "2026-12-18T07:59:50+00:00",
+  "date": "2026-12-18T08:00:00+00:00",
   "source": "gnews-ulm-fr",
   "source_name": "Google Actualités – ULM",
   "lang": "fr",
