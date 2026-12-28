@@ -1,5 +1,34 @@
 [
  {
+  "id": "9c18b9b43a0f2fdb",
+  "title": "Rafale : Dassault prépare ses riverains de Mérignac",
+  "link": "https://www.aerobuzz.fr/breves-defense/rafale-dassault-prepare-ses-riverains-de-merignac/",
+  "summary": "La chaine Rafale tourne à plein rendement et les vols de réception et de « transformation de pilotes clients » se multiplient. Dassault Aviation anticipe les réactions du voisinage… Sur sa « plateforme de demandes d’informations d’environnement sonore », Dassault détaille les…",
+  "image": "",
+  "date": "2026-12-28T14:00:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "c14c018c7e02611b",
+  "title": "JetBlue's 1st 'BlueFirst' A320 Takes Flight Today With 39 First-Class Routes Expected By April",
+  "link": "https://simpleflying.com/video/jetblue-s-1st-bluefirst-a320-takes-flight-today-with-39-first-class-routes-expected-by-april/",
+  "summary": "JetBlue has officially launched BlueFirst, its long-awaited domestic first-class product, with the inaugural revenue flight connecting Boston Logan and Fort Lauderdale-Hollywood in early December. The airline is planning to introduce its new premium cabin on 39 routes by April…",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/jetblue-first-class.jpg",
+  "date": "2026-12-28T13:29:18+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "de02759a2eb169ac",
   "title": "The Top 5 Fighter Jets With The Longest Combat Range In Active USAF Service In 2026",
   "link": "https://simpleflying.com/top-longest-range-usaf-fighter-jets-2026/",
@@ -648,20 +677,6 @@
   "lang": "fr",
   "categories": [
    "civil"
-  ]
- },
- {
-  "id": "b4e6991d5aba9df1",
-  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
-  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
-  "image": "",
-  "date": "2026-12-27T17:12:32+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
   ]
  },
  {
@@ -2551,6 +2566,20 @@
   "source": "ganews",
   "source_name": "General Aviation News",
   "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "b4e6991d5aba9df1",
+  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
+  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
+  "image": "",
+  "date": "2026-12-24T23:16:34+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
   "categories": [
    "legere"
   ]
@@ -12133,20 +12162,6 @@
   ]
  },
  {
-  "id": "ea882dcaf2e4f36d",
-  "title": "Hyderabad bans drone flights across 20-km radius ahead of President’s visit on December 21 - Hyderabad Mail",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlBFZGE2dkRHNjBkRE9vUVo5aVZNMW5XV21FQWc1QmdFbW1ZckVjLWNHZElQdHpjU2lRU2FkU0JqRGNIZDVDZWgyNUZkUWVlbV9pYjBVMXluN2hNdEdVTXZSYzFjY3FwbFBTNEQySWJyVkRsV1Nlb0l5RTNBMlhTTmNCZmJFdw?oc=5",
-  "summary": "Hyderabad bans drone flights across 20-km radius ahead of President’s visit on December 21 Hyderabad Mail",
-  "image": "",
-  "date": "2026-12-17T13:07:34+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "c304c4f602527c9c",
   "title": "ROTOR Act clears Congress as DCA crash families thank all ‘who stood beside us’",
   "link": "https://www.aerotime.aero/articles/rotor-act-clears-congress-dca-midair-crash-families-victims",
@@ -12569,6 +12584,20 @@
   "lang": "fr",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "ea882dcaf2e4f36d",
+  "title": "Hyderabad bans drone flights across 20-km radius ahead of President’s visit on December 21 - Hyderabad Mail",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlBFZGE2dkRHNjBkRE9vUVo5aVZNMW5XV21FQWc1QmdFbW1ZckVjLWNHZElQdHpjU2lRU2FkU0JqRGNIZDVDZWgyNUZkUWVlbV9pYjBVMXluN2hNdEdVTXZSYzFjY3FwbFBTNEQySWJyVkRsV1Nlb0l5RTNBMlhTTmNCZmJFdw?oc=5",
+  "summary": "Hyderabad bans drone flights across 20-km radius ahead of President’s visit on December 21 Hyderabad Mail",
+  "image": "",
+  "date": "2026-12-17T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
   ]
  },
  {
