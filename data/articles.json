@@ -1,5 +1,47 @@
 [
  {
+  "id": "908ff152aa289f39",
+  "title": "Embraer ERJ-145 crash in Nigeria leaves four dead with one sole survivor",
+  "link": "https://www.aerotime.aero/articles/embraer-erj-145-crash-nigeria-xejet-four-dead-one-sole-survivor",
+  "summary": "Nigerian accident investigators have been sent to an area in southern Nigeria after an Embraer ERJ-145MP crashed on… ",
+  "image": "https://www.aerotime.aero/images/2026/12/Recently-Saved-1-of-1-1-2-80x80.jpeg",
+  "date": "2026-12-29T10:48:28+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "0536cd9581c02c53",
+  "title": "Qantas to launch first nonstop Sydney–Las Vegas flights, unveils NRL partnership",
+  "link": "https://www.aerotime.aero/articles/qantas-to-launch-first-nonstop-sydney-las-vegas-flights-unveils-nrl-partnership",
+  "summary": "Qantas is set to launch the first-ever scheduled nonstop service between Australia and Las Vegas on December 29,… ",
+  "image": "https://www.aerotime.aero/images/2026/12/Untitled-Design-2026-12-01T234220.813-80x80.jpg.webp",
+  "date": "2026-12-29T10:08:56+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "91b448b3e1fd55bf",
+  "title": "Live Radar : visualisation en 3D pour les aéronefs… et les bus, bateaux, satellites",
+  "link": "https://www.aerobuzz.fr/aviation-generale/live-radar-visualisation-en-3d-pour-les-aeronefs-et-les-bus-bateaux-satellites/",
+  "summary": "Live Radar permet de visualiser les avions, comme de nombreuses applications. Son originalité : il présente également les trains, les bus, les bateaux et les satellites. Il profite aussi d’une présentation en 3D particulièrement pratique sur mobile. Live Radar est un site…",
+  "image": "",
+  "date": "2026-12-29T10:00:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "002e6be9cd4f4d53",
   "title": "The VC-25A Air Force One Has A Medical Suite, 2 Galleys & Room For Over 70 Passengers",
   "link": "https://simpleflying.com/vc-25a-air-force-one-medical-suite-2-galleys-room-over-70-passengers/",
@@ -1162,6 +1204,20 @@
   ]
  },
  {
+  "id": "a3811ba973dbd876",
+  "title": "Voici 6 sorties à Dijon du 25 au 27 décembre pour un week-end de Noël réussi, de la grande roue au pilotage en ULM, sans rester sur le canapé - jds.fr",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWnY0U1JJRk5vamJDei1HX1VFWU5WTHctVExCaE1DcHpQSS1IWURkbk1OMGREU1BVUTFpc29EaEtFOWkyVFh5TGFEM0FQNTBBX2xIc2tNWTRBUU83cUhJT09FZ1FweEg3MWthSGJtS09TWE5VRjJtM2xidUV6dGFwUHhoVDB6T1VqY2VyWnlmZjhvdGs5V3pGTmVXWnVzZ3B5cDhDUk14SEI3QjJOWklSanpfNGR5YXRYcllMaW12WjRaSjdlYVJYUWtLbw?oc=5",
+  "summary": "Voici 6 sorties à Dijon du 25 au 27 décembre pour un week-end de Noël réussi, de la grande roue au pilotage en ULM, sans rester sur le canapé jds.fr",
+  "image": "",
+  "date": "2026-12-28T06:46:59+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "90ffe0590fb61fba",
   "title": "Accident d'avion ou d'ULM, votre passager ou sa famille vous réclame une indemnisation : contester la faute et limiter la somme - Hassan KOHEN",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMWwxbHZUV0ZqSlBJVXJpSUFrZ2dLUEpISzVPemFoQ1VmWWxVNlFsREdKQzYxZTVQTDZuaWFDV1A2X1VLYV9ZREJJUnZpTUlWajlXd0hWWmFiZUNIb0tFcndmblp6U2p2RXFzNVJWWDBWUU5zX0tpN3oybmlfWWtpcGlxM0NWYnRTY2Vza0pxZ1lMT0ItcmVMd0pxaXEtaEI0Mm5mMVVkWmtrbUQybVdIWFo5ck8tREFMa1dicQ?oc=5",
@@ -1301,20 +1357,6 @@
   "lang": "en",
   "categories": [
    "civil"
-  ]
- },
- {
-  "id": "a3811ba973dbd876",
-  "title": "Voici 6 sorties à Dijon du 25 au 27 décembre pour un week-end de Noël réussi, de la grande roue au pilotage en ULM, sans rester sur le canapé - jds.fr",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWnY0U1JJRk5vamJDei1HX1VFWU5WTHctVExCaE1DcHpQSS1IWURkbk1OMGREU1BVUTFpc29EaEtFOWkyVFh5TGFEM0FQNTBBX2xIc2tNWTRBUU83cUhJT09FZ1FweEg3MWthSGJtS09TWE5VRjJtM2xidUV6dGFwUHhoVDB6T1VqY2VyWnlmZjhvdGs5V3pGTmVXWnVzZ3B5cDhDUk14SEI3QjJOWklSanpfNGR5YXRYcllMaW12WjRaSjdlYVJYUWtLbw?oc=5",
-  "summary": "Voici 6 sorties à Dijon du 25 au 27 décembre pour un week-end de Noël réussi, de la grande roue au pilotage en ULM, sans rester sur le canapé jds.fr",
-  "image": "",
-  "date": "2026-12-27T21:43:16+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
   ]
  },
  {
