@@ -1,5 +1,49 @@
 [
  {
+  "id": "002e6be9cd4f4d53",
+  "title": "The VC-25A Air Force One Has A Medical Suite, 2 Galleys & Room For Over 70 Passengers",
+  "link": "https://simpleflying.com/vc-25a-air-force-one-medical-suite-2-galleys-room-over-70-passengers/",
+  "summary": "The long standing Air Force One is far more capable than any other 747 built for commercial service.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798128521631.jpg",
+  "date": "2026-12-29T09:00:20+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "3d1ee3901c84650a",
+  "title": "Le JetZero Z4 entre en procédure de certification",
+  "link": "https://www.aerobuzz.fr/industrie/le-jetzero-z4-entre-en-procedure-de-certification/",
+  "summary": "JetZero a déposé auprès de la FAA une demande de certificat de type pour le Z4, son projet d’avion de ligne à fuselage portant. Une nouvelle étape pour cet appareil de 250 places, dont le démonstrateur grandeur nature doit effectuer son premier vol fin 2027. Le 17 décembre 2026,…",
+  "image": "",
+  "date": "2026-12-29T08:10:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "644c85481b09282e",
+  "title": "Here's Why Australia Canceled Its Order For F-35 Fighter Jets",
+  "link": "https://simpleflying.com/why-australia-canceled-order-f-35-jets/",
+  "summary": "Australia has extended the life of its Super Hornets, allowing it to cancel its final order of F-35s with the option to buy them another day.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/f35-fighter-jets.jpg",
+  "date": "2026-12-29T08:00:20+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
   "id": "e8312faa32e9ae1e",
   "title": "Belouga au mont Saint-Michel",
   "link": "https://www.aerovfr.com/2026/12/belouga-au-mont-saint-michel/",
@@ -1030,6 +1074,20 @@
   "lang": "en",
   "categories": [
    "militaire"
+  ]
+ },
+ {
+  "id": "bf44214fa719f670",
+  "title": "J.B.O. annule son concert Blast Christmas à Neu-Ulm - KarloBag.eu",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYklhck9HeG92Q0hRZ1N5MmVQWWlELVdiRTdQdVNRTU01d2Vfc3RnV2h2X19pUG92ak1xc2s1RDRPRF9SRUI0S3JrWHpDWUVmcG9zcG1EZEpTd25NSVVVcVdTRkJ3ZU1CeVFFWC02a3Y5VzVQM3c2c3VBTVh2S3pFQ1g3dXMtb01TWkt3Uld1eDRJUnJMMU1XN2JOQXhlTjRqYzdmLUhsR2xKWmpnZDNkd1JHVW41R1RWVkE?oc=5",
+  "summary": "J.B.O. annule son concert Blast Christmas à Neu-Ulm KarloBag.eu",
+  "image": "",
+  "date": "2026-12-28T09:24:06+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
@@ -22918,6 +22976,20 @@
   ]
  },
  {
+  "id": "d309060408cd8fe7",
+  "title": "Journée de l’aviation civile : chaque année, le 7 décembre, vos droits en cas d’imprévu - Journée Mondiale",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUJTNVVwV1lSdmZ4UlZsbnhtRFZ1MVNURmw1WmtlQ0U4b0dyVkJlOTJGWkh3RG51T1IySkIwT0RCSUhPTmVfcG9hdTg1anhWeExqSmtVQUFEYlFrdElvTnVEME9aaEo1T29HalZFeVRCX2FBSVFrZVpCQ28wZzRXSDZ6RldMWWJSbGFTRDRGVmkyaWFCOVo2ODRvY0dOMG9pdl9ndDNYTGR6NnZDdmlXOGtlbnJRSU52X1FBUE8wZTZYdEhY?oc=5",
+  "summary": "Journée de l’aviation civile : chaque année, le 7 décembre, vos droits en cas d’imprévu Journée Mondiale",
+  "image": "",
+  "date": "2026-12-07T08:00:00+00:00",
+  "source": "gnews-regl-fr",
+  "source_name": "Google Actualités – Réglementation aérienne",
+  "lang": "fr",
+  "categories": [
+   "reglementation"
+  ]
+ },
+ {
   "id": "0062c16c19da9056",
   "title": "Pilot Who Flew Over Cuba in Light Aircraft Missing After Everglades Crash - CubaHeadlines",
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FNUdZWUVqNGE1NEI5b0FEdVIxcWJBM2luX0ZiUHpnN0hKckNCd1VYcXU4X2t6eUx4OFhJNER3dFBQSFBJaXgxeUloOXVFcGlIb1RTQjA4ZzE?oc=5",
@@ -22943,20 +23015,6 @@
   "lang": "fr",
   "categories": [
    "legere",
-   "reglementation"
-  ]
- },
- {
-  "id": "d309060408cd8fe7",
-  "title": "Journée de l’aviation civile : chaque année, le 7 décembre, vos droits en cas d’imprévu - Journée Mondiale",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUJTNVVwV1lSdmZ4UlZsbnhtRFZ1MVNURmw1WmtlQ0U4b0dyVkJlOTJGWkh3RG51T1IySkIwT0RCSUhPTmVfcG9hdTg1anhWeExqSmtVQUFEYlFrdElvTnVEME9aaEo1T29HalZFeVRCX2FBSVFrZVpCQ28wZzRXSDZ6RldMWWJSbGFTRDRGVmkyaWFCOVo2ODRvY0dOMG9pdl9ndDNYTGR6NnZDdmlXOGtlbnJRSU52X1FBUE8wZTZYdEhY?oc=5",
-  "summary": "Journée de l’aviation civile : chaque année, le 7 décembre, vos droits en cas d’imprévu Journée Mondiale",
-  "image": "",
-  "date": "2026-12-07T05:12:07+00:00",
-  "source": "gnews-regl-fr",
-  "source_name": "Google Actualités – Réglementation aérienne",
-  "lang": "fr",
-  "categories": [
    "reglementation"
   ]
  },
