@@ -1,5 +1,33 @@
 [
  {
+  "id": "c571454a1a46c5a7",
+  "title": "John and Martha King inducted into first flight shrine",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/29/john-and-martha-king-inducted-into-first-flight-shrine?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "summary": "John and Martha King were inducted into the Paul E. Garber First Flight Shrine on December 17 during the annual Wright Brothers Day ceremony in Kill Devil Hills, North Carolina.",
+  "image": "",
+  "date": "2026-12-29T20:52:23+00:00",
+  "source": "aopa",
+  "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "7845ab92db7ae5a9",
+  "title": "Zipline Aircraft Registrations Surpass 4,100",
+  "link": "https://avweb.com/aviation-news/zipline-aircraft-registration-surpass-4100/",
+  "summary": "The drone delivery company’s new aircraft registrations nearly quadrupled in 2026 through late November compared with all of 2025.",
+  "image": "",
+  "date": "2026-12-29T20:49:00+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "3b8c48de15aec203",
   "title": "Training and Safety Tip: Runway reduction considerations",
   "link": "https://aopa.org/news-and-media/all-news/2026/december/29/training-and-safety-tip-runway-reduction-considerations?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
@@ -8,6 +36,48 @@
   "date": "2026-12-29T20:36:00+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "be5b6e0d9d9ddb16",
+  "title": "Flight Review: Korean Air Boeing 777-300ER Prestige Class From Seoul To London",
+  "link": "https://simpleflying.com/flight-review-korean-air-boeing-777-300er-prestige-class-from-seoul-to-london/",
+  "summary": "A long-haul trip that won't be forgotten!",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2739124187-578aafece827b8e4cad2e1ccb2d9080d.jpeg",
+  "date": "2026-12-29T20:22:30+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "463edeb0bdbfbd51",
+  "title": "How Much Fuel Does The Iconic Airbus A380 Actually Hold In Its Wings?",
+  "link": "https://simpleflying.com/how-much-fuel-iconic-airbus-a380-actually-hold-wings/",
+  "summary": "The A380 has the highest fuel capacity in its wings of any aircraft flying today, giving the massive jet an impressive range.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/239-singapore-airlines-airbus-a380-jeang-herng-_-shutterstock.jpg",
+  "date": "2026-12-29T20:01:21+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "238251b1cb19e226",
+  "title": "AOG Dispatch Launches On-Demand Aircraft Maintenance App",
+  "link": "https://generalaviationnews.com/2026/12/29/aog-dispatch-launches-on-demand-aircraft-maintenance-app/",
+  "summary": "Stranded pilots can now review repair estimates, track technician arrival times, and coordinate ramp-side servicing directly from mobile devices.",
+  "image": "",
+  "date": "2026-12-29T20:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
   "lang": "en",
   "categories": [
    "legere"
@@ -853,6 +923,20 @@
   "summary": "Africa’s Great Migration Gets the Attention—but These 5 Wildlife Spectacles Deserve a Spot on Your List Travel + Leisure",
   "image": "",
   "date": "2026-12-29T03:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "a629e3e0d3b5f53d",
+  "title": "El Gobierno actualiza la normativa de aviación ultraligera para atender a los avances del sector y la de transporte terrestre para mejorar la contratación pública - Ministerio de Transportes y Movilidad Sostenible",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQck5JTmEtc0t1dWdhU2J1UmNSQVB3b1VQQXpzRlluOU5fVlJFX2UzNTYzMXBoODFHQXNKRXdNR1FOenZFeV9ieTBCdk50NXFNRU9BWGxLMHNEcENuVWU2eXRpaDc5cEwxMGZKWXRuNTR6RkxKeENXclA4bFlxYlNLa3Y1NzIwazJpMXhXOGFFVF8?oc=5",
+  "summary": "El Gobierno actualiza la normativa de aviación ultraligera para atender a los avances del sector y la de transporte terrestre para mejorar la contratación pública Ministerio de Transportes y Movilidad Sostenible",
+  "image": "",
+  "date": "2026-12-29T02:42:02+00:00",
   "source": "gnews-microlight",
   "source_name": "Google News – Microlight / ultralight",
   "lang": "en",
@@ -8990,20 +9074,6 @@
   ]
  },
  {
-  "id": "a60c74e3e453b568",
-  "title": "Skyborne expands Diamond DA42 training fleet : - FLYER magazine",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95bjJlb3ZtZkRVNmpKSUFqanY5eUpyYnM0bUc5ZWFuZGRVQWNVM0RIaWktYXZYZnR6WGpKbzlkWDJJdUFZUWVFNE83YjVZZC10SmVseGhVaHpMMjJ2WkJHRDlmcnhycGJjOVZsV1JXQmQ4bFE?oc=5",
-  "summary": "Skyborne expands Diamond DA42 training fleet : FLYER magazine",
-  "image": "",
-  "date": "2026-12-21T10:30:14+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "ad0448c6135edd34",
   "title": "Sculptor, soldier and pilot Mark Coreth RIP : - FLYER magazine",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4WjRfOGcyS2ZXUV9xb3FCbXpxMHJ2TEFuS3V3VVp4TW5ja0M1dW11Nmh0RTdCemNVQUhHN1c1NkJhTXh6bnZ5RXJjdElhU1RuZ1k5eGp5WUtkd2FWYmVxR0dGWnZsZHdUZWxfMks5Wnk?oc=5",
@@ -9136,6 +9206,20 @@
   "summary": "Van’s first high-wing aircraft delayed again : FLYER magazine",
   "image": "",
   "date": "2026-12-21T08:29:21+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "a60c74e3e453b568",
+  "title": "Skyborne expands Diamond DA42 training fleet : - FLYER magazine",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95bjJlb3ZtZkRVNmpKSUFqanY5eUpyYnM0bUc5ZWFuZGRVQWNVM0RIaWktYXZYZnR6WGpKbzlkWDJJdUFZUWVFNE83YjVZZC10SmVseGhVaHpMMjJ2WkJHRDlmcnhycGJjOVZsV1JXQmQ4bFE?oc=5",
+  "summary": "Skyborne expands Diamond DA42 training fleet : FLYER magazine",
+  "image": "",
+  "date": "2026-12-21T08:00:00+00:00",
   "source": "gnews-microlight",
   "source_name": "Google News – Microlight / ultralight",
   "lang": "en",
