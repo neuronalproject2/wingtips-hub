@@ -1,13 +1,69 @@
 [
  {
-  "id": "3b8c48de15aec203",
+  "id": "1cd5b9a1ae5006ff",
   "title": "Training and Safety Tip: Runway reduction considerations",
-  "link": "https://aopa.org/news-and-media/all-news/2026/december/29/training-and-safety-tip-runway-reduction-considerations?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+  "link": "https://www.aopa.org/news-and-media/all-news/2026/december/29/training-and-safety-tip-runway-reduction-considerations?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "It has been said that one of the three most useless things in aviation is the runway behind you (the other two are the altitude above you and the fuel in the truck). While that may be true, sometimes departing from an intersection, rather than using the full runway length, is…",
   "image": "",
-  "date": "2026-12-29T15:55:53+00:00",
+  "date": "2026-12-29T16:56:35+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "9bb5a68275b26652",
+  "title": "Catalina SPAR, au delà du nom",
+  "link": "https://www.aerobuzz.fr/industrie/catalina-un-nom-inspirant/",
+  "summary": "Il y a désormais deux projets d’avions amphibies à porter le nom, historique, de Catalina. Le dernier en date, aux caractéristiques ambitieuses, est porté par Catalina Aircraft Company sous le nom de Catalina SPAR ( Support & Transport, Patrol & Interdiction, Aerial Firefighting…",
+  "image": "",
+  "date": "2026-12-29T16:30:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "5fbb15cd18cde06d",
+  "title": "American Airlines Ending 8 Europe Routes Early In 2027 As Demand Cools: See Full List",
+  "link": "https://simpleflying.com/american-airlines-ending-8-europe-routes-early-in-2027-see-full-list/",
+  "summary": "American Airlines is shortening the duration of eight transatlantic routes next summer, removing more than 110,000 seats from its European schedule.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_takeoff_1920x1080.jpg",
+  "date": "2026-12-29T16:05:22+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "23e1100e0f743e17",
+  "title": "A Duct-Taped Window Panel & 3 Previous Operators: My Air Djibouti Embraer ERJ-145 Flight From Somaliland",
+  "link": "https://simpleflying.com/air-djibouti-embraer-erj-145-flight-review-from-somaliland/",
+  "summary": "Flying in Somaliland is a memorable experience that goes against almost every travel advisory and offers a glimpse into a different world.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/flight-review.jpeg",
+  "date": "2026-12-29T16:00:21+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "f5873ba1fe6e73b5",
+  "title": "DeltaHawk Diesel Runs 15 Minutes Without Coolant",
+  "link": "https://generalaviationnews.com/2026/12/29/deltahawk-diesel-runs-15-minutes-without-coolant/",
+  "summary": "Bench testing demonstrates the 180-horsepower liquid-cooled powerplant can sustain cruise flight settings during severe mechanical emergencies to expand landing options.",
+  "image": "",
+  "date": "2026-12-29T16:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
   "lang": "en",
   "categories": [
    "legere"
@@ -9295,20 +9351,6 @@
   ]
  },
  {
-  "id": "5f6ded4204ab9e56",
-  "title": "Quand des humains guident des oiseaux dans les airs pour leur apprendre la migration - Quid.ma",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFNuQWRoVGdzYTVybG9FcWxxekpQcmpCQjVfRW5xYlJ4WmdKSFRFekduVnlLa044LXdZOWM5SHd1OVVNVVhFMk53S0JHcmtCdENZZkVHQnoyVm5SZ0hGeUw5OWx4cHBZR1RUT0dsenhqbkNxME16UjlscjNQdmFiUGhBcW1iZ0VfU0FGUk9UcndWS0g0X2g5ZHdHN19GS1RzejhFOXRIMXFRV3Q4SjB0eHdSVWU?oc=5",
-  "summary": "Quand des humains guident des oiseaux dans les airs pour leur apprendre la migration Quid.ma",
-  "image": "",
-  "date": "2026-12-20T15:24:00+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "060374fbe7c6a1a8",
   "title": "Un maire de l’Yonne a autorisé par arrêté le survol de sa commune par le père Noël - L'Yonne Républicaine",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPelJLNzhlcUVFUUhQV0lnUTJKQUlBc0FkLXdnbHBUVFBURk1NOUduX3B2LXlOWU0tb3B0M3RJZU5meV9vYzhfQ0hQcEpFZ1hmai1TeEc0ME9LaWdkZ3BmVGFZR0NpQmlLeTIzemp2MW91Tks3LWs4Yl9ndDMwSGt2Sk12UFlLdWdFUmxXLWowdmUwOVV6QVdjcjhuZ2daTWlUOFRfNFRlYV9jY0ZDNm4zN28xZWVqVTdkd3lCM2YwWTY1TEdpS1BRM0pqZ3dWMXUtWlE?oc=5",
@@ -9815,6 +9857,20 @@
   "categories": [
    "civil",
    "militaire"
+  ]
+ },
+ {
+  "id": "5f6ded4204ab9e56",
+  "title": "Quand des humains guident des oiseaux dans les airs pour leur apprendre la migration - Quid.ma",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFNuQWRoVGdzYTVybG9FcWxxekpQcmpCQjVfRW5xYlJ4WmdKSFRFekduVnlLa044LXdZOWM5SHd1OVVNVVhFMk53S0JHcmtCdENZZkVHQnoyVm5SZ0hGeUw5OWx4cHBZR1RUT0dsenhqbkNxME16UjlscjNQdmFiUGhBcW1iZ0VfU0FGUk9UcndWS0g0X2g5ZHdHN19GS1RzejhFOXRIMXFRV3Q4SjB0eHdSVWU?oc=5",
+  "summary": "Quand des humains guident des oiseaux dans les airs pour leur apprendre la migration Quid.ma",
+  "image": "",
+  "date": "2026-12-20T08:00:00+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
