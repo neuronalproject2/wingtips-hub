@@ -1,5 +1,117 @@
 [
  {
+  "id": "0b1621c06c3ff37c",
+  "title": "Russia’s import-substitute SJ-100 nears approval following key flight tests",
+  "link": "https://www.aerotime.aero/articles/russias-import-substitute-sj-100-approval-flight-tests",
+  "summary": "The all-Russian Superjet 100, named the SJ-100, is nearing regulatory approval following the completion of key flight tests,… ",
+  "image": "https://www.aerotime.aero/images/SJ-100-landing-after-its-maiden-journey.jpg",
+  "date": "2026-12-29T12:53:32+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "af6ca803860a6e56",
+  "title": "FAA Bars U.S. Aircraft From Cuban Airspace",
+  "link": "https://avweb.com/aviation-news/faa-bars-us-aircraft-cuban-airspace/",
+  "summary": "The prohibition affects general aviation and commercial operators at all altitudes through Tuesday morning.",
+  "image": "",
+  "date": "2026-12-29T12:34:00+00:00",
+  "source": "avweb",
+  "source_name": "AVweb",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "9e682d95c09ae33d",
+  "title": "Un vol Air France reliant Paris à Miami immobilisé à son arrivée après une « menace potentielle »",
+  "link": "https://www.aeroweb-fr.net/actualites/2026/12/un-vol-air-france-reliant-paris-a-miami-immobilise-a-son-arrivee-apres-une-menace-potentielle",
+  "summary": "Le vol Air France AF90 en provenance de Paris a été temporairement immobilisé à son arrivée à l'aéroport international de Miami en raison d'une enquête de sécurité.",
+  "image": "https://www.aeroweb-fr.net/uploads/media/large/2023/44/9168.jpg",
+  "date": "2026-12-29T12:03:00+00:00",
+  "source": "aeroweb",
+  "source_name": "AeroWeb-fr",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "68ac96dd76089f7f",
+  "title": "Why In The World Are New Boeing Fuselages Green?",
+  "link": "https://simpleflying.com/why-world-new-boeing-fuselages-green/",
+  "summary": "Why In The World Are New Boeing Fuselages Green?",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/02/fuselages.jpg",
+  "date": "2026-12-29T12:01:21+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "759e7aab6d4b37dc",
+  "title": "Qantas Launches New 15-Hour Nonstop US Route Today: Here’s The Catch",
+  "link": "https://simpleflying.com/qantas-launches-new-15-hour-nonstop-us-route-today/",
+  "summary": "Qantas connects Sydney and Las Vegas nonstop, but the seasonal schedule and onboard trade-offs may surprise travellers.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/20230811_boeing_787-9_of_qantas_-vh-znf-_at_syd_03_cropped.jpg",
+  "date": "2026-12-29T12:00:21+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "8432b42bdd5b9c03",
+  "title": "Premier roulage pour l’ATEA d’Ascendance",
+  "link": "https://www.aerobuzz.fr/breves-industrie/premier-roulage-pour-latea-dascendance/",
+  "summary": "Moins d’un mois après son roll-out à Muret, l’ATEA hybride-électrique d’Ascendance a réalisé ses premiers essais de roulage à basse vitesse. Son premier vol piloté est désormais attendu au deuxième trimestre 2027. Après les présentations, place aux essais au sol ! Dévoilé le 19…",
+  "image": "",
+  "date": "2026-12-29T12:00:00+00:00",
+  "source": "aerobuzz",
+  "source_name": "Aerobuzz",
+  "lang": "fr",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "eb9d15dcf3fde3e5",
+  "title": "Saab aurait proposé à la Grèce d’échanger ses avions de détection aéroportée EMB-145H contre trois GlobalEye",
+  "link": "https://www.opex360.com/2026/12/29/saab-aurait-propose-a-la-grece-dechanger-ses-avions-de-detection-aeroportee-emb-145h-contre-trois-globaleye/",
+  "summary": "Conçu par Saab à partir d’un Bombardier Global 6000 ou 6500, l’avion de détection et de commandement aéroportés [AEW&C] GlobalEye enchaîne les succès à l’exportation depuis quelques mois. Ainsi, la France en a commandé deux appareils de ce type [plus deux autres en option] et…",
+  "image": "",
+  "date": "2026-12-29T11:58:21+00:00",
+  "source": "opex360",
+  "source_name": "Zone Militaire (opex360)",
+  "lang": "fr",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "ba6eb7aaba58700a",
+  "title": "Thai Airways names 30-year veteran Varangkana Luerojvong as first female CEO",
+  "link": "https://www.aerotime.aero/articles/thai-airways-names-30-year-veteran-varangkana-luerojvong-as-first-female-ceo",
+  "summary": "Thai Airways International (THAI) has appointed Varangkana Luerojvong as its new Chief Executive Officer, making her the first… ",
+  "image": "https://www.aerotime.aero/images/2026/12/image-f4a6384a-1200x800.jpeg",
+  "date": "2026-12-29T11:41:12+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "ada9d3f641dd16fa",
   "title": "American Airlines 737 Pilots Report Rare 'Extreme' Turbulence At 30,000 Feet Over DC",
   "link": "https://simpleflying.com/american-airlines-737-pilots-extreme-turbulence-washington-dc/",
@@ -2061,6 +2173,20 @@
   "lang": "en",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "72d50de20f5995a9",
+  "title": "MSFS aircraft list: 700+ planes for MSFS 2024 & 2020 - MSFS Addons",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CbGp1YS1rS1JIUUFyNkN4cTU0cjJNNXlFX1lCYzhHcExIRHRyYjZGY1BndmcySnpzTXdHemdMM3ZOSEtzTExidTRpVXBMcWVfdG1iLQ?oc=5",
+  "summary": "MSFS aircraft list: 700+ planes for MSFS 2024 & 2020 MSFS Addons",
+  "image": "",
+  "date": "2026-12-27T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
   ]
  },
  {
@@ -4404,20 +4530,6 @@
   "categories": [
    "civil",
    "militaire"
-  ]
- },
- {
-  "id": "72d50de20f5995a9",
-  "title": "MSFS aircraft list: 700+ planes for MSFS 2024 & 2020 - MSFS Addons",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CbGp1YS1rS1JIUUFyNkN4cTU0cjJNNXlFX1lCYzhHcExIRHRyYjZGY1BndmcySnpzTXdHemdMM3ZOSEtzTExidTRpVXBMcWVfdG1iLQ?oc=5",
-  "summary": "MSFS aircraft list: 700+ planes for MSFS 2024 & 2020 MSFS Addons",
-  "image": "",
-  "date": "2026-12-24T08:00:00+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
   ]
  },
  {
@@ -6844,6 +6956,20 @@
   ]
  },
  {
+  "id": "b5526d36099b1ce5",
+  "title": "Le site de la DGAC a été piraté, de nombreuses données personnelles sont exposées - Clubic.com",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSXE4ZDY4bkF0bWhRYmt1dDdwMFpRc2VRM1ZHUmgtMFEwcnp1QUh2NUNnelRvWnhCU3kwTDF5Zjd6cjM2N0R4VG1ZOVRFNHdOV3lMYVk4dmdpbVQ4QUNXVWw5LUJhT0ctTDRYd3lrYWtGV3l3YkRrWE1XTzZPNU1hVG9VSlB0M09pZlFwdHFmallUeGUya1pTRllHZmc0Umtnd1RTcUY1dU03dEp0RnZOcllTVnRLVXJpSW94UzczdlJtMnc?oc=5",
+  "summary": "Le site de la DGAC a été piraté, de nombreuses données personnelles sont exposées Clubic.com",
+  "image": "",
+  "date": "2026-12-22T11:24:00+00:00",
+  "source": "gnews-regl-fr",
+  "source_name": "Google Actualités – Réglementation aérienne",
+  "lang": "fr",
+  "categories": [
+   "reglementation"
+  ]
+ },
+ {
   "id": "4a296f599ba5bbeb",
   "title": "Drone-Fragment Damage Seen on Ukrainian F-16 at Belgian Repair Facility",
   "link": "https://theaviationist.com/2026/12/22/drone-fragment-damage-ukrainian-f-16/",
@@ -7576,20 +7702,6 @@
   "lang": "en",
   "categories": [
    "militaire"
-  ]
- },
- {
-  "id": "cc59ee3b5640ea22",
-  "title": "Étoile-sur-Rhône. Le père Noël atterrit en ULM au club Folairvanne - Le Dauphiné Libéré",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNm5oQ1A5YkdidWtDeDRJTFlSU2lIYmk0eUp5X2hmUm9IVFE3NHZ0MTJOOWdiQW1RUEtRX0Ftb2RmaXota2Qzb0I1QkxjcTd4X2RmazVVNG9YbGZzNFMzajlJLTBoTlBSU01VRWFSYjZpQnhvUVN2ZkJpREFDM05GZ3FRUEtQWnZRRkVfMEQxX3ItMkI0WEpPVXln?oc=5",
-  "summary": "Étoile-sur-Rhône. Le père Noël atterrit en ULM au club Folairvanne Le Dauphiné Libéré",
-  "image": "",
-  "date": "2026-12-21T19:28:00+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
   ]
  },
  {
@@ -8482,6 +8594,20 @@
   ]
  },
  {
+  "id": "cc59ee3b5640ea22",
+  "title": "Étoile-sur-Rhône. Le père Noël atterrit en ULM au club Folairvanne - Le Dauphiné Libéré",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNm5oQ1A5YkdidWtDeDRJTFlSU2lIYmk0eUp5X2hmUm9IVFE3NHZ0MTJOOWdiQW1RUEtRX0Ftb2RmaXota2Qzb0I1QkxjcTd4X2RmazVVNG9YbGZzNFMzajlJLTBoTlBSU01VRWFSYjZpQnhvUVN2ZkJpREFDM05GZ3FRUEtQWnZRRkVfMEQxX3ItMkI0WEpPVXln?oc=5",
+  "summary": "Étoile-sur-Rhône. Le père Noël atterrit en ULM au club Folairvanne Le Dauphiné Libéré",
+  "image": "",
+  "date": "2026-12-21T08:00:00+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "c57013ad0edd5dcb",
   "title": "Embraer livre son premier Praetor 500E à Flexjet",
   "link": "https://www.aerobuzz.fr/breves-aviation-affaires/embraer-livre-son-premier-praetor-500e-a-flexjet/",
@@ -8900,20 +9026,6 @@
   "lang": "en",
   "categories": [
    "civil"
-  ]
- },
- {
-  "id": "5f6ded4204ab9e56",
-  "title": "Quand des humains guident des oiseaux dans les airs pour leur apprendre la migration - Quid.ma",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFNuQWRoVGdzYTVybG9FcWxxekpQcmpCQjVfRW5xYlJ4WmdKSFRFekduVnlLa044LXdZOWM5SHd1OVVNVVhFMk53S0JHcmtCdENZZkVHQnoyVm5SZ0hGeUw5OWx4cHBZR1RUT0dsenhqbkNxME16UjlscjNQdmFiUGhBcW1iZ0VfU0FGUk9UcndWS0g0X2g5ZHdHN19GS1RzejhFOXRIMXFRV3Q4SjB0eHdSVWU?oc=5",
-  "summary": "Quand des humains guident des oiseaux dans les airs pour leur apprendre la migration Quid.ma",
-  "image": "",
-  "date": "2026-12-20T15:24:00+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
-  "categories": [
-   "legere"
   ]
  },
  {
@@ -9423,6 +9535,20 @@
   "categories": [
    "civil",
    "militaire"
+  ]
+ },
+ {
+  "id": "5f6ded4204ab9e56",
+  "title": "Quand des humains guident des oiseaux dans les airs pour leur apprendre la migration - Quid.ma",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFNuQWRoVGdzYTVybG9FcWxxekpQcmpCQjVfRW5xYlJ4WmdKSFRFekduVnlLa044LXdZOWM5SHd1OVVNVVhFMk53S0JHcmtCdENZZkVHQnoyVm5SZ0hGeUw5OWx4cHBZR1RUT0dsenhqbkNxME16UjlscjNQdmFiUGhBcW1iZ0VfU0FGUk9UcndWS0g0X2g5ZHdHN19GS1RzejhFOXRIMXFRV3Q4SjB0eHdSVWU?oc=5",
+  "summary": "Quand des humains guident des oiseaux dans les airs pour leur apprendre la migration Quid.ma",
+  "image": "",
+  "date": "2026-12-20T08:00:00+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
