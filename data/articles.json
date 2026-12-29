@@ -5,9 +5,80 @@
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/29/john-and-martha-king-inducted-into-first-flight-shrine?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
   "summary": "John and Martha King were inducted into the Paul E. Garber First Flight Shrine on December 17 during the annual Wright Brothers Day ceremony in Kill Devil Hills, North Carolina.",
   "image": "",
-  "date": "2026-12-29T20:52:23+00:00",
+  "date": "2026-12-29T21:49:12+00:00",
   "source": "aopa",
   "source_name": "AOPA (US)",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "79716c8a549ff667",
+  "title": "Miami-Bound Air France Boeing 777 Intercepted By US F-16 Fighters After Reported “Security Incident”",
+  "link": "https://simpleflying.com/miami-air-france-boeing-777-intercepted-us-f-16-fighters-security-incident/",
+  "summary": "A reported security threat prompted a Miami ground stop, fighter escort claims, and extensive screening after the Boeing 777 landed.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/05/054-air-france-boeing-777-ronen-fefer-_-shutterstock.jpg",
+  "date": "2026-12-29T21:44:35+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "51e9d87955c62c0b",
+  "title": "Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It",
+  "link": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
+  "summary": "Satellite images show what the F-35s attacked during their raid on a Cuban shipyard that the White House claimed to house \"advanced\" drone capabilities. ",
+  "image": "https://www.twz.com/wp-content/uploads/2026/12/Strike-Havana-Cuba.jpg?quality=85",
+  "date": "2026-12-29T21:38:59+00:00",
+  "source": "twz",
+  "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "900bc31a55d41524",
+  "title": "8+ Hours On A Boeing 737 MAX? Inside Alaska Airlines' Bold New Nonstop Asia Route",
+  "link": "https://simpleflying.com/8-hours-on-a-boeing-737-max-alaska-airlines-bold-new-nonstop-asia-route/",
+  "summary": "Alaska's new Anchorage-Tokyo service will put the Boeing 737 MAX 8 on an extraordinary eight-hour Pacific crossing in 2027.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2640590633_cropped.jpg",
+  "date": "2026-12-29T21:05:21+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "e427dd43af88adc2",
+  "title": "How The Airline That Invented Lie-Flat Seats Continues To Innovate In Luxury Travel",
+  "link": "https://simpleflying.com/how-airline-invented-lie-flat-seats-continues-luxury-travel/",
+  "summary": "The lie-flat seats in most business classes once only existed on British Airways, the pioneer of this concept. Even today, the airline is innovating",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/05/luxury-travel.jpg",
+  "date": "2026-12-29T21:00:20+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "9c14c0e4984aff47",
+  "title": "TOGA Launches Free Flight Calculators for Student Pilots",
+  "link": "https://generalaviationnews.com/2026/12/29/toga-launches-free-flight-calculators-for-student-pilots/",
+  "summary": "Aspiring aviators can now visualize step-by-step navigation equations and center-of-gravity envelopes directly within their web browser.",
+  "image": "",
+  "date": "2026-12-29T21:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
   "lang": "en",
   "categories": [
    "legere"
@@ -14536,6 +14607,20 @@
   "title": "Hyderabad Police bans drones, flying machines within 20 km of Secretariat ahead of President’s visit - Telangana Today",
   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hVDg3RERpMG9fUmVnVHZ0cjJpWGFmZ29TeWZwSi1DRV9pVnVic0txSFdPZGpJdHU5dzRGajFZYjQzM2tYbmxfa2YwN2xVdHpZQnFCYkhlNmZjV1BTTTcwVWotTUwyNXc?oc=5",
   "summary": "Hyderabad Police bans drones, flying machines within 20 km of Secretariat ahead of President’s visit Telangana Today",
+  "image": "",
+  "date": "2026-12-17T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "ae321b4b21fbdd35",
+  "title": "AAIB Report: Exodus Deltajet 500 Stingray, G-CMYY - GOV.UK",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFR4ZlRDdFVadS1JZ2tOeVpOVnh0eHZlTnJJanRKQ2F2Q2VSWVlzek5XcmRxQnlDakxOUWdWd25mNEpGZ3hhcEdObHBMUWdZV29Pc2s4ZmVqd2FBSEJYZVJBNWlpcURmQThrczg1WDBKYklXMjFuNWFwTEVoRzROMk1yZXgyTzNSb1E?oc=5",
+  "summary": "AAIB Report: Exodus Deltajet 500 Stingray, G-CMYY GOV.UK",
   "image": "",
   "date": "2026-12-17T08:00:00+00:00",
   "source": "gnews-microlight",
