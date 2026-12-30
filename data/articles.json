@@ -1,5 +1,33 @@
 [
  {
+  "id": "c00a5b84ff9405ed",
+  "title": "CFI Endorsement Generator Adds Full Sport Pilot Coverage",
+  "link": "https://generalaviationnews.com/2026/12/29/cfi-endorsement-generator-adds-full-sport-pilot-coverage/",
+  "summary": "A new add-on section covers sport pilot privileges, aligned with MOSAIC rule changes, after Aircraft Qualifications.",
+  "image": "",
+  "date": "2026-12-30T01:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "85e4fe4ea73fcc7f",
+  "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army",
+  "link": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
+  "summary": "The M1E3's design has more substantially evolved with the first test tank to come straight from General Dynamics Land Systems. ",
+  "image": "https://www.twz.com/wp-content/uploads/2026/12/new-army-m1e3-tank-prototype.jpg?quality=85",
+  "date": "2026-12-30T00:35:11+00:00",
+  "source": "twz",
+  "source_name": "The War Zone (TWZ)",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
   "id": "c571454a1a46c5a7",
   "title": "John and Martha King inducted into first flight shrine",
   "link": "https://www.aopa.org/news-and-media/all-news/2026/december/29/john-and-martha-king-inducted-into-first-flight-shrine?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
@@ -11,6 +39,36 @@
   "lang": "en",
   "categories": [
    "legere"
+  ]
+ },
+ {
+  "id": "d5bafff025d2a860",
+  "title": "The A-10 Warthog's 30mm Cannon Fires 3,900 Rounds Per Minute",
+  "link": "https://simpleflying.com/a-10-warthot-30mm-cannon-fires-3900-rounds-minute/",
+  "summary": "Why the Air Force built an entire plane around one massive autocannon.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798152680483.png",
+  "date": "2026-12-30T00:00:20+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "202a241eed380f28",
+  "title": "TiebreakerLabs Introduces Custom First-Solo Airport Art Prints",
+  "link": "https://generalaviationnews.com/2026/12/29/tiebreakerlabs-introduces-custom-first-solo-airport-art-prints/",
+  "summary": "Commemorate aviation milestones with accurate airfield diagrams customized with specific runway layouts, flight dates, and aircraft tail numbers.",
+  "image": "",
+  "date": "2026-12-30T00:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere",
+   "civil"
   ]
  },
  {
@@ -135,20 +193,6 @@
   "source": "ganews",
   "source_name": "General Aviation News",
   "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
-  "id": "b3a1124463d004c1",
-  "title": "Mobilisation lycéenne : à l’ENS Ulm, les normaliens proposent des cours gratuits aux lycéens pendant les vacances - L'Humanité",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMmxaRm5wNmxVTVJQM084XzN2VFJFZXQybjZlQkVvdkdtaHJBOHFkMUt0STJSY0M2NTBudDlWcnhoOUxza3BDSGxOcnlGMGpBbmQ2WmlfSnhNZlgteXBQeGhZWnY3OG9iMFpQSC1WanhFTzlYankzWG9qNHF1T1pXenh0TkxUaHdhVmItWXNoem1hTjMyN1Nyck9xbE1hY1V3S3ZaMEpBRTBibjhfWGRLQ3IxR3dxZDAtVGtGQ19QQWFfbU5KQW9NZzAxeFBFNnhJaG1abmFoaU9td0tpbVpDMVVCRE9HUlJwSzBwdUktMDdxQQ?oc=5",
-  "summary": "Mobilisation lycéenne : à l’ENS Ulm, les normaliens proposent des cours gratuits aux lycéens pendant les vacances L'Humanité",
-  "image": "",
-  "date": "2026-12-29T21:49:02+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
   "categories": [
    "legere"
   ]
@@ -970,6 +1014,20 @@
   "categories": [
    "civil",
    "militaire"
+  ]
+ },
+ {
+  "id": "4fef42b3559a18aa",
+  "title": "L’EASA publie un rapport évaluant les approches « book-and-claim » pour les SAF dans l’UE - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5c2FTTUJHSWtVdGlFRGI5akxQb1JScHdDQVJtTUZPVUdva09PMzlRU2ViaFI0OWY1YllwY3pnYVU2WTVwd0FIcHR3bHFYWjdPUlVOM3ZLcjlfbFJWR2NWczM2REw3Nm01ZHlyVUYyUUFQdEpUR3lHWTJlTURmdw?oc=5",
+  "summary": "L’EASA publie un rapport évaluant les approches « book-and-claim » pour les SAF dans l’UE Avi-Go",
+  "image": "",
+  "date": "2026-12-29T10:58:39+00:00",
+  "source": "gnews-regl-fr",
+  "source_name": "Google Actualités – Réglementation aérienne",
+  "lang": "fr",
+  "categories": [
+   "reglementation"
   ]
  },
  {
@@ -9283,6 +9341,20 @@
   "lang": "en",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "b3a1124463d004c1",
+  "title": "Mobilisation lycéenne : à l’ENS Ulm, les normaliens proposent des cours gratuits aux lycéens pendant les vacances - L'Humanité",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMmxaRm5wNmxVTVJQM084XzN2VFJFZXQybjZlQkVvdkdtaHJBOHFkMUt0STJSY0M2NTBudDlWcnhoOUxza3BDSGxOcnlGMGpBbmQ2WmlfSnhNZlgteXBQeGhZWnY3OG9iMFpQSC1WanhFTzlYankzWG9qNHF1T1pXenh0TkxUaHdhVmItWXNoem1hTjMyN1Nyck9xbE1hY1V3S3ZaMEpBRTBibjhfWGRLQ3IxR3dxZDAtVGtGQ19QQWFfbU5KQW9NZzAxeFBFNnhJaG1abmFoaU9td0tpbVpDMVVCRE9HUlJwSzBwdUktMDdxQQ?oc=5",
+  "summary": "Mobilisation lycéenne : à l’ENS Ulm, les normaliens proposent des cours gratuits aux lycéens pendant les vacances L'Humanité",
+  "image": "",
+  "date": "2026-12-21T10:32:53+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
