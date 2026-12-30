@@ -1,5 +1,90 @@
 [
  {
+  "id": "5b8ba1436058b1e8",
+  "title": "Icelandair bumps up Airbus order to include four additional A321XLR aircraft",
+  "link": "https://www.aerotime.aero/articles/icelandair-airbus-a321xlr-order-purchase-rights",
+  "summary": "Icelandair has increased its order with Airbus to include an additional four A321XLRs, bringing the total edition purchase… ",
+  "image": "https://www.aerotime.aero/images/2024/12/Icelandair-Airbus-A321LR-1200x800.jpg",
+  "date": "2026-12-30T15:36:23+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "169345d8851b0fbf",
+  "title": "Turkey says Russian S-400s have left the country, paving the way for F-35?",
+  "link": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+  "summary": "US President Donald Trump previously told reporters that Ankara had “agreed to do what is necessary to get [the F-35], which is the S-400.”",
+  "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261230_russia_s400_GettyImages-2213582788-e1798642084371.jpg",
+  "date": "2026-12-30T15:19:01+00:00",
+  "source": "breakingdefense-air",
+  "source_name": "Breaking Defense – Air",
+  "lang": "en",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "de4bf993117c1373",
+  "title": "Cathay Pacific Business Lounge Review: 8 Hours In Hong Kong On An Economy Ticket & No Membership",
+  "link": "https://simpleflying.com/cathay-pacific-business-lounge-review/",
+  "summary": "Eight hours in a premier Cathay business lounge was compensation for delayed flights resulting in missing the connecting flight.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/cx_news-the_bridge_lobby-courtesyimages-hero-renditionimage-1700-850-b584cd21f5d7dec7847d8fec7a3c945f.jpeg",
+  "date": "2026-12-30T15:08:26+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "d6ab4ac5cf7d9344",
+  "title": "British Airways Quits Major UK Airport Next Spring: All Flights & Routes Axed",
+  "link": "https://simpleflying.com/british-airways-quits-major-uk-airport-next-spring-all-flights-routes-axed/",
+  "summary": "It'll pull out of serving the country's fourth-busiest airport for a decade...",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/close-up-of-ba-cityflyer-embraer-e190-enhanced_cropped-4ff82b9b5bbc2468763f242fb5ecd111.jpg",
+  "date": "2026-12-30T15:05:21+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "619027bf6d6293a0",
+  "title": "Pour protéger l’Otan, le général Bellanger plaide pour l’interception des missiles russes au-dessus de l’Ukraine",
+  "link": "https://www.opex360.com/2026/12/30/pour-proteger-lotan-le-general-bellanger-plaide-pour-linterception-des-missiles-russes-au-dessus-de-lukraine/",
+  "summary": "Depuis le début du conflit russo-ukrainien, des missiles et des drones russes ont violé l’espace aérien polonais à plusieurs reprises. Comme le 20 novembre dernier. Ce jour-là, trois missiles de croisière air-sol Kh-101 tombèrent dans le sud-est de la Pologne, non loin où se…",
+  "image": "",
+  "date": "2026-12-30T15:02:35+00:00",
+  "source": "opex360",
+  "source_name": "Zone Militaire (opex360)",
+  "lang": "fr",
+  "categories": [
+   "militaire"
+  ]
+ },
+ {
+  "id": "1ed785b46dacc479",
+  "title": "USAviation Network Introduces Free Aviation Resource Hub",
+  "link": "https://generalaviationnews.com/2026/12/30/usaviation-network-introduces-free-aviation-resource-hub/",
+  "summary": "The multi-site digital platform aggregates aircraft sales, airport business listings, spotter photography, and more using official FAA data.",
+  "image": "",
+  "date": "2026-12-30T15:00:00+00:00",
+  "source": "ganews",
+  "source_name": "General Aviation News",
+  "lang": "en",
+  "categories": [
+   "legere",
+   "civil"
+  ]
+ },
+ {
   "id": "881a2eab37649558",
   "title": "The Boeing 747 Is Mostly A Cargo Jet Now, But 1 Passenger Airline Still Works Its Jumbos Just As Hard",
   "link": "https://simpleflying.com/busiest-boeing-747s-almost-all-freighters-except-1-airline/",
@@ -11,6 +96,21 @@
   "lang": "en",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "e2891dc8c2ea108c",
+  "title": "Turkey ditches Russian S-400 defense systems in bid to regain F-35 access",
+  "link": "https://www.aerotime.aero/articles/turkey-russian-s-400-defense-systems-f-35-access",
+  "summary": "Turkey has confirmed that it has removed Russian-made S-400 air defense systems as part of efforts to regain… ",
+  "image": "https://www.aerotime.aero/images/One-of-the-S-400-air-defense-systems-operational-in-Turkey-1024x682.jpg",
+  "date": "2026-12-30T14:38:19+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
   ]
  },
  {
@@ -1310,6 +1410,20 @@
   "lang": "en",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "c974ce63e6dad9d0",
+  "title": "Qantas Launches New 15-Hour Nonstop US Route Today: Here’s The Catch - Simple Flying",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW1PQzg3Njd3bGhxaDROS0o0LWhRTmNPNG5ZTWhjT1JNckVlTjF5STF1UDB5VGJoTlBtblRPYkh6YlRrbFZtaFJ4YUVMcjMtemxTWGZ4T3Z0Yk9tYmgyVE9SSlp6SUs0SDZQTFhYUFVoZDZDNVNxRUZqUmJldmpXekV3?oc=5",
+  "summary": "Qantas Launches New 15-Hour Nonstop US Route Today: Here’s The Catch Simple Flying",
+  "image": "",
+  "date": "2026-12-29T12:00:21+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
   ]
  },
  {
