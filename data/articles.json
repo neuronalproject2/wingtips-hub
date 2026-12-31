@@ -1,5 +1,48 @@
 [
  {
+  "id": "e216d3780896d228",
+  "title": "Trump gives supersonic flight major boost after signing breakthrough law",
+  "link": "https://www.aerotime.aero/articles/trump-passes-supersonic-flight-law",
+  "summary": "The prospect of commercial supersonic flights over land in the US has received a major boost with President… ",
+  "image": "https://www.aerotime.aero/images/British-Airways-Concorde-2-1024x682.jpg",
+  "date": "2026-12-31T11:24:15+00:00",
+  "source": "aerotime",
+  "source_name": "AeroTime",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "a8e547d47eeb5f61",
+  "title": "How Much Money Do US Marine Corps Fighter Pilots Earn In 2026?",
+  "link": "https://simpleflying.com/how-much-money-do-us-marine-corps-fighter-pilots-earn-in-2026/",
+  "summary": "A closer look at the pay that comes for flying with the Marines.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/marine-corps-20260805-142311.jpg",
+  "date": "2026-12-31T11:21:37+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil",
+   "militaire"
+  ]
+ },
+ {
+  "id": "7803f99e396fd3bb",
+  "title": "Under their wing: the human 'mothers' who led an ibis odyssey - IOL",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHVzemRfSEc3SDRmeFNGNGRtWGhCc3JKNW1vc0tkRHhDRllld25FQlVVUVJfRkxfNGdkdzJjWm9oQWdXMEdyQU9sVXBNQ25QYm1fMkg4Xzd5Wl9YSng0WXBPNDZad3UtRXYxM3VKUjNtY0d3b01JeTRRM1RweGxEMTJ6MF9SRFBqYlY0MjlLamtLZm1iWXlScE1SRE9XY2s?oc=5",
+  "summary": "Under their wing: the human 'mothers' who led an ibis odyssey IOL",
+  "image": "",
+  "date": "2026-12-31T10:35:06+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "dbb004b8553eddda",
   "title": "Cuba : une attaque aérienne téléphonée",
   "link": "https://www.aerobuzz.fr/defense/cuba-une-attaque-aerienne-telephonee/",
@@ -11,20 +54,6 @@
   "lang": "fr",
   "categories": [
    "civil"
-  ]
- },
- {
-  "id": "7803f99e396fd3bb",
-  "title": "Under their wing: the human 'mothers' who led an ibis odyssey - IOL",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHVzemRfSEc3SDRmeFNGNGRtWGhCc3JKNW1vc0tkRHhDRllld25FQlVVUVJfRkxfNGdkdzJjWm9oQWdXMEdyQU9sVXBNQ25QYm1fMkg4Xzd5Wl9YSng0WXBPNDZad3UtRXYxM3VKUjNtY0d3b01JeTRRM1RweGxEMTJ6MF9SRFBqYlY0MjlLamtLZm1iWXlScE1SRE9XY2s?oc=5",
-  "summary": "Under their wing: the human 'mothers' who led an ibis odyssey IOL",
-  "image": "",
-  "date": "2026-12-31T10:00:00+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
   ]
  },
  {
@@ -306,20 +335,6 @@
   "source": "ganews",
   "source_name": "General Aviation News",
   "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
-  "id": "b4e6991d5aba9df1",
-  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
-  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
-  "image": "",
-  "date": "2026-12-30T21:46:41+00:00",
-  "source": "gnews-ulm-fr",
-  "source_name": "Google Actualités – ULM",
-  "lang": "fr",
   "categories": [
    "legere"
   ]
@@ -3984,6 +3999,20 @@
   "lang": "fr",
   "categories": [
    "civil"
+  ]
+ },
+ {
+  "id": "b4e6991d5aba9df1",
+  "title": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration - horticulture-abadie-pyrenees.com",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MVXQ0MUtvT283NzVuZzh1YlF0NDlUZUROU0FNUHFaVnFoM0tjaTF6MkMxblpWTDczMERWc0VUZUFRSnloZXNGM0YyczJMWFRRLTd1TW8wcFV0ZW0tVEFWbzFxTGJXdjBaa093VkN1dw?oc=5",
+  "summary": "Dans le Jura, 30 ibis chauves escortés par un ULM réapprennent leur migration horticulture-abadie-pyrenees.com",
+  "image": "",
+  "date": "2026-12-27T17:12:32+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
+  "lang": "fr",
+  "categories": [
+   "legere"
   ]
  },
  {
