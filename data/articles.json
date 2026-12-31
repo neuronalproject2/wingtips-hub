@@ -1,5 +1,33 @@
 [
  {
+  "id": "c08b369175231d51",
+  "title": "Retour sur Cuba",
+  "link": "https://lf5422.com/2026/12/31/retour-sur-cuba/",
+  "summary": "Lire sur un site sy-uisse: https://www.avianews.ch/post/cuba-pourquoi-avoir-utilis%C3%A9-des-f-35?",
+  "image": "https://lf5422.com/wp-content/uploads/2026/12/Capture-decran-2026-12-30-a-05.29.35-1024x665.jpg",
+  "date": "2026-12-31T04:40:33+00:00",
+  "source": "lf5422",
+  "source_name": "LF5422 (aérodrome de Micheville)",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "4eae4d2ab0fc1aa8",
+  "title": "Colmar: une Radio Mandatory Zone (RMZ) expérimentale",
+  "link": "https://lf5422.com/2026/12/31/colmar-une-radio-mandatory-zone-rmz-experimentale/",
+  "summary": "RMZ « expérimentale » à Colmar",
+  "image": "",
+  "date": "2026-12-31T04:25:22+00:00",
+  "source": "lf5422",
+  "source_name": "LF5422 (aérodrome de Micheville)",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "8cfdc3c006f39485",
   "title": "Hedge End inventor's homemade microlight stolen from Popham Airfield - Daily Echo",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeXBEV1MxRmtkelQzU1dBUGVtSGR3UHpxclkzOFVIM2VmMHVXeVJyVGZDTWNrODR1dExCWlBuUHdFeC1QTmhxY1E0MF9RRDM4SkxZczIzYlRORXZ0OE53aXlwNUhtZTlvTjJMclVacFlwd0dRSE1COHV0SW02SzBNZjhvUlRjRTIycWdZanFNajF2cmlK?oc=5",
@@ -9219,20 +9247,6 @@
   ]
  },
  {
-  "id": "c4bc9d3799de06b9",
-  "title": "Wiltshire pilot draws giant Santa in the sky on an 85-minute flight - Yahoo News UK",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01eWNFbUt3T0JJWmZybXl1eUlnWWtpSl9DNGhUU193Y1djcFRCYm9qMk1MZjBZQXh1TlhKY0FJRm40RXZBV0RJQTdSWFVOSFh3TFM0Tkt2eW5PMUs0NnM3Z3cyRVNGd1RaZndEZTJQTFMxeFlScGxBUkpYUGp0cTg?oc=5",
-  "summary": "Wiltshire pilot draws giant Santa in the sky on an 85-minute flight Yahoo News UK",
-  "image": "",
-  "date": "2026-12-22T05:00:00+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
-  ]
- },
- {
   "id": "e5469f37bb10e97f",
   "title": "Hydravion et hydro-ULM",
   "link": "https://lf5422.com/2026/12/22/hydravion-et-hydro-ulm/",
@@ -10568,6 +10582,20 @@
   "summary": "Van’s first high-wing aircraft delayed again : FLYER magazine",
   "image": "",
   "date": "2026-12-21T08:29:21+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "c4bc9d3799de06b9",
+  "title": "Wiltshire pilot draws giant Santa in the sky on an 85-minute flight - Yahoo News UK",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01eWNFbUt3T0JJWmZybXl1eUlnWWtpSl9DNGhUU193Y1djcFRCYm9qMk1MZjBZQXh1TlhKY0FJRm40RXZBV0RJQTdSWFVOSFh3TFM0Tkt2eW5PMUs0NnM3Z3cyRVNGd1RaZndEZTJQTFMxeFlScGxBUkpYUGp0cTg?oc=5",
+  "summary": "Wiltshire pilot draws giant Santa in the sky on an 85-minute flight Yahoo News UK",
+  "image": "",
+  "date": "2026-12-21T08:00:00+00:00",
   "source": "gnews-microlight",
   "source_name": "Google News – Microlight / ultralight",
   "lang": "en",
