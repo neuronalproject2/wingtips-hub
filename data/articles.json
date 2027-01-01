@@ -1,5 +1,33 @@
 [
  {
+  "id": "a9de57e80b8c7126",
+  "title": "Barely Time To Lie Down: American Airlines' Flat Beds On 2-Hour Boeing 777 Flights",
+  "link": "https://simpleflying.com/barely-time-to-lie-down-american-airlines-flat-beds-on-2-hour-boeing-777-flights/",
+  "summary": "The route has two daily 777 flights for the first time...",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2027/01/american-airlines-boeing-777-200er-taking-off-at-zurich-3913aac6358d9f784a52d6c019b2404d.jpg",
+  "date": "2027-01-01T21:05:20+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
+  "id": "4c9ad8e25e7cd9e4",
+  "title": "5 Carriers Keeping Out-Of-Production Boeing 727s, McDonnell Douglas MD-80s & MD-11s Flying In 2026",
+  "link": "https://simpleflying.com/5-carriers-keeping-out-of-production-boeing-727-mcdonnell-douglas-md-80s-md-11s-flying-2026/",
+  "summary": "A number of cargo airlines still operate the aging aircraft.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/usa-jet-airlines-boeing-727-d453ca273f1e5d122a16ac45353e0840.jpg",
+  "date": "2027-01-01T21:00:20+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "d1fd91a134558aa1",
   "title": "United Airlines Boeing 757 Went Back To Hawaii To Be Swapped Because It Couldn’t Cross The Ocean",
   "link": "https://simpleflying.com/united-airlines-boeing-757-went-back-hawaii-swapped-couldnt-cross-ocean/",
@@ -106,6 +134,20 @@
   "date": "2027-01-01T18:08:07+00:00",
   "source": "aerovfr",
   "source_name": "aeroVFR",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "6a21811e38187343",
+  "title": "Konner acquis par Robinson Helicopters - aeroVFR",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNjN1VWd1OTZFVlh5cnFLVXZ0eFpIOUpSc3JtSFBWZEw4QnY0VU1yN2ZJWmZfUUljR2NKUjg3SGE1SndIVmswSEFJNkxOLXZjSXRHUkhhaUhuZkpqWU03dzF5U2VEMGZZMUZWaWVDR0tJRUZ2RklHT1Fvaw?oc=5",
+  "summary": "Konner acquis par Robinson Helicopters aeroVFR",
+  "image": "",
+  "date": "2027-01-01T18:08:07+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
   "lang": "fr",
   "categories": [
    "legere"
@@ -29132,21 +29174,6 @@
   "lang": "en",
   "categories": [
    "legere"
-  ]
- },
- {
-  "id": "92bc05d56e8cea54",
-  "title": "More than an airport",
-  "link": "https://www.aopa.org/news-and-media/all-news/2026/november/17/more-than-an-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-  "summary": "A new book by a local historian details the history of an airport created by the same California city that, decades later, fought to secure FAA consent to close it.",
-  "image": "",
-  "date": "2026-11-17T21:01:58+00:00",
-  "source": "aopa",
-  "source_name": "AOPA (US)",
-  "lang": "en",
-  "categories": [
-   "legere",
-   "civil"
   ]
  }
 ]
