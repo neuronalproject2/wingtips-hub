@@ -1,5 +1,19 @@
 [
  {
+  "id": "193c62b4d8254eef",
+  "title": "McDonnell Douglas Built Over 2,400 DC-9 Family Jets Before Boeing Took Over",
+  "link": "https://simpleflying.com/mcdonnell-douglas-built-2400-dc-9-family-jets-before-boeing-took-over/",
+  "summary": "The production history of the DC-9 and how it preservered for over 40 years until the last one rolled off the line.",
+  "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798128445990-bbdec0539c4ea71f9648750f59fd30a2.jpg",
+  "date": "2027-01-01T09:00:20+00:00",
+  "source": "simpleflying",
+  "source_name": "Simple Flying",
+  "lang": "en",
+  "categories": [
+   "civil"
+  ]
+ },
+ {
   "id": "1c71894b2a5ea884",
   "title": "Un cinquième Mosquito retrouve le ciel !",
   "link": "https://www.aerobuzz.fr/culture-aero/un-cinquieme-mosquito-retrouve-le-ciel/",
@@ -3484,6 +3498,20 @@
   "date": "2026-12-29T06:30:06+00:00",
   "source": "aerovfr",
   "source_name": "aeroVFR",
+  "lang": "fr",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
+  "id": "728e69c6e822fa81",
+  "title": "Belouga au mont Saint-Michel - aeroVFR",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jRm5MdWhUc1JhTzM5akkwdVBKQ0luTldOS1VTWXp4UmRBQWFZU2FWWFc3WUd1S0NzdUdEMzhmOW9qdHE5V0lzQzVLdUR1c3Jra3pBbkI1V2xId25vX092X2ZRV3U5bzJJMGY3aUhR?oc=5",
+  "summary": "Belouga au mont Saint-Michel aeroVFR",
+  "image": "",
+  "date": "2026-12-29T06:30:06+00:00",
+  "source": "gnews-ulm-fr",
+  "source_name": "Google Actualités – ULM",
   "lang": "fr",
   "categories": [
    "legere"
@@ -10444,6 +10472,20 @@
   ]
  },
  {
+  "id": "a62351f79336da61",
+  "title": "Lydd proposes three-year drone and eVTOL trial airspace over Channel : - FLYER magazine",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYTVCSl8yUXUxWXZSNVRjYVR1NkhMNEh4R2I4WTZ4OFVfeGN5SFZIeFJmTHpNUDdBZTBHbVVyS0hqaFFYb2xwTkJOMnAxRFh3cW95MnFQS2ZvVWNEZzAwUnJ5dVJjM18wM0s0OFotUlFLOUN3Nlh1TnJtX2k5UWp1dUsxdlg4OWdRRmNKVkNBaEl4QzQ?oc=5",
+  "summary": "Lydd proposes three-year drone and eVTOL trial airspace over Channel : FLYER magazine",
+  "image": "",
+  "date": "2026-12-22T08:00:00+00:00",
+  "source": "gnews-microlight",
+  "source_name": "Google News – Microlight / ultralight",
+  "lang": "en",
+  "categories": [
+   "legere"
+  ]
+ },
+ {
   "id": "d70dadf44db10e91",
   "title": "Air Tahiti Nui inaugure sa nouvelle liaison directe sur Sydney",
   "link": "https://www.aeroweb-fr.net/actualites/2026/12/air-tahiti-nui-inaugure-sa-nouvelle-liaison-directe-sur-sydney",
@@ -14983,20 +15025,6 @@
   "lang": "fr",
   "categories": [
    "civil"
-  ]
- },
- {
-  "id": "a62351f79336da61",
-  "title": "Lydd proposes three-year drone and eVTOL trial airspace over Channel : - FLYER magazine",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYTVCSl8yUXUxWXZSNVRjYVR1NkhMNEh4R2I4WTZ4OFVfeGN5SFZIeFJmTHpNUDdBZTBHbVVyS0hqaFFYb2xwTkJOMnAxRFh3cW95MnFQS2ZvVWNEZzAwUnJ5dVJjM18wM0s0OFotUlFLOUN3Nlh1TnJtX2k5UWp1dUsxdlg4OWdRRmNKVkNBaEl4QzQ?oc=5",
-  "summary": "Lydd proposes three-year drone and eVTOL trial airspace over Channel : FLYER magazine",
-  "image": "",
-  "date": "2026-12-18T09:01:55+00:00",
-  "source": "gnews-microlight",
-  "source_name": "Google News – Microlight / ultralight",
-  "lang": "en",
-  "categories": [
-   "legere"
   ]
  },
  {
